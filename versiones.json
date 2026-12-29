@@ -1,5 +1,17 @@
 [
  {
+  "v": 34,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v34.html",
+  "sha256": "b117c7c9033f9d97f0f622a7c53c3b83605d64b83e76f4116cbad3b156af125f",
+  "bytes": 17973858,
+  "mejoras": [
+   "Sección nueva «Twitch»: tus oyentes canjean sus puntos del canal y ponen un show de luces.",
+   "El show canjeado manda sobre los demás durante el tiempo que tú elijas, 30 segundos como mínimo. Si hay varios, van en cola.",
+   "Cada DJ tiene sus 20 recompensas y enseña solo las suyas cuando emite."
+  ]
+ },
+ {
   "v": 33,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v33.html",
