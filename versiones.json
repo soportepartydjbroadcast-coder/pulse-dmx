@@ -1,0 +1,15 @@
+[
+ {
+  "v": 33,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v33.html",
+  "sha256": "6770dc455616ea455e7c29a74eabbb13806756f995ad2590eb38fe62efcd3a3c",
+  "bytes": 17943360,
+  "mejoras": [
+   "La guía y el manual ahora son lo mismo: un solo botón «Manual», con lo que te falta por configurar arriba y los temas debajo.",
+   "Tema nuevo en el manual: la IA, que es opcional.",
+   "Funciona con más botoneras MIDI: las reconoce al conectarlas.",
+   "Si la botonera se desenchufa, vuelve a funcionar al enchufarla."
+  ]
+ }
+]
