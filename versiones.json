@@ -1,5 +1,17 @@
 [
  {
+  "v": 38,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v38.html",
+  "sha256": "53d4d99a7b7506430d56ad1505844240e17ec22056764c89662cbb87dda99369",
+  "bytes": 17992537,
+  "mejoras": [
+   "Al crear o editar un show pulsado puedes marcar qué shows automáticos y fijos se apagan mientras lo mantienes. Al soltarlo, vuelven como estaban.",
+   "Al crear un show de humo fijo eliges ahí mismo cada cuántos minutos dispara cada máquina, y el fader ahora se llama «Potencia».",
+   "Botón «Fader» en Directo con los 9 faders de tu botonera: el 1 es la intensidad de las luces y el 2, la velocidad de las cabezas. Puedes renombrarlos."
+  ]
+ },
+ {
   "v": 37,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v37.html",

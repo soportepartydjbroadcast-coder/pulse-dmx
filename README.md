@@ -15,10 +15,8 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 37 (29-12-2026)
+## Pulse DMX by DJ Miho · Versión 38 (29-12-2026)
 
-- La luz de cada botón dice qué show tiene: normal, fijo o pulsado. El que suena parpadea al ritmo de la música.
-- Las cabezas móviles ya no se mueven a oscuras: cuando descansan, siguen con una luz suave.
-- Los subidones duran 64 pasos y el strobo va de menos a más, hasta un final a tope. También los que ya tenías.
-- Los botones de humo pulsado echan humo mientras los mantienes, sin límite de tiempo. El humo fijo puede durar hasta 10 segundos.
-- Las propuestas de los shows de humo se entienden enteras.
+- Al crear o editar un show pulsado puedes marcar qué shows automáticos y fijos se apagan mientras lo mantienes. Al soltarlo, vuelven como estaban.
+- Al crear un show de humo fijo eliges ahí mismo cada cuántos minutos dispara cada máquina, y el fader ahora se llama «Potencia».
+- Botón «Fader» en Directo con los 9 faders de tu botonera: el 1 es la intensidad de las luces y el 2, la velocidad de las cabezas. Puedes renombrarlos.
