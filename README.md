@@ -15,10 +15,11 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 41 (29-12-2026)
+## Pulse DMX by DJ Miho · Versión 42 (29-12-2026)
 
-- Dos shows fijos pueden estar encendidos a la vez si usan luminarias distintas, aunque sean del mismo tipo. De humo sigue habiendo solo uno.
-- En los shows de humo fijo, las luces se encienden solo mientras sale el humo. Después descansan apagadas hasta el siguiente disparo.
-- Botón «Ordenar fijos»: junta los shows fijos que usan las mismas luces. Te enseña cómo queda antes de mover nada y se puede deshacer.
-- Al crear un show fijo, el programa te propone el botón libre más cercano a los que usan sus mismas luces.
-- Cada grupo de fijos seguidos lleva un rótulo encima, a lo ancho de sus botones. Pínchalo para ponerle el nombre que quieras.
+- Los 8 botones redondos de la derecha de tu botonera marcan la página: la que estás viendo parpadea en verde, de la 1, arriba, a la 8, abajo.
+- Si pulsas uno de esos botones redondos, vas directamente a esa página.
+- Los faders 3 a 9 son 7 strobos: rojo, amarillo, verde, cian, azul, fucsia y blanco, con todas las luces RGB menos los PAR LED.
+- Abajo del todo, el fader de strobo tiene un margen que no hace nada. Al pasarlo empieza lento y, cuanto más subes, más rápido va.
+- Al bajar el fader, las luces vuelven a lo que estaba sonando. «Apagar todo» también para los strobos.
+- En la lista de colores de los botones, los círculos y los nombres salen alineados y centrados.

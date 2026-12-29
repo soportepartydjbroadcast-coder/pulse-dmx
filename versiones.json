@@ -1,5 +1,20 @@
 [
  {
+  "v": 42,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v42.html",
+  "sha256": "776c3440923f691b03617129cefd4f3247f75be765ce91b844037ef58ddbb41b",
+  "bytes": 18021598,
+  "mejoras": [
+   "Los 8 botones redondos de la derecha de tu botonera marcan la página: la que estás viendo parpadea en verde, de la 1, arriba, a la 8, abajo.",
+   "Si pulsas uno de esos botones redondos, vas directamente a esa página.",
+   "Los faders 3 a 9 son 7 strobos: rojo, amarillo, verde, cian, azul, fucsia y blanco, con todas las luces RGB menos los PAR LED.",
+   "Abajo del todo, el fader de strobo tiene un margen que no hace nada. Al pasarlo empieza lento y, cuanto más subes, más rápido va.",
+   "Al bajar el fader, las luces vuelven a lo que estaba sonando. «Apagar todo» también para los strobos.",
+   "En la lista de colores de los botones, los círculos y los nombres salen alineados y centrados."
+  ]
+ },
+ {
   "v": 41,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v41.html",
