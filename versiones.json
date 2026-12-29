@@ -1,5 +1,18 @@
 [
  {
+  "v": 44,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v44.html",
+  "sha256": "d1eb3ee5ddf24eb7a7e5b2127114a929417595c9b6074c276b92dce99f584c8a",
+  "bytes": 18028277,
+  "mejoras": [
+   "Los shows fijos que usan las 2 máquinas de humo forman su propio grupo, «Máquinas de humo». Al encender uno se apaga cualquier otro fijo de humo.",
+   "Los botones de humo fijo ya no cuentan pasos: enseñan en grande el tiempo que falta para el próximo humo, en un color que destaca sobre el del botón.",
+   "Los faders de la pantalla suben hasta quedar pegados a la vista 3D.",
+   "Debajo se ven todos los shows que están sonando, sin desplazar la pantalla. Si hay muchos, se juntan y se abrevian, y cada uno conserva su botón para pararlo."
+  ]
+ },
+ {
   "v": 43,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v43.html",

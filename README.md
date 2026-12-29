@@ -15,11 +15,9 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 43 (29-12-2026)
+## Pulse DMX by DJ Miho · Versión 44 (29-12-2026)
 
-- Los shows fijos de humo van por máquina: puedes tener encendido uno de cada máquina a la vez, y cada una echa humo a su tiempo.
-- Cada máquina de humo forma su propio grupo de fijos, con su rótulo encima de los botones y su sitio en «Ordenar fijos».
-- Un show fijo que usa las dos máquinas apaga los que usen cualquiera de ellas.
-- Los faders de la pantalla son más cortos: al abrirlos, la vista 3D ya no se hace pequeña.
-- Blackout general: el botón SHIFT de tu botonera, o el botón rojo «Blackout» de «Directo», lo apaga todo. Púlsalo otra vez y vuelve lo que sonaba.
-- Mientras el blackout está puesto, su botón de la pantalla parpadea muy rápido en rojo. Las flechas de página ahora son amarillas.
+- Los shows fijos que usan las 2 máquinas de humo forman su propio grupo, «Máquinas de humo». Al encender uno se apaga cualquier otro fijo de humo.
+- Los botones de humo fijo ya no cuentan pasos: enseñan en grande el tiempo que falta para el próximo humo, en un color que destaca sobre el del botón.
+- Los faders de la pantalla suben hasta quedar pegados a la vista 3D.
+- Debajo se ven todos los shows que están sonando, sin desplazar la pantalla. Si hay muchos, se juntan y se abrevian, y cada uno conserva su botón para pararlo.
