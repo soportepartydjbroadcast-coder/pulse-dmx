@@ -15,9 +15,10 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 40 (29-12-2026)
+## Pulse DMX by DJ Miho · Versión 41 (29-12-2026)
 
-- Los shows fijos se agrupan solos por tipo de luz, con el humo aparte. Al encender un fijo se apaga el que usaba las mismas luces.
-- En un grupo de shows de humo, todas las máquinas que marques echan humo en cada botón.
-- El programa entiende más formas de pedir lo que quieres: «combinaciones diferentes de colores», «strobos rápidos» o «humo de las 2 máquinas».
-- Cada show de humo de un grupo puede llevar su propia combinación de colores, y el strobo de los pulsados se ve desde que aprietas.
+- Dos shows fijos pueden estar encendidos a la vez si usan luminarias distintas, aunque sean del mismo tipo. De humo sigue habiendo solo uno.
+- En los shows de humo fijo, las luces se encienden solo mientras sale el humo. Después descansan apagadas hasta el siguiente disparo.
+- Botón «Ordenar fijos»: junta los shows fijos que usan las mismas luces. Te enseña cómo queda antes de mover nada y se puede deshacer.
+- Al crear un show fijo, el programa te propone el botón libre más cercano a los que usan sus mismas luces.
+- Cada grupo de fijos seguidos lleva un rótulo encima, a lo ancho de sus botones. Pínchalo para ponerle el nombre que quieras.

@@ -1,5 +1,19 @@
 [
  {
+  "v": 41,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v41.html",
+  "sha256": "e6ac6b90aad1fbe87eea37b61bb5dff77f5b6b0c91319bc4f19f936b1eb183ea",
+  "bytes": 18013487,
+  "mejoras": [
+   "Dos shows fijos pueden estar encendidos a la vez si usan luminarias distintas, aunque sean del mismo tipo. De humo sigue habiendo solo uno.",
+   "En los shows de humo fijo, las luces se encienden solo mientras sale el humo. Después descansan apagadas hasta el siguiente disparo.",
+   "Botón «Ordenar fijos»: junta los shows fijos que usan las mismas luces. Te enseña cómo queda antes de mover nada y se puede deshacer.",
+   "Al crear un show fijo, el programa te propone el botón libre más cercano a los que usan sus mismas luces.",
+   "Cada grupo de fijos seguidos lleva un rótulo encima, a lo ancho de sus botones. Pínchalo para ponerle el nombre que quieras."
+  ]
+ },
+ {
   "v": 40,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v40.html",
