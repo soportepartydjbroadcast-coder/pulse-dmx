@@ -1,5 +1,18 @@
 [
  {
+  "v": 46,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v46.html",
+  "sha256": "2f987fe17bf5728fc72002e95e35d0af823e019fdf6dbb23f6ffba93b72b59f8",
+  "bytes": 18042689,
+  "mejoras": [
+   "La barra LED ya no hace siempre lo mismo: golpes, degradados, olas, subidas, dos colores o ráfaga y pausa de 2 segundos.",
+   "Cada tipo de show usa una mezcla distinta en la barra, y cambia también entre shows. Vale para los que ya tienes creados.",
+   "Los shows usan a ratos los programas propios de la barra LED, si no has elegido otros colores.",
+   "Al crear o editar un show solo de la barra LED, «Qué hace la barra» deja elegir. En un grupo, cada botón sale distinto."
+  ]
+ },
+ {
   "v": 45,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v45.html",

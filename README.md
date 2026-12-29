@@ -15,10 +15,9 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 45 (29-12-2026)
+## Pulse DMX by DJ Miho · Versión 46 (29-12-2026)
 
-- Página manual: en Ajustes, filas de la botonera, elige el tipo «Manual». Ocupa la página entera y llevas tú todo el show.
-- En la página manual suenan a la vez shows de luminarias distintas. Si dos usan la misma, el nuevo apaga al anterior.
-- Al encender un show automático se apaga lo manual, y al revés. Los faders de strobo funcionan también en modo manual.
-- En la página manual, cada fila lleva un rótulo encima. Pínchalo para poner qué luminaria es y saber qué tocar.
-- El botón «Blackout» de la pantalla va en gris. Solo se pone rojo, y parpadea, cuando está puesto.
+- La barra LED ya no hace siempre lo mismo: golpes, degradados, olas, subidas, dos colores o ráfaga y pausa de 2 segundos.
+- Cada tipo de show usa una mezcla distinta en la barra, y cambia también entre shows. Vale para los que ya tienes creados.
+- Los shows usan a ratos los programas propios de la barra LED, si no has elegido otros colores.
+- Al crear o editar un show solo de la barra LED, «Qué hace la barra» deja elegir. En un grupo, cada botón sale distinto.
