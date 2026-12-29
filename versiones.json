@@ -1,5 +1,18 @@
 [
  {
+  "v": 40,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v40.html",
+  "sha256": "584882a1b452eacb530f2084f0aee98a8a1cebf02fe0e4be3b3cab392c002555",
+  "bytes": 18000211,
+  "mejoras": [
+   "Los shows fijos se agrupan solos por tipo de luz, con el humo aparte. Al encender un fijo se apaga el que usaba las mismas luces.",
+   "En un grupo de shows de humo, todas las máquinas que marques echan humo en cada botón.",
+   "El programa entiende más formas de pedir lo que quieres: «combinaciones diferentes de colores», «strobos rápidos» o «humo de las 2 máquinas».",
+   "Cada show de humo de un grupo puede llevar su propia combinación de colores, y el strobo de los pulsados se ve desde que aprietas."
+  ]
+ },
+ {
   "v": 38,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v38.html",
