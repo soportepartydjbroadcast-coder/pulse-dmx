@@ -1,0 +1,17 @@
+[
+ {
+  "v": 30,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v30.html",
+  "sha256": "9379fad2ee950175ddf8e8526b2b87b58785b7b92c2d4317ffed8bfd3708365a",
+  "bytes": 17924065,
+  "mejoras": [
+   "El programa avisa solo cuando hay una versión nueva, enseña las mejoras y la descarga.",
+   "Modo Sonido más estable: usa la media del audio y no hace caso a un pico suelto.",
+   "36 movimientos para elegir en las cabezas móviles al crear o editar un show.",
+   "Pantalla de crear shows más ordenada, con filtros nuevos: colores, luces y velocidad de las cabezas.",
+   "Menús nuevos, todo centrado y títulos en verde.",
+   "Se abre siempre en Directo y pasa a pantalla completa con el primer clic. Con Esc se sale."
+  ]
+ }
+]
