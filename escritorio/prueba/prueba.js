@@ -23,7 +23,7 @@ const bw=(a,f)=>a.evaluate(({BrowserWindow},f)=>new Function('w','return '+f)(Br
  const cop=fs.readdirSync(desc).filter(f=>/^COPIA/.test(f));ok('copias en Descargas sin pisarse',cop.length==2,cop.join(' | '));
  await p.evaluate(()=>{shows={};grabar('shows',shows)});await p.locator('#imp').setInputFiles(path.join(desc,cop[0]));await p.waitForFunction(()=>$('pregunta2').open);await p.evaluate(()=>$('preguntasi').click());await es(500);ok('cargar una copia devuelve los shows',await p.evaluate(()=>shows[3]?.n+' '+leer('shows',{})[3]?.n)=='PRUEBA PRUEBA');
  // Permisos
- ok('MIDI permitido',await p.evaluate(()=>navigator.requestMIDIAccess().then(()=>true,e=>e.name+e.message)));
+ for(const sysex of[false,true]){const m=await p.evaluate(x=>navigator.requestMIDIAccess({sysex:x}).then(m=>'sí, sysex='+m.sysexEnabled,e=>e.name+' '+e.message),sysex);ok('MIDI permitido'+(sysex?' con SysEx':''),m=='sí, sysex='+sysex||!win&&/^InvalidState/.test(m),m)}
  ok('sonido permitido',await p.evaluate(async()=>(await navigator.permissions.query({name:'microphone'})).state)=='granted');
  await a.evaluate(({dialog})=>{global.av=[];dialog.showMessageBox=async(w,o)=>{global.av.push(o.message);return{response:0}}});
  await p.click('#con');await es(1200);console.log('cable sin conectar:',await a.evaluate(()=>global.av.join('|')),'·',await p.evaluate(()=>puerto?'conectado':'sin cable'));

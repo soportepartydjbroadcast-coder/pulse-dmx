@@ -48,6 +48,7 @@ jobs:
           if-no-files-found: warn
       # Borrador: solo lo ve el dueño del repositorio. Nadie más puede descargarlo hasta que se publique
       - name: Guardar en un borrador privado
+        if: contains(github.event.head_commit.message, '[borrador]')
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           Get-FileHash dist\Instalar-Pulse-DMX.exe | Format-List
