@@ -1,0 +1,43 @@
+# Hace el instalador de Windows y lo prueba en un Windows de verdad. No publica nada
+name: Hacer el .exe
+on:
+  push:
+    branches: ['claude/project-thread-oarlig']
+    paths: ['escritorio/**', '.github/workflows/exe.yml']
+permissions:
+  contents: read
+jobs:
+  exe:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    defaults: { run: { working-directory: escritorio, shell: pwsh } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm run exe
+        env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
+      - name: Instalar
+        run: |
+          $p = Start-Process "dist\Instalar-Pulse-DMX.exe" -ArgumentList '/S' -PassThru -Wait
+          "código $($p.ExitCode)"
+          Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Depth 1 | Select-Object FullName, Length
+          Get-ChildItem "$env:USERPROFILE\Desktop\*.lnk","$env:APPDATA\Microsoft\Windows\Start Menu\Programs\*.lnk" -ErrorAction SilentlyContinue | Select-Object FullName
+          Get-Process | Where-Object { $_.Path -like "*Pulse DMX.exe" } | Stop-Process -Force
+      - name: Probar
+        run: |
+          $env:PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD = '1'
+          npm install --no-save playwright
+          $env:HTML = (Get-ChildItem programa\*.html | Select-Object -First 1).FullName
+          $exe = (Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter "Pulse DMX.exe" | Select-Object -First 1).FullName
+          $env:FOTOS = "$PWD\dist"
+          node prueba\prueba.js $exe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exe
+          path: |
+            escritorio/dist/Instalar-Pulse-DMX.exe
+            escritorio/dist/e*.png
+          if-no-files-found: warn

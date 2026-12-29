@@ -1,0 +1,30 @@
+{
+  "name": "pulse-dmx",
+  "productName": "Pulse DMX",
+  "version": "1.0.0",
+  "description": "Pulse DMX by DJ Miho",
+  "author": "DJ Miho",
+  "private": true,
+  "main": "principal.js",
+  "scripts": { "start": "electron .", "exe": "electron-builder --win nsis --x64 --publish never" },
+  "devDependencies": { "electron": "45.8.2", "electron-builder": "26.18.0" },
+  "build": {
+    "appId": "com.djmiho.pulsedmx",
+    "productName": "Pulse DMX",
+    "files": ["principal.js", "puente.js", "pagina.js", "github.js", "programa/*.html"],
+    "electronLanguages": ["es", "en-US"],
+    "win": { "icon": "icono/icono.ico", "target": "nsis" },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Pulse DMX",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true,
+      "artifactName": "Instalar-Pulse-DMX.exe",
+      "installerLanguages": ["es_ES"],
+      "language": "3082"
+    }
+  }
+}
