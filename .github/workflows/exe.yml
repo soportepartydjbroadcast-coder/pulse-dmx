@@ -33,6 +33,11 @@ jobs:
           $exe = (Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter "Pulse DMX.exe" | Select-Object -First 1).FullName
           $env:FOTOS = "$PWD\dist"
           node prueba\prueba.js $exe
+      - name: Ventana tapada o minimizada
+        run: |
+          $p = Start-Process npx.cmd -ArgumentList 'electron','prueba/visible.js' -PassThru -Wait -NoNewWindow
+          Get-Content dist\visible.txt
+      - run: node prueba/subida.js
       - uses: actions/upload-artifact@v4
         if: always()
         with:

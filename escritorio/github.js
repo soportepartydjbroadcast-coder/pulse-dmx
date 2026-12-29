@@ -10,7 +10,8 @@ function api(pedir,clave){return async(ruta,cuerpo,metodo)=>{
 // Una clave solo de lectura también lee un repositorio público: crear un objeto suelto prueba que puede escribir y no publica nada
 const probar=(pedir,clave)=>api(pedir,clave)('/git/blobs',{content:'pulse-dmx',encoding:'utf-8'});
 // Datos que no deben acabar en un repositorio público
-function personales(html){const t=html.replace(/[A-Za-z0-9+/=]{400,}/g,'');return /[\w.+-]+@[\w-]+\.[a-z]{2,}|C:\\+Users|\/home\/\w+|gh[ps]_\w{20,}|github_pat_\w{20,}|sk-\w{16,}/i.test(t)}
+function personales(html){// Los bloques enormes en base64 (el lector de fotos) no se miran: una expresión larga sobre ellos desborda la pila
+  const t=html.split(/["'<>\s]/).filter(p=>p.length<400||/[^A-Za-z0-9+/=]/.test(p)).join(' ');return /[\w.+-]+@[\w-]+\.[a-z]{2,}|C:\\+Users|\/home\/\w+|gh[ps]_\w{20,}|github_pat_\w{20,}|sk-\w{16,}/i.test(t)}
 async function publicar(pedir,clave,{v,html,fecha,mejoras,programa}){
   const m=mejoras.map(x=>x.trim()).filter(Boolean);
   if(!m.length||m.some(x=>x.length>160))throw Error('Faltan las mejoras de esta versión, o alguna pasa de 160 letras.');

@@ -67,6 +67,7 @@ function preparar(){
     if(!l.length){dialog.showMessageBox(ven,{type:'info',title:'PULSE DMX',message:'NO ENCUENTRO EL CABLE DMX. CONÉCTALO AL USB Y PRUEBA OTRA VEZ.'});return ok('')}
     if(l.length==1)return ok(l[0].portId);
     const v=l.slice(0,6),n=await pregunta('HAY VARIOS CABLES CONECTADOS. ¿CUÁL ES EL DMX?',[...v.map(p=>`${p.portName||''} ${p.displayName||''}`.trim().toUpperCase()||'CABLE'),'CANCELAR']);ok(v[n]?.portId||'')});
+  const usados=new Set();
   s.on('will-download',(e,it)=>{
     const n=path.basename(it.getFilename()),m=NOMBRE.exec(n);
     if(!/^(blob:app:\/\/pulse\/|data:)/.test(it.getURL()))return e.preventDefault();
@@ -78,8 +79,8 @@ function preparar(){
           a.textContent='Versión ${m[1]} instalada. Tus shows, tu cabina y tus luminarias siguen aquí. Se abre sola.'})()`);
         if(!mal)setTimeout(()=>abrirNueva().catch(()=>{}),2000)});return}
     // Las copias van a Descargas, sin pisar otra con el mismo nombre
-    const d=app.getPath('downloads'),{name,ext}=path.parse(n);let f=path.join(d,n);for(let k=1;fs.existsSync(f);k++)f=path.join(d,`${name} (${k})${ext}`);
-    it.setSavePath(f)});
+    const d=app.getPath('downloads'),{name,ext}=path.parse(n);let f=path.join(d,n);for(let k=1;fs.existsSync(f)||usados.has(f);k++)f=path.join(d,`${name} (${k})${ext}`);
+    usados.add(f);it.setSavePath(f);it.once('done',()=>usados.delete(f))});
   const CLAVE=datos('clave.bin');
   const leeClave=()=>{try{return safeStorage.decryptString(fs.readFileSync(CLAVE))}catch(e){return''}},pedir=(u,o)=>net.fetch(u,{...o,credentials:'omit',cache:'no-store'});
   const hace={
