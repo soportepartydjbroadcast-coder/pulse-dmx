@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 32</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 33</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e6007e'/%3E%3Cpath d='M4 17h6l3-9 5 17 4-11 2 3h4' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--f:#111114;--p1:#19191e;--p2:#222228;--p3:#2d2d35;--p4:#3b3b45;--linea:#34343d;--t:#f1f1f5;--t2:#a9a9b5;--m:#e6007e;--m2:#ff4fa8;--ok:#2ecc71;--av:#ffc933;--no:#ff3b47;--r:10px;--barra:72px;--menu:104px;--z:1}
@@ -26,7 +26,7 @@ label>select,label>input:not([type=checkbox],[type=radio]){margin-left:5px}.umbr
 #off{background:var(--no);font-weight:700;height:52px;padding:0 20px;white-space:nowrap}#off:hover{background:#ff5963}
 /* Menú de la izquierda */
 #menu{background:var(--p1);border-right:1px solid var(--linea);display:flex;flex-direction:column;gap:4px;padding:10px 8px}
-#menu button{background:none;display:grid;justify-items:center;gap:6px;padding:12px 2px;font-size:12px;color:var(--t2);border-radius:var(--r)}#menu [data-ir=ajustes]{margin-top:auto}#menu #menuguia{margin-top:auto;color:var(--m2)}#menu #menuguia+button{margin-top:0}#menu svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#menu button{background:none;display:grid;justify-items:center;gap:6px;padding:12px 2px;font-size:12px;color:var(--t2);border-radius:var(--r)}#menu [data-ir=ajustes]{margin-top:auto}#menu svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #menu button:hover{background:var(--p2);color:#fff}#menu button[aria-current=page]{background:var(--m);color:#fff}
 main{overflow:hidden;min-height:0;padding:16px 20px}main>section{height:100%;display:flex;flex-direction:column}main>section>div,.hoja,[data-hoja]{min-height:0}.cab{flex:none;display:flex;align-items:center;gap:8px 20px;margin-bottom:14px}.cab>div:first-child{flex:1;min-width:0}.cab h1{font-size:25px;line-height:1.15}.cab .nota{font-size:14px}
 .panel{background:var(--p1);border-radius:14px;padding:16px 20px;margin-bottom:14px}.panel>h2{margin-bottom:4px}.dos{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
@@ -66,7 +66,7 @@ main{overflow:hidden;min-height:0;padding:16px 20px}main>section{height:100%;dis
 .alta2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0}.alta2 label{display:grid;gap:5px}.alta2 label>input{margin:0;width:100%}.malo{color:var(--av)}
 .canales{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column;gap:7px 14px;margin:12px 0}.canal{display:flex;align-items:center;gap:7px;background:var(--p2);border-radius:var(--r);padding:4px 8px;min-width:0;min-height:45px;white-space:nowrap;font-size:14px}#alta .panel>.canales{margin:9px 0}.canal>b{width:62px;flex:none}.canal>select{width:146px;flex:none;margin:0;padding:7px}.canal>button{padding:6px 10px;min-height:0}.canal label{font-size:12px;display:flex;align-items:center;gap:3px}.canal input{width:45px;margin:0!important;padding:7px 4px;text-align:center}
 #ruedacaja{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:14px 0}#ruedacaja div{display:flex;gap:6px}#ruedacaja select{flex:1;min-width:0}#ruedacaja input{width:72px}.vacia{grid-column:1/-1;text-align:center;padding:44px 20px;display:grid;justify-items:center;gap:12px;align-content:center}
-@media(max-height:720px){#guia[open]{width:min(1040px,96vw);max-width:none}#guiacaja{grid-template-columns:1fr 1fr}#guiacaja>.fila{grid-column:1/-1}}#guiacaja{display:grid;gap:8px;margin-top:14px}.guiap{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:4px 14px;align-items:center;background:var(--p2);border-radius:var(--r);padding:9px 14px}.guiap i{font-style:normal;font-size:20px;font-weight:700;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--p4)}.guiap.ahora{box-shadow:inset 0 0 0 2px var(--m)}.guiap.hecho i{background:var(--ok);color:#06200f}
+
 .muchas .elige{grid-template-columns:28px minmax(0,1fr);padding:3px 8px;min-height:38px;font-size:12px}.muchas .elige .icono{width:28px;height:28px}#cuales.muchas{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:5px;margin:8px 0}#cuales.muchas small{font-size:11px;line-height:1.1}.muchas~#listas{font-size:13px;margin:4px 0}.muchas~#listas:has(#darpor[hidden]){display:none}#cuales.muchas .elige{padding:1px 8px;min-height:36px;line-height:1.1}#editor #focos.muchas{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}.muchas .humo{margin:4px 0}.muchas .humo>button{padding:5px 10px}
 #estado{pointer-events:none}.canal input[type=number]{appearance:textfield;-moz-appearance:textfield}.canal input::-webkit-inner-spin-button{display:none}
 #version{margin:2px 0 0;text-align:center;font-size:11px;line-height:1.35;color:var(--t2)}
@@ -138,7 +138,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 #menu svg{width:52px;height:42px;padding:9px 14px;border-radius:21px;background:#26262d;transition:background .15s,box-shadow .15s,transform .15s}
 #menu button:hover svg{background:var(--p4);transform:translateY(-1px)}#menu button:active svg{transform:scale(.95)}
 #menu button[aria-current=page]{font-weight:700;color:#fff}#menu button[aria-current=page] svg{background:linear-gradient(135deg,#ff4fa8,#e6007e 55%,#a8006b);box-shadow:0 4px 18px #e6007e73}
-#menu #menuguia svg{color:var(--m2)}
+
 /* Las pestañas, en el mismo estilo */
 .cab>.fichas,.controles .fichas{display:flex;gap:4px;padding:4px;border-radius:26px;background:#0d0d10}.cab>.fichas{width:fit-content;justify-self:center}
 .cab>.fichas button,.controles .fichas button{border-radius:22px;background:none;color:var(--t2);padding-block:9px;box-shadow:none}.fichas button:hover{color:#fff}
@@ -149,12 +149,16 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 @media(max-height:720px){[data-hoja=act] .panel{padding:8px 16px;margin-bottom:8px}[data-hoja=act] .fila{margin:6px 0 0}[data-hoja=act] .nota{font-size:13px}.mejoras,.pasospub{font-size:13px;gap:1px;margin-block:4px}#pubmej{height:205px;font-size:12.5px;line-height:1.3;padding-block:6px}}
 @media(max-height:560px){.mejoras{font-size:12px;line-height:1.2}#pubmej{height:150px;font-size:12px;line-height:1.2}}
 
-#menu #abremanual{color:var(--m2)}#menu #abremanual+button{margin-top:0}@media(max-height:760px){#menu{padding-block:6px;gap:0}#menu button{padding:4px 0;gap:3px}#menu svg{height:36px;padding:7px 14px}}
+#menu #abremanual{margin-top:auto;color:var(--m2)}#menu #abremanual+button{margin-top:0}@media(max-height:760px){#menu{padding-block:6px;gap:0}#menu button{padding:4px 0;gap:3px}#menu svg{height:36px;padding:7px 14px}}
 #bienvenida .opciones{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
 #manual{width:min(1080px,96%);max-width:none;padding:18px 26px}#manual>.fila{margin:12px 0 0}#manual>.fila button{min-width:150px}#mancaja{display:grid;grid-template-columns:230px minmax(0,1fr);gap:18px;margin-top:12px}
 #manlista{display:grid;gap:5px;align-content:start}#manlista button{padding:9px 8px;font-size:14px;border-radius:20px;background:var(--p2);color:var(--t2)}#manlista button:hover{color:#fff}#manlista button[aria-pressed=true]{background:linear-gradient(135deg,#ff4fa8,#e6007e 55%,#a8006b);color:#fff;font-weight:700}
 #manhoja{background:var(--p2);border-radius:14px;padding:16px 22px;min-height:392px;display:flex;flex-direction:column;gap:10px}#manhoja h3{font-size:22px}#manhoja ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}#manhoja li{display:grid;grid-template-columns:38px minmax(0,1fr) 38px;gap:12px;align-items:center;min-height:52px;padding:6px 12px;border-radius:12px;background:var(--p1);line-height:1.35}#manhoja li i{font-style:normal;font-weight:700;font-size:18px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--m)}#manhoja li b,#manhoja .nota b{color:var(--m2)}.manojo{margin-top:auto!important;color:var(--v);font-size:14px;line-height:1.35}
 #ensayar .fichas{width:fit-content;max-width:100%;margin-inline:auto;gap:4px;padding:4px;border-radius:26px;background:#0d0d10}#ensayar .fichas button{border-radius:22px;background:none;padding-block:9px;box-shadow:none}#ensayar .fichas button[aria-selected=true]{background:linear-gradient(135deg,#ff4fa8,#e6007e 55%,#a8006b);font-weight:700}
+#manual{padding:14px 26px}#manual>.fila label{display:flex;align-items:center;gap:6px;font-size:14px}#manual>.fila button{min-width:130px}
+#manpasos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:8px}#manpasos button{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;align-items:center;padding:6px 10px;border-radius:12px;background:var(--p2);line-height:1.2}#manpasos button:hover{background:var(--p4)}#manpasos i{font-style:normal;font-weight:700;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--p4)}#manpasos b,#manpasos small{display:block;font-size:13px}#manpasos small{color:var(--t2);font-size:12px;margin-top:2px}#manpasos .hecho i{background:var(--ok);color:#06200f}#manpasos .ahora{box-shadow:inset 0 0 0 2px var(--m)}
+#mancaja{margin-top:10px}#manlista button{padding:7px 8px}#manhoja{padding:12px 22px;gap:8px;min-height:380px}#manhoja li{min-height:48px;padding:4px 12px}#manhoja ol{gap:7px}
+@media(max-height:600px){#manual{padding:10px 26px}#mannota{display:none}#manlista{gap:3px}#manlista button{padding:6px 8px}#manhoja{min-height:360px;padding:8px 22px;gap:6px}#manhoja ol{gap:5px}#manhoja li{min-height:44px;padding:2px 12px}#manual>.fila{margin-top:8px}}
 </style></head><body>
 <header id="barra"><div id="marca"><b>PULSE<i> DMX</i></b><span>BY DJ MIHO</span></div>
 <div id="ritmo" role="group" aria-label="RITMO"><div class="segmento" id="modos"><button data-modo="fijo">BPM fijo</button><button data-modo="tap">Tap</button><button data-modo="sonido">Sonido</button></div><select id="modo" hidden><option value="fijo">BPM</option><option value="tap">Tap</option><option value="sonido">Sonido</option></select>
@@ -166,9 +170,8 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <button data-ir="shows"><svg viewBox="0 0 32 32"><path d="M5 27L20 12M17 9l6 6M24 3v6M21 6h6M8 5v4M6 7h4M26 20v4M24 22h4"/></svg>Crear shows</button>
 <button data-ir="cabina"><svg viewBox="0 0 32 32"><path d="M16 3l12 6v14l-12 6L4 23V9zM4 9l12 6 12-6M16 15v14"/></svg>Cabina 3D</button>
 <button data-ir="luminarias"><svg viewBox="0 0 32 32"><path d="M9 4h14M16 4v4M10 8h12v9a6 6 0 0 1-12 0zM16 26v3M8 24l-2 3M24 24l2 3"/></svg>Luminarias</button>
-<button id="menuguia" title="LOS PASOS PARA DEJARLO TODO LISTO"><svg viewBox="0 0 32 32"><path d="M16 28S6 19 6 12a10 10 0 0 1 20 0c0 7-10 16-10 16z"/><circle cx="16" cy="12" r="3.500"/></svg><span>Guía</span></button>
 <button id="abremanual" title="CÓMO SE USA CADA PARTE DEL PROGRAMA"><svg viewBox="0 0 32 32"><path d="M16 8c-3-3-7-3-12-3v20c5 0 9 0 12 3 3-3 7-3 12-3V5c-5 0-9 0-12 3zM16 8v20"/></svg>Manual</button>
-<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 32<br>29-12-2026</p></nav>
+<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 33<br>29-12-2026</p></nav>
 <main>
 <section id="p-directo"><div id="caja"><div id="paginas"><button id="pagmas" title="CREAR UNA PÁGINA NUEVA DE LA BOTONERA">Crear página</button><div id="pagnav"><button id="pagant" title="PÁGINA ANTERIOR" aria-label="PÁGINA ANTERIOR">◀</button><div id="pagtabs" class="segmento" role="group" aria-label="PÁGINAS DE LA BOTONERA"></div><button id="pagsig" title="PÁGINA SIGUIENTE" aria-label="PÁGINA SIGUIENTE">▶</button><button id="pagnom" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA" aria-label="CAMBIAR EL NOMBRE DE ESTA PÁGINA">✎</button></div><button id="pagmenos" title="ELIMINAR LA PÁGINA QUE ESTÁS VIENDO">Eliminar página</button></div><div id="rejilla"></div>
 <div id="pie"><div id="acciones" class="fila"><button id="elegir">Seleccionar</button><button id="sugabre" aria-pressed="false">Sugerir cambio</button><button id="vercab" aria-pressed="true">Ocultar cabina</button><button id="completa">⛶ Solo botonera</button></div>
@@ -206,7 +209,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 
 <section id="p-luminarias" hidden><div class="cab"><div><h1 id="lumtitulo">Mis luminarias</h1><p class="nota" id="lumnota">Pulsa una luminaria para probarla. En verde, las que ya están configuradas.</p></div><button id="lumvolver" hidden>Volver a mis luminarias</button><button id="lumnueva" class="m">+ Añadir luminaria</button></div><div id="lista"></div><div id="alta" hidden></div><div id="ensayar" hidden></div></section>
 
-<section id="p-ajustes" hidden><div class="cab"><div><h1>Ajustes</h1><p class="nota">Lo que se configura una vez.</p></div><div class="fichas"><button data-ficha="repro">Reproducción</button><button data-ficha="sonido">Sonido</button><button data-ficha="filas">Filas de la botonera</button><button data-ficha="ia">IA</button><button data-ficha="copias">Copias</button><button data-ficha="act">Actualizaciones</button></div><button id="verguia" class="m">Abrir la guía</button></div>
+<section id="p-ajustes" hidden><div class="cab"><div><h1>Ajustes</h1><p class="nota">Lo que se configura una vez.</p></div><div class="fichas"><button data-ficha="repro">Reproducción</button><button data-ficha="sonido">Sonido</button><button data-ficha="filas">Filas de la botonera</button><button data-ficha="ia">IA</button><button data-ficha="copias">Copias</button><button data-ficha="act">Actualizaciones</button></div><button id="verguia" class="m">Abrir el manual</button></div>
 <div data-hoja="repro"><div class="panel"><h2>Al pulsar un show</h2><div class="fila"><label><input id="bucle" type="checkbox" checked> Repetir en bucle</label></div><div class="fila"><label>Empezar <select id="inicio"><option value="1">Desde el paso 1</option><option value="c">Donde lo dejé</option></select></label></div></div>
 <div class="panel"><h2>Qué show manda</h2><p class="nota">Cuando dos shows usan la misma luz, se ve el primero de esta lista.</p><div class="uso"><label>1º <select id="p0"></select></label><label>2º <select id="p1"></select></label><label>3º <select id="p2"></select></label></div></div></div>
 <div data-hoja="sonido"><div class="dos"><div class="panel"><h2>Media del audio</h2><p class="nota">Los BPM y los momentos de la canción salen de la media de los últimos segundos, no de un pico suelto.</p>
@@ -244,15 +247,15 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <h3 class="tit">Colores</h3><div id="chips" class="lineas" role="group" aria-label="COLORES"></div><h3 class="tit">Filtros</h3><div id="filtros" class="lineas" role="group" aria-label="FILTROS"></div><h3 class="tit">Propuestas</h3><div id="ideas" class="lineas" role="group" aria-label="PROPUESTAS"></div><h3 class="tit"><label for="desc">Explica con tus palabras lo que quieres</label><button id="iaya" hidden></button></h3><textarea id="desc"></textarea><div id="entendido" role="status"></div><p id="avisopot" style="color:var(--av);margin-top:8px"></p><p id="avisocrear" role="alert" style="color:var(--av)"></p></div>
 <div class="fila"><button id="volver">Volver</button><button id="cancelar">Cancelar</button><button id="iasalta" hidden>Crear ya, sin esperar</button><button id="c24" class="m">Crear</button></div></dialog>
 <dialog id="hechos" aria-labelledby="hechost"><h2 id="hechost"></h2><p class="nota" id="hechosn"></p><div id="hechosl" class="reparto"></div><div class="fila"><button id="hechosok" class="m">Ver la botonera</button></div></dialog>
-<dialog id="manual" aria-labelledby="mantit"><h2 id="mantit">Manual</h2><p class="nota">Cómo se usa cada parte. Lee solo el tema que necesites.</p><div id="mancaja"><div id="manlista" role="group" aria-label="TEMAS"></div><div id="manhoja"></div></div><div class="fila"><button id="manantes">◀ Anterior</button><button id="manir" class="m"></button><button id="mansigue">Siguiente ▶</button><button id="mancierra">Cerrar</button></div></dialog>
-<dialog id="guia" aria-labelledby="guiat"><h2 id="guiat">Guía para empezar</h2><p class="nota">Los pasos para dejarlo todo listo. En verde, lo que ya tienes hecho.</p><div id="guiacaja"></div></dialog>
+<dialog id="manual" aria-labelledby="mantit"><h2 id="mantit">Manual</h2><p class="nota" id="mannota"></p><div id="manpasos" role="group" aria-label="PASOS PARA EMPEZAR"></div><div id="mancaja"><div id="manlista" role="group" aria-label="TEMAS"></div><div id="manhoja"></div></div><div class="fila"><button id="manantes">◀ Anterior</button><button id="manir" class="m"></button><button id="mansigue">Siguiente ▶</button><button id="mancierra">Cerrar</button><label title="PODRÁS ABRIRLO SIEMPRE DESDE «MANUAL» EN EL MENÚ"><input id="mannomas" type="checkbox"> No mostrar al iniciar</label></div></dialog>
+
 <dialog id="ruedadlg" aria-labelledby="ruedat"><h2 id="ruedat">Rueda de colores</h2><p class="nota">Pon cada color con un número de su tramo en el manual. Deja en blanco lo que no uses.</p><div id="ruedacaja"></div><div class="fila"><button id="ruedaok" class="m">Listo</button></div></dialog>
 <dialog id="nuevaversion" aria-labelledby="nvtit"><h2 id="nvtit"></h2><p class="nota" id="nvnota"></p><ul id="nvlista"></ul><div class="avance" id="nvvia" hidden><u></u></div><p id="nvaviso" role="status"></p><div class="fila"><button id="nvsi" class="m">Descargar</button><button id="nvno">Más tarde</button><button id="nvmas">Más mejoras ▶</button></div></dialog>
 <dialog id="fotodlg" aria-label="FOTO DEL MANUAL"></dialog>
 <dialog id="nombredlg" aria-labelledby="nombredlgt"><p id="nombredlgt"></p><div class="fila"><input id="nombredlgi" maxlength="24" style="flex:1" aria-label="NOMBRE DE LA PÁGINA"></div><div class="fila"><button id="nombredlgok" class="m">Guardar</button><button id="nombredlgno">Cancelar</button></div></dialog>
 <dialog id="movdlg" aria-labelledby="movt"><div id="movcab"><h2 id="movt">Movimientos de las cabezas</h2><span class="nota" id="movn"></span></div><div id="movl"></div><div class="fila" id="movpie"><p class="nota" id="movd"></p><button id="movno">Automático</button><button id="movtodos">Marcar todos</button><button id="movok" class="m">Listo</button></div></dialog>
 <dialog id="pregunta2" aria-labelledby="preguntat"><p id="preguntat"></p><div class="fila"><button id="preguntasi" class="m">Sí, seguir</button><button id="preguntano">Cancelar</button></div></dialog>
-<dialog id="bienvenida" aria-labelledby="bien"><h2 id="bien">Bienvenido a Pulse DMX</h2><p id="bientxt" class="nota" style="margin-top:10px"></p><p id="bienojo" class="nota" style="margin-top:8px;color:var(--av)"></p><div class="opciones"><button id="bientraer"><b>Traer mis datos</b><span>Copia lo de la versión anterior, que se queda como está</span></button><button id="biencopia"><b>Cargar una copia</b><span>Un archivo guardado con «Guardar copia de todo»</span></button><button id="biencero"><b>Empezar de cero</b><span>Una guía te lleva paso a paso: cable, luminarias, botonera, shows y cabina</span></button><button id="bienmanual"><b>Ver el manual</b><span>Cómo se usa el programa, en temas cortos y sencillos</span></button></div></dialog>
+<dialog id="bienvenida" aria-labelledby="bien"><h2 id="bien">Bienvenido a Pulse DMX</h2><p id="bientxt" class="nota" style="margin-top:10px"></p><p id="bienojo" class="nota" style="margin-top:8px;color:var(--av)"></p><div class="opciones"><button id="bientraer"><b>Traer mis datos</b><span>Copia lo de la versión anterior, que se queda como está</span></button><button id="biencopia"><b>Cargar una copia</b><span>Un archivo guardado con «Guardar copia de todo»</span></button><button id="biencero"><b>Empezar de cero</b><span>El manual te lleva paso a paso: cable, luminarias, shows y cabina</span></button></div></dialog>
 <section id="editor" hidden><div class="cab"><div><h1 id="titulo"></h1></div><div class="fila"><button id="borrar">Borrar</button><button id="cerrar">Cerrar</button><button id="crear" class="m">Guardar show</button></div></div>
 <div class="dos"><div class="panel"><div class="par"><label class="c">Nombre <input id="nombre" placeholder="Nombre"></label><label class="c">Tipo de show <select id="tipo"><option value="A">Automático</option><option value="P">Pulsado</option><option value="F">Fijo</option></select></label>
 <label class="c">Color del botón <select id="color" aria-label="Color"><option value="#22cc44">🟢 Verde</option><option value="#ff2222">🔴 Rojo</option><option value="#ffcc00">🟡 Amarillo</option><option value="#2255ff">🔵 Azul</option><option value="#e6007e">🩷 Magenta</option><option value="#aa33dd">🟣 Morado</option><option value="#ff8800">🟠 Naranja</option><option value="#ffffff">⚪ Blanco</option><option value="">⚫ Sin color</option></select></label><label class="c">Pasos del bucle <select id="largo"><option>96</option><option selected>128</option><option>160</option></select></label></div><label class="c">Luz del botón <select id="led" aria-label="Luz del botón"><option value="A">Fija, parpadea al activar</option><option value="P">Parpadeo rápido, se apaga al pulsar</option><option value="F">Fija, se apaga al activar</option></select></label>
@@ -962,8 +965,6 @@ const lugarDe=i=>'botón '+(i+1)+(paginas>1?' de '+(nombresPag[i>>6]?'«'+nombre
 const apretados=new Map();
 function apretar(c,de='r'){const i=c+pag*64;apretados.set(de+c,i);pulsar(i)}
 function levantar(c,de='r'){const k=de+c,i=apretados.get(k);if(i==null)return;apretados.delete(k);soltar(i)}
-// Flechas izquierda y derecha: en la APC mini, encima de los faders 3 y 4; en la mk2, encima del 7 y del 8
-const flechasApc=n=>/mk2/i.test(n)?[106,107]:[66,67];
 function verPaginas(){
   $('pagtabs').replaceChildren(...Array.from({length:paginas},(_,k)=>{const b=boton(k==pag||paginas<4&&Array.from({length:paginas},(_,j)=>nombrePag(j)).join('').length<28?paginas>5?nombresPag[k]||String(k+1):nombrePag(k):String(k+1),()=>irPagina(k));b.ondblclick=pideNombrePag;b.title='PÁGINA '+(k+1)+(nombresPag[k]?' «'+nombresPag[k].toUpperCase()+'»':'')+': BOTONES DEL '+(k*64+1)+' AL '+(k*64+64);b.setAttribute('aria-pressed',k==pag);return b}));
   $('pagtabs').classList.toggle('muchas',paginas>5);$('pagant').disabled=pag<1;$('pagsig').disabled=pag>=paginas-1;$('pagmas').disabled=paginas>=TOPEPAG;$('pagmenos').disabled=paginas<2}
@@ -1446,7 +1447,17 @@ $('cerrar').onclick=()=>$('editor').hidden=true;
 const apagar=()=>Object.keys(activos).forEach(parar);$('off').onclick=()=>{ensayo=null;$('auto').checked=false;apagar()};
 
 // Botonera: el clic derecho edita. El parpadeo se hace por programa.
-const APC={rojo:[3,5],verde:[1,21],amarillo:[5,13],azul:[5,45],magenta:[3,53],blanco:[5,3]};
+// Cada botonera: cómo se llama su puerto, qué nota es cada botón (0 arriba a la izquierda), sus flechas y sus colores
+const PALETA={rojo:5,verde:21,amarillo:13,azul:45,magenta:53,blanco:3},notaApc=c=>(7-(c>>3))*8+c%8,celdaApc=n=>n<64?notaApc(n):-1;
+const BOTONERAS=[
+  // Launchpad Mini MK3 en modo Programmer: 11 abajo a la izquierda, 88 arriba a la derecha
+  {id:'lp3',re:/LPMiniMK3|launchpad mini.?mk3/i,puerto:n=>!/DAW/i.test(n),segundo:true,nota:c=>(8-(c>>3))*10+c%8+1,celda:n=>{const x=n%10,y=n/10|0;return x>0&&x<9&&y>0&&y<9?(8-y)*8+x-1:-1},on:0x90,flechas:[93,94],fl:0xB0,flon:3,col:PALETA,
+    empieza:[[0xF0,0,0x20,0x29,2,13,14,1,0xF7]],acaba:[[0xF0,0,0x20,0x29,2,13,14,0,0xF7]]},
+  // Las Launchpad Mini anteriores solo tienen luz roja y verde: el azul, el magenta y el blanco se cambian por tonos suyos
+  {id:'lp1',re:/launchpad mini/i,nota:c=>(c>>3)*16+c%8,celda:n=>n<120&&n%16<8?(n>>4)*8+n%16:-1,on:0x90,flechas:[106,107],fl:0xB0,flon:60,col:{rojo:15,verde:60,amarillo:62,azul:28,magenta:13,blanco:63},empieza:[[0xB0,0,0],[0xB0,0,1]],acaba:[[0xB0,0,0]]},
+  {id:'apc2',re:/apc.*mk2/i,puerto:n=>!/notes|MIDI(IN|OUT)[0-9]/i.test(n),nota:notaApc,celda:celdaApc,on:0x96,flechas:[106,107],fl:0x90,flon:1,col:PALETA},
+  {id:'apc1',re:/apc/i,nota:notaApc,celda:celdaApc,on:0x90,flechas:[66,67],fl:0x90,flon:1,col:{rojo:3,verde:1,amarillo:5,azul:5,magenta:3,blanco:5}}];
+let bot=null,entradasMidi=[],salidasMidi=[],accesoMidi=null;const hundidos=new Set(),mandaMidi=m=>salidasMidi.forEach(o=>{try{o.send(m)}catch(e){}});
 function tono(hex){const[r,g,b]=[1,3,5].map(i=>parseInt(hex.substr(i,2),16));return r>180&&g>180&&b>180?'blanco':b>r&&b>g?'azul':r>150&&g>120?'amarillo':g>r?'verde':b>90?'magenta':'rojo'}
 let previo=[];
 // Cada botón es una goma con luz detrás: solo se toca el dibujo cuando algo ha cambiado
@@ -1460,16 +1471,32 @@ setInterval(()=>{avanzar();vigilaAuto();const t=performance.now();
     if(s){if(s.led=='A'&&on){const a=activos[i];luz=(a.pos||0)%a.paso<a.paso/2}if(s.led=='F')luz=!on;if(s.led=='P')luz=!on&&t%200<100}
     const a=activos[i],largo=s?.largo||128;
     pintarBoton(b,i,s,a,luz,a?(Math.floor((a.pos||0)/a.paso)%largo+1):0,largo);
-    if(salidaMidi){const mk2=/mk2/i.test(salidaMidi.name),v=luz&&s.color?APC[tono(s.color)][mk2?1:0]:0;
-      if(previo[c]!==v){previo[c]=v;salidaMidi.send([mk2?0x96:0x90,(7-(c>>3))*8+c%8,v])}}});
+    if(bot){const v=luz&&s.color?bot.col[tono(s.color)]:0;if(previo[c]!==v){previo[c]=v;mandaMidi([bot.on,bot.nota(c),v])}}});
   // Las dos flechas se encienden cuando hay página hacia ese lado
-  if(salidaMidi)flechasApc(salidaMidi.name).forEach((n,k)=>{const v=(k?pag<paginas-1:pag>0)?1:0;if(previo[64+k]!==v){previo[64+k]=v;salidaMidi.send([0x90,n,v])}});
+  if(bot)bot.flechas.forEach((n,k)=>{const v=(k?pag<paginas-1:pag>0)?bot.flon:0;if(previo[64+k]!==v){previo[64+k]=v;mandaMidi([bot.fl,n,v])}});
   const son=$('modo').value=='sonido',late=son?oido.bpm:$('modo').value=='fijo'||tapBpm;if(son){const x=!micro?'':oido.bpm?Math.round(oido.bpm)+' BPM':'Buscando…';if($('oidobpm').textContent!=x)$('oidobpm').textContent=x}[...$('pulso').children].forEach((e,i)=>e.classList.toggle('si',!!late&&((Math.floor(fase)%4)+4)%4==i));
 },50);
-$('midi').onclick=async()=>{try{const m=await navigator.requestMIDIAccess(),busca=x=>[...x.values()].find(p=>/apc/i.test(p.name)),en=busca(m.inputs);salidaMidi=busca(m.outputs);
-  if(!en||!salidaMidi)return estado('No encuentro la botonera MIDI. Por ahora funciona con la Akai APC mini.');previo=[];
-  const flechas=flechasApc(en.name);
-  en.onmidimessage=({data:[e,n,v]})=>{const tipo=e&0xf0,f=flechas.indexOf(n);if(f>=0){if(tipo==0x90&&v)irPagina(pag+(f?1:-1));return}if(n>63)return;const c=(7-(n>>3))*8+n%8;if(tipo==0x90&&v){if(shows[c+pag*64])apretar(c,'m')}else if(tipo==0x80||tipo==0x90)levantar(c,'m')};estado('Botonera MIDI conectada: '+en.name+'. Las flechas ◀ ▶ cambian de página.')}catch(e){estado('No se ha podido abrir el MIDI.')}};
+// Los puertos de una botonera: si tiene varios, el que lleva los botones; si no se distingue, todos
+function puertosDe(m,B){const de=x=>{const t=[...x.values()].filter(p=>p.state!='disconnected'&&BOTONERAS.find(b=>b.re.test(p.name))==B);let u=t.filter(p=>!B.puerto||B.puerto(p.name));if(!u.length)u=t;
+  // En Windows los botones de la Launchpad Mini MK3 van por el segundo puerto
+  const dos=B.segundo?u.filter(p=>/MIDI(IN|OUT)2/i.test(p.name)):[];return dos.length?dos:B.segundo?u:u.slice(0,1)};return [de(m.inputs),de(m.outputs)]}
+const sueltaMidi=()=>{hundidos.forEach(c=>levantar(c,'m'));hundidos.clear()};
+function oyeMidi({data:[e,n,v]}){const tipo=e&0xf0,f=tipo==bot?.fl?bot.flechas.indexOf(n):-1;if(!bot)return;
+  if(f>=0){if(v)irPagina(pag+(f?1:-1));return}
+  if(tipo!=0x90&&tipo!=0x80)return;const c=bot.celda(n);if(c<0)return;
+  if(tipo==0x90&&v){if(!hundidos.has(c)){hundidos.add(c);if(shows[c+pag*64])apretar(c,'m')}}else if(hundidos.delete(c))levantar(c,'m')}
+let turnoMidi=0;
+async function conectaMidi(){const turno=++turnoMidi;try{let m=await navigator.requestMIDIAccess(),nota='';if(turno!=turnoMidi)return;const B=BOTONERAS.find(b=>puertosDe(m,b).every(x=>x.length));
+  if(!B)return estado('No encuentro tu botonera, o no funciona con este programa. Puedes usar el ratón.');
+  if(B.id=='lp3')try{m=await navigator.requestMIDIAccess({sysex:true})}catch(e){nota=' Falta un paso: en la botonera, mantén «Session» y aprieta el último botón de la derecha.'}
+  if(turno!=turnoMidi)return;
+  sueltaMidi();entradasMidi.forEach(p=>p.onmidimessage=null);if(accesoMidi)accesoMidi.onstatechange=null;
+  const [en,sal]=puertosDe(m,B);if(!en.length||!sal.length)return estado('La botonera se ha desenchufado.');
+  accesoMidi=m;bot=B;entradasMidi=en;salidasMidi=sal;salidaMidi=sal[0];previo=[];(B.empieza||[]).forEach(mandaMidi);en.forEach(p=>p.onmidimessage=oyeMidi);
+  // Si se desenchufa, se sueltan los pulsados; al volver a enchufarla sigue sola
+  m.onstatechange=({port})=>{if(!B.re.test(port.name))return;if(port.state=='disconnected'){if(salidasMidi.includes(port)||entradasMidi.includes(port)){sueltaMidi();bot=null}}else if(!bot&&puertosDe(m,B).every(x=>x.length))conectaMidi()};
+  estado('Botonera conectada. Las flechas ◀ ▶ cambian de página.'+nota)}catch(e){estado('No se ha podido abrir el MIDI.')}}
+$('midi').onclick=conectaMidi;addEventListener('pagehide',()=>{if(bot)(bot.acaba||[]).forEach(mandaMidi)});
 $('pulso').onclick=()=>alinear(true);
 let toques=[];$('tap').onclick=()=>{const t=performance.now();if(t-toques.at(-1)>2000)toques=[];toques.push(t);toques=toques.slice(-9);alinear();
   if(toques.length>1){tapBpm=Math.round(60000*(toques.length-1)/(t-toques[0]));$('tapinfo').textContent=tapBpm+' BPM aprendidos'}};
@@ -2809,7 +2836,7 @@ function traerDatos(){
     // Las luminarias añadidas aquí se quedan, con sus pruebas
     grabar('lum2',{...leer('lum2',{}),...misPruebas});grabar('equipo',[...deSerie(),...mias]);grabar('empezado',1);location.reload()}catch(e){estado('El navegador no ha podido guardar los datos. Usa una copia.')}}
 $('traer').onclick=async()=>{if(await preguntar(`SE TRAERÁN ${contar('shows')} SHOWS Y ${contar('cabina2')} OBJETOS DE LA CABINA. SUSTITUIRÁN LO QUE TIENES EN PULSE DMX. ¿SEGUIR?`))traerDatos()};
-$('bientraer').onclick=traerDatos;$('biencopia').onclick=()=>$('imp').click();$('biencero').onclick=()=>{grabar('equipo',equipo);grabar('empezado',1);$('bienvenida').close();abrirGuia(true)};
+$('bientraer').onclick=traerDatos;$('biencopia').onclick=()=>$('imp').click();$('biencero').onclick=()=>{grabar('equipo',equipo);grabar('empezado',1);$('bienvenida').close();abrirManual(1)};
 $('imp').addEventListener('change',()=>{if($('bienvenida').open){if(equipo.length)grabar('equipo',equipo);grabar('empezado',1);$('bienvenida').close()}});
 // ---------- Leer la tabla DMX de un manual ----------
 const TINTAS=[['red',/\bred\b|\broj[oa]\b|^r ?dim|\brouge\b/,'rojo'],['green',/\bgre+[nr]?\b|\bverde\b|^g ?dim|\bvert\b/,'verde'],['blue',/\bblue\b|\bazul\b|^b ?dim|\bbleu\b/,'azul'],['white',/\bwhite\b|\bblanc[oa]\b|^w ?dim/,'blanco'],['amber',/\bamber\b|\bambar\b|^a ?dim/,'ambar'],['uv',/\buv\b|ultra ?vio|black ?light/,'uv']];
@@ -3146,46 +3173,46 @@ function leerFxt(texto){
   const hay=r=>canales.some(c=>c.r==r),tipo=hay('humo')?'humo':/laser|láser/i.test(n)||hay('gobo')&&!hay('pan')?'laser':hay('pan')&&hay('tilt')?hay('gobo')?'gobo':'cabeza':/bar(ra)?\b|lcd/i.test(n)||canales.filter(c=>c.r=='rojo').length>1?'barra':/strob/i.test(n)?'strobo':'par';
   return{tipo,n:n.slice(0,28),canales,pag:0}}
 
-// ---------- Guía para empezar de cero ----------
+// ---------- Pasos para empezar de cero: van arriba en el manual ----------
 const hechas=()=>L.filter(d=>buenas(d).length).length;
-const PASOS=[['Conecta el cable DMX','Enchúfalo al ordenador y cierra otros programas de luces.',()=>!!puerto,()=>$('con').onclick(),'Conectar'],
-  ['Añade y prueba tus luminarias','Dile al programa qué luces tienes y confirma lo que hace cada una.',()=>L.length>0&&hechas()==L.length,()=>L.length?ir('luminarias'):abrirAlta(),'Ir a luminarias'],
-  ['Conecta la botonera MIDI','Si no tienes, sáltate este paso y usa el ratón.',()=>!!salidaMidi,()=>$('midi').onclick(),'Conectar'],
-  ['Crea tus shows','Elige para qué momento son y el programa los hace por ti.',()=>Object.keys(shows).length>0,()=>ir('shows'),'Ir a crear shows'],
-  ['Monta tu cabina 3D','Coloca tus luces y tus muebles para ver los shows antes de lanzarlos.',()=>cabina.length>0,()=>ir('cabina'),'Ir a la cabina'],
-  ['Conecta la IA (opcional)','Gratis y dentro de tu ordenador: diseña los shows con lo que tú escribes. Sin ella también funciona todo.',()=>olEstado=='lista',()=>{ir('ajustes');document.querySelector('[data-ficha="ia"]').click()},'Ir a la IA']];
-function verGuia(){
-  const hecho=PASOS.map(p=>p[2]()),ahora=hecho.indexOf(false);$('menuguia').lastChild.textContent='Guía '+hecho.filter(x=>x).length+'/'+PASOS.length;if(!$('guia').open)return;
-  const firma=hecho.join()+L.length+hechas();if($('guiacaja').dataset.f==firma)return;$('guiacaja').dataset.f=firma;
-  $('guiacaja').replaceChildren(...PASOS.map(([t,q,,hacer,b],i)=>{const f=crear('div','','guiap'+(hecho[i]?' hecho':i==ahora?' ahora':'')),x=crear('div');x.append(crear('b',t),crear('p',i==1&&L.length?hechas()+' de '+L.length+' con pruebas hechas.':q,'nota'));
-    f.append(crear('i',hecho[i]?'✓':String(i+1)),x,boton(hecho[i]&&(i==0||i==2)?'Conectado':b,()=>{if(i==0||i==2){hacer();return}$('guia').close();hacer();if(!hecho[i])estado('Cuando acabes, pulsa «Guía» en el menú para seguir.')},i==ahora?'m':''));f.lastChild.disabled=hecho[i]&&(i==0||i==2);return f}));
-  const f=crear('div','','fila');f.append(boton(ahora<0?'Terminar':'Seguir luego',()=>$('guia').close(),ahora<0?'m':''),boton('Ver el manual',abrirManual));const nomas=crear('label'),ck=crear('input');ck.type='checkbox';ck.checked=!leer('guiainicio',true);ck.onchange=()=>grabar('guiainicio',!ck.checked);nomas.append(ck,' No volver a mostrar al iniciar');nomas.title='PODRÁS ABRIRLA SIEMPRE DESDE «GUÍA» EN EL MENÚ O DESDE AJUSTES';f.append(nomas);f.style.marginBottom=0;$('guiacaja').append(f)}
+const PASOS=[['Cable',()=>!!puerto,()=>'cable'],['Luminarias',()=>L.length>0&&hechas()==L.length,()=>L.length?'probar':'alta'],['Shows',()=>Object.keys(shows).length>0,()=>'shows'],
+  ['Cabina 3D',()=>cabina.length>0,()=>'cabina'],['Botonera MIDI',()=>!!salidaMidi&&salidaMidi.state!='disconnected',()=>'midi',1],['IA',()=>olEstado=='lista',()=>'ia',1]];
 // ---------- Manual: un tema por hoja, con cuatro pasos como mucho ----------
 // Lo que va entre «» son botones o nombres del programa, y sale destacado
 const MANUAL=[
- {n:'Conectar las luces',ve:['Conectar el cable',()=>$('con').onclick()],q:'Un solo cable lleva las órdenes a todas las luces.',p:['Enchufa el cable USB a DMX al ordenador y el otro extremo a la primera luz.','De esa luz saca otro cable a la siguiente, y así una detrás de otra.','Cierra FreeStyler o cualquier otro programa de luces.','Pulsa «Conectar cable», arriba, y elige el cable en la lista. Cuando conecta, su punto rojo se pone verde.'],c:'¿Aún no tienes las luces a mano? Puedes crear shows y verlos en la cabina 3D sin conectar nada.'},
- {n:'Añadir una luz',ir:'luminarias',ve:['Añadir luminaria',()=>abrirAlta()],q:'El programa necesita saber qué luces tienes. Se hace una sola vez.',p:['Pulsa «+ Añadir luminaria».','Haz una foto a la tabla de canales DMX de su manual y cárgala, o elige qué tipo de luz es.','Ponle un nombre y su dirección: el número DMX que tiene puesto el aparato.','Repasa qué hace cada canal. Si dudas con uno, déjalo en «No usar».'],c:'La dirección es como el número de una casa: cada luz tiene el suyo, y el programa te avisa si dos se pisan.'},
- {n:'Probar una luz',ve:['Ir a luminarias',()=>ir('luminarias')],q:'Así el programa aprende qué hace de verdad cada luz. Necesita el cable conectado.',p:['Entra en «Luminarias» y pincha la luz.','Pulsa «Probar» y mira qué hace.','Responde «Sí, lo hace» o «No lo hace». Si no lo sabes, pulsa «Saltar».','Cuando has respondido todo, la luz sale en verde: «Configurada».'],c:'No puedes estropear nada por responder mal: las pruebas se pueden repetir cuando quieras.'},
- {n:'Crear shows',ir:'shows',ve:['Crear un show',()=>{ir('shows');abrirCrear()}],q:'Un show es lo que hacen las luces al pulsar un botón. Los hace el programa: tú solo eliges.',p:['Elige «Un show individual» o «Un grupo de shows».','Elige el momento. «Bajón»: la parte tranquila. «Subidón»: cuando va creciendo. «Drop»: la parte fuerte.','Deja marcadas las luces que quieras usar.','Pincha un botón libre, elige una propuesta y pulsa «Crear».'],c:'¿No te convence uno? En «Directo», pulsa «Sugerir cambio» y escribe qué quieres distinto. También puedes deshacerlo.'},
+ {n:'Conectar las luces',id:'cable',ve:['Conectar el cable',()=>$('con').onclick()],q:'Un solo cable lleva las órdenes a todas las luces.',p:['Enchufa el cable USB a DMX al ordenador y el otro extremo a la primera luz.','De esa luz saca otro cable a la siguiente, y así una detrás de otra.','Cierra FreeStyler o cualquier otro programa de luces.','Pulsa «Conectar cable», arriba. Si sale una lista, elige el cable. Cuando conecta, su punto rojo se pone verde.'],c:'¿Aún no tienes las luces a mano? Puedes crear shows y verlos en la cabina 3D sin conectar nada.'},
+ {n:'Añadir una luz',id:'alta',ir:'luminarias',ve:['Añadir luminaria',()=>abrirAlta()],q:'El programa necesita saber qué luces tienes. Se hace una sola vez.',p:['Pulsa «+ Añadir luminaria».','Haz una foto a la tabla de canales DMX de su manual y cárgala, o elige qué tipo de luz es.','Ponle un nombre y su dirección: el número DMX que tiene puesto el aparato.','Repasa qué hace cada canal. Si dudas con uno, déjalo en «No usar».'],c:'La dirección es como el número de una casa: cada luz tiene el suyo, y el programa te avisa si dos se pisan.'},
+ {n:'Probar una luz',id:'probar',ve:['Ir a luminarias',()=>ir('luminarias')],q:'Así el programa aprende qué hace de verdad cada luz. Necesita el cable conectado.',p:['Entra en «Luminarias» y pincha la luz.','Pulsa «Probar» y mira qué hace.','Responde «Sí, lo hace» o «No lo hace». Si no lo sabes, pulsa «Saltar».','Cuando has respondido todo, la luz sale en verde: «Configurada».'],c:'No puedes estropear nada por responder mal: las pruebas se pueden repetir cuando quieras.'},
+ {n:'Crear shows',id:'shows',ir:'shows',ve:['Crear un show',()=>{ir('shows');abrirCrear()}],q:'Un show es lo que hacen las luces al pulsar un botón. Los hace el programa: tú solo eliges.',p:['Elige «Un show individual» o «Un grupo de shows».','Elige el momento. «Bajón»: la parte tranquila. «Subidón»: cuando va creciendo. «Drop»: la parte fuerte.','Deja marcadas las luces que quieras usar.','Pincha un botón libre, elige una propuesta y pulsa «Crear».'],c:'¿No te convence uno? En «Directo», pulsa «Sugerir cambio» y escribe qué quieres distinto. También puedes deshacerlo.'},
  {n:'Usarlo en directo',ir:'directo',ve:['Ir a directo',()=>ir('directo')],q:'Aquí se maneja todo durante la sesión.',p:['Pulsa un botón para encender su show. Púlsalo otra vez para apagarlo.','Pon el ritmo arriba: escribe los BPM, márcalos con «Tap» o deja que los escuche con «Sonido».','¿Quieres que lo haga solo? En «Sonido», marca «Cambiar de show solo».','«Apagar todo» apaga todas las luces al momento.'],c:'Los shows fijos se suman al que esté sonando. Los pulsados duran solo mientras aprietas el botón.'},
  {n:'Humo',humo:1,ve:['Máquinas de humo',()=>{ir('shows');ficha($('p-shows'),'humo')}],q:'El humo solo sale con los shows de humo. Los demás usan esas máquinas solo como luz.',p:['En «Máquinas de humo», pon la fuerza, cada cuántos minutos dispara y cuántos segundos dura.','En «Crear shows», elige «Show de humo».','«Fijo» dispara solo cada varios minutos. «Pulsado», cada vez que aprietas.'],c:'Empieza con poca fuerza y ve subiendo. Ningún disparo dura más de 4 segundos seguidos.'},
- {n:'Cabina 3D',ir:'cabina',ve:['Ir a la cabina',()=>ir('cabina')],q:'Es un dibujo de tu sala para ver los shows sin encender nada. No es obligatorio.',p:['En «Sala», pon las medidas en centímetros.','En «Objetos», elige en la lista tus luces y tus muebles para añadirlos.','Pincha un objeto y arrástralo a su sitio. En «Girar» lo orientas.','Lanza un show en «Directo» y míralo en la cabina.'],c:'Cuanto más se parezca a tu sala, mejor sabrá el programa adónde apuntan las cabezas móviles.'},
- {n:'Botonera MIDI',ve:['Conectar la botonera',()=>$('midi').onclick()],q:'Si tienes una Akai APC mini, sus botones son los mismos que ves en la pantalla. Si no, usa el ratón.',p:['Enchúfala al ordenador por USB.','Pulsa «Botonera MIDI», arriba, y da permiso si te lo pide.','Cada botón de la APC lanza el show que está en su mismo sitio.','Las flechas de encima de los faders 3 y 4 cambian de página.'],c:'Los colores de los botones de la APC son los que pones a cada show.'},
+ {n:'Cabina 3D',id:'cabina',ir:'cabina',ve:['Ir a la cabina',()=>ir('cabina')],q:'Es un dibujo de tu sala para ver los shows sin encender nada. No es obligatorio.',p:['En «Sala», pon las medidas en centímetros.','En «Objetos», elige en la lista tus luces y tus muebles para añadirlos.','Pincha un objeto y arrástralo a su sitio. En «Girar» lo orientas.','Lanza un show en «Directo» y míralo en la cabina.'],c:'Cuanto más se parezca a tu sala, mejor sabrá el programa adónde apuntan las cabezas móviles.'},
+ {n:'Botonera MIDI',id:'midi',ve:['Conectar la botonera',()=>$('midi').onclick()],q:'Los botones de tu botonera hacen lo mismo que los de la pantalla. Es opcional: también puedes usar el ratón.',p:['Enchúfala al ordenador por USB.','Pulsa «Botonera MIDI», arriba, y da permiso si te lo pide.','Cada botón lanza el show que está en su mismo sitio.','Sus flechas cambian de página.'],c:'No todas las botoneras funcionan. Si la tuya no conecta, usa el ratón: puedes hacer lo mismo.'},
+ {n:'IA (opcional)',id:'ia',ve:['Ir a la IA',()=>{ir('ajustes');ficha($('p-ajustes'),'ia')}],q:'Entiende mejor lo que escribes al crear shows. Es gratis y sin ella también funciona todo.',p:['Entra en «Ajustes», «IA». El programa busca Ollama, que es la IA que usa.','Si no lo tienes, sigue los pasos que salen en esa pantalla para instalarlo.','Al crear un show, escribe con tus palabras lo que quieres.'],c:'Lo que escribes no sale de tu ordenador.'},
  {n:'Si algo falla',ve:['Guardar una copia',()=>{ir('ajustes');ficha($('p-ajustes'),'copias')}],q:'Casi siempre es una de estas cuatro cosas.',p:['No se enciende nada: mira que «Cable conectado» esté en verde y que las luces tengan corriente.','Se enciende otra luz: revisa que la dirección del aparato sea la misma que en el programa.','Una luz hace cosas raras: entra en «Luminarias» y repite sus pruebas.','No sigue la música: usa «Tap» o cambia la entrada en «Ajustes», «Sonido».'],c:'Guarda de vez en cuando una copia en «Ajustes», «Copias». Con ella lo recuperas todo.'}];
 let temaMan=0;const temasMan=()=>MANUAL.filter(t=>!t.humo||L.some(d=>d.humo));
 const conMarcas=(e,t)=>{t.split(/«([^»]*)»/).forEach((x,i)=>e.append(i%2?crear('b',x):x));return e};
+let firmaMan='';
+function verPasos(si){
+  if(!$('manual').open&&!si)return;const h=PASOS.map(p=>p[1]()),t=temasMan()[temaMan],f=h.join()+hechas()+L.length+t.id;if(f==firmaMan&&!si)return;firmaMan=f;
+  const falta=PASOS.findIndex((p,i)=>!h[i]&&!p[3]);
+  $('mannota').textContent=falta<0?'Lo tienes todo listo. Lee solo el tema que necesites.':'Pincha lo que te falta y te explica cómo hacerlo.';
+  $('manpasos').replaceChildren(...PASOS.map(([n,,tema,op],i)=>{const b=boton('',()=>verManual(temasMan().findIndex(t=>t.id==tema()))),x=crear('span');
+    x.append(crear('b',n),crear('small',h[i]?'Listo':i==1&&L.length?hechas()+' de '+L.length+' probadas':op?'Opcional':'Te falta'));b.append(crear('i',h[i]?'✓':String(i+1)),x);
+    b.className=(h[i]?'hecho':i==falta?'ahora':'');return b}))}
+setInterval(verPasos,500);
 function verManual(k){
   const T=temasMan();temaMan=Math.max(0,Math.min(T.length-1,k));const t=T[temaMan];
   $('manlista').replaceChildren(...T.map((x,i)=>{const b=boton(x.n,()=>verManual(i));b.setAttribute('aria-pressed',i==temaMan);return b}));
   const l=crear('ol');l.append(...t.p.map((x,i)=>{const e=crear('li');e.append(crear('i',String(i+1)),conMarcas(crear('span'),x));return e}));
   $('manhoja').replaceChildren(crear('h3',t.n),conMarcas(crear('p','','nota'),t.q),l,conMarcas(crear('p','','manojo'),t.c));
-  $('manir').textContent=t.ve[0];$('manir').onclick=()=>{$('manual').close();if($('bienvenida').open){grabar('equipo',equipo);grabar('empezado',1);$('bienvenida').close()}t.ve[1]()};
-  $('manantes').disabled=!temaMan;$('mansigue').disabled=temaMan==T.length-1}
-// Se abre por el tema de la pantalla en la que estás
-function abrirManual(){const T=temasMan(),k=T.findIndex(t=>t.ir==pantalla);verManual(!L.length||k<0?0:k);if($('guia').open)$('guia').close();if(!$('manual').open)$('manual').showModal()}
-$('abremanual').onclick=$('bienmanual').onclick=abrirManual;$('manantes').onclick=()=>verManual(temaMan-1);$('mansigue').onclick=()=>verManual(temaMan+1);$('mancierra').onclick=()=>$('manual').close();
-function abrirGuia(){delete $('guiacaja').dataset.f;if(!$('guia').open)$('guia').showModal();verGuia()}
-$('menuguia').onclick=$('verguia').onclick=abrirGuia;setTimeout(verGuia);setInterval(verGuia,500);
+  $('manir').textContent=t.ve[0];$('manir').onclick=()=>{$('manual').close();t.ve[1]();if(t.id&&PASOS.some(p=>p[2]()==t.id&&!p[1]())&&!['cable','midi'].includes(t.id))estado('Cuando acabes, vuelve a «Manual» para seguir.')};
+  $('manantes').disabled=!temaMan;$('mansigue').disabled=temaMan==T.length-1;verPasos(1)}
+// Al iniciar se abre por lo primero que falta; si no, por el tema de la pantalla en la que estás
+function abrirManual(inicio){const T=temasMan(),p=PASOS.find(p=>!p[3]&&!p[1]()),k=T.findIndex(t=>(inicio===1||!L.length)&&p?t.id==p[2]():t.ir==pantalla);
+  verManual(Math.max(0,k));$('mannomas').checked=!leer('guiainicio',true);if(!$('manual').open)$('manual').showModal()}
+$('mannomas').onchange=()=>grabar('guiainicio',!$('mannomas').checked);
+$('abremanual').onclick=$('verguia').onclick=abrirManual;$('manantes').onclick=()=>verManual(temaMan-1);$('mansigue').onclick=()=>verManual(temaMan+1);$('mancierra').onclick=()=>$('manual').close();
 
 // ---------- La IA: Ollama ----------
 // Corre dentro del ordenador: el texto no sale de aquí. Lo que se pide con claridad lo entienden las reglas y manda siempre; la IA pone lo demás y nunca toca el humo
@@ -3512,7 +3539,7 @@ $('sugok').onclick=async()=>{const l=listaSug(),t=$('sugtexto').value,b=$('sugok
 $('sugatras').onclick=()=>{const q=cambiosHechos.pop();if(!q)return;q.forEach(([i,s])=>ponShow(i,s));if(!marcadas){irPagina(q[0][0]>>6);$('sugnum').value=q[0][0]+1}verSugerir();$('sugdice').append(crear('b','Deshecho. '),q.length>1?'Los '+q.length+' shows vuelven a estar como antes.':'El show del '+lugarDe(q[0][0])+' vuelve a estar como antes.')};
 // ---------- Actualizaciones ----------
 // SITIO: carpeta pública con versiones.json y los archivos de cada versión. Solo se lee; no se envía ningún dato
-const VERSION=32,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
+const VERSION=33,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
 let novedades=null;
 const textoCorto=(t,n)=>typeof t=='string'?t.slice(0,n):'';
 // versiones.json: [{"v":11,"fecha":"5-1-2027","archivo":"pulse-dmx-v11.html","sha256":"…","bytes":123,"mejoras":["…"]}]
@@ -3550,7 +3577,7 @@ async function buscarVersion(aMano){
   b.disabled=false}
 $('buscaver').onclick=()=>novedades?.length?verNovedades():buscarVersion(true);
 // Lo que trae esta versión
-const MEJORAS=["Manual dentro del programa: temas cortos con pasos sencillos y un botón que te lleva a cada sitio.", "El programa avisa solo cuando hay una versión nueva, enseña las mejoras y la descarga.", "Modo Sonido más estable: usa la media del audio y no hace caso a un pico suelto.", "36 movimientos para elegir en las cabezas móviles al crear o editar un show.", "Pantalla de crear shows más ordenada, con filtros nuevos: colores, luces y velocidad de las cabezas.", "Menús nuevos, todo centrado y títulos en verde.", "Se abre siempre en Directo y pasa a pantalla completa con el primer clic. Con Esc se sale.", "Modo automático: cada show completa sus 128 pasos y el siguiente sale al azar del mismo momento.", "Sección Actualizaciones en Ajustes, con las novedades de cada versión."];
+const MEJORAS=["La guía y el manual ahora son lo mismo: un solo botón «Manual», con lo que te falta por configurar arriba y los temas debajo.", "Tema nuevo en el manual: la IA, que es opcional.", "Funciona con más botoneras MIDI: las reconoce al conectarlas.", "Si la botonera se desenchufa, vuelve a funcionar al enchufarla."];
 $('vertit').textContent='Tienes la versión '+VERSION;$('vermej').replaceChildren(...MEJORAS.map(m=>crear('li',m)));$('pubmej').value=MEJORAS.join('\n');
 // ---------- Publicar: solo en el .exe y solo en el PC que tiene la clave de GitHub ----------
 // La clave la guarda Windows cifrada y esta página no puede leerla. Sin clave no se enseña nada: para ponerla la primera vez, 5 clics en el número de versión
@@ -3610,5 +3637,5 @@ if(!leer('empezado',0)&&!Object.keys(shows).length&&!Object.keys(lum).length){co
   // Los datos viven en el navegador: otro usuario, otro navegador o una vista previa no los ven
   let guarda=true;try{localStorage.setItem('pulsodmx.prueba','1');guarda=localStorage.getItem('pulsodmx.prueba')=='1';localStorage.removeItem('pulsodmx.prueba')}catch(e){guarda=false}
   $('bienojo').textContent=!guarda?'Aquí no se puede guardar nada. Descarga el archivo y ábrelo con Chrome.':si?'':'¿Ya usabas el programa? Aquí no están tus datos, pero no tienen por qué haberse borrado. Cierra esta ventana y ábrelo con el mismo navegador y el mismo usuario de Chrome de siempre (el usuario se ve arriba a la derecha).';$('bienvenida').showModal()}
-else if(leer('guiainicio',true))abrirGuia();
+else if(leer('guiainicio',true))abrirManual(1);
 </script></body></html>

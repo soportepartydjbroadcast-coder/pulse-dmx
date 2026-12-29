@@ -14,7 +14,7 @@ const bw=(a,f)=>a.evaluate(({BrowserWindow},f)=>new Function('w','return '+f)(Br
  await p.screenshot({path:path.join(process.env.FOTOS||os.tmpdir(),'e1.png')});
  await p.evaluate(()=>document.exitFullscreen());await es(700);
  ok('al salir queda ventana normal y no vuelve sola',await p.evaluate(()=>!document.fullscreenElement&&!llenaSola)&&!await bw(a,'w.isFullScreen()'),JSON.stringify(await bw(a,'w.getBounds()')));
- await p.click('#biencero');await es(500);await p.evaluate(()=>{$('guia').close()});await p.click('#p-directo',{position:{x:5,y:5}}).catch(()=>{});await es(300);
+ await p.click('#biencero');await es(500);await p.evaluate(()=>{($('guia')||$('manual')).close()});await p.click('#p-directo',{position:{x:5,y:5}}).catch(()=>{});await es(300);
  ok('no vuelve a pantalla completa con un clic',!await p.evaluate(()=>!!document.fullscreenElement));
  ok('sin acceso a Node',await p.evaluate(()=>typeof require+typeof process)=='undefinedundefined');
  // Guardar y copia
