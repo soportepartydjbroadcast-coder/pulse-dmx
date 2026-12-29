@@ -1,5 +1,19 @@
 [
  {
+  "v": 37,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v37.html",
+  "sha256": "1c96a5c1f614fd4cb90d1781dd3cd6caf7aa695cbc90c163dd5ff63217acfbdd",
+  "bytes": 17977743,
+  "mejoras": [
+   "La luz de cada botón dice qué show tiene: normal, fijo o pulsado. El que suena parpadea al ritmo de la música.",
+   "Las cabezas móviles ya no se mueven a oscuras: cuando descansan, siguen con una luz suave.",
+   "Los subidones duran 64 pasos y el strobo va de menos a más, hasta un final a tope. También los que ya tenías.",
+   "Los botones de humo pulsado echan humo mientras los mantienes, sin límite de tiempo. El humo fijo puede durar hasta 10 segundos.",
+   "Las propuestas de los shows de humo se entienden enteras."
+  ]
+ },
+ {
   "v": 34,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v34.html",

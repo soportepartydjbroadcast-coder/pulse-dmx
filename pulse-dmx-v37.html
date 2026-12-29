@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 34</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 37</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e6007e'/%3E%3Cpath d='M4 17h6l3-9 5 17 4-11 2 3h4' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--f:#111114;--p1:#19191e;--p2:#222228;--p3:#2d2d35;--p4:#3b3b45;--linea:#34343d;--t:#f1f1f5;--t2:#a9a9b5;--m:#e6007e;--m2:#ff4fa8;--ok:#2ecc71;--av:#ffc933;--no:#ff3b47;--r:10px;--barra:72px;--menu:104px;--z:1}
@@ -86,7 +86,7 @@ main{overflow:hidden;min-height:0;padding:16px 20px}main>section{height:100%;dis
 .elige{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;background:var(--p2);border-radius:var(--r);padding:7px 10px;cursor:pointer;box-shadow:inset 0 0 0 2px transparent;font-size:14px;line-height:1.2;color:var(--t2)}.elige input{position:absolute;opacity:0;width:1px;height:1px}.elige .icono{width:44px;height:44px;color:#777783}.elige:hover{background:var(--p3)}
 .elige:has(:checked){box-shadow:inset 0 0 0 2px var(--m);color:#fff}.elige:has(:checked) .icono{color:var(--m2)}.elige:has(:focus-visible){outline:3px solid #fff}.elige:has(:disabled){opacity:.45;cursor:not-allowed}
 .humo{display:grid;grid-template-columns:230px auto auto 1fr;gap:12px 20px;align-items:center;margin:10px 0}.humo>button{justify-self:start}
-#editor.negro .dos>:last-child,#editor.negro label:has(#texto),#editor.negro #entendido2,#editor.negro #ednegro,#editor.negro #edmovs,#editor.negro #cajapotshow,#editor.negro label:has(#largo),#editor.negro label:has(#led),#editor.negro #tipo [value=A]{display:none!important}
+#editor.negro .dos>:last-child,#editor.negro label:has(#texto),#editor.negro #entendido2,#editor.negro #ednegro,#editor.negro #edmovs,#editor.negro #cajapotshow,#editor.negro label:has(#largo),#editor.negro #tipo [value=A]{display:none!important}
 #paso2 [data-clase=o]{grid-column:1/-1}
 .opciones{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:20px 0}.opciones button{display:grid;gap:6px;padding:20px;text-align:left;border:2px solid var(--linea)}.opciones button:hover{border-color:var(--m)}.opciones b{font-size:17px}.opciones span{color:#c4c4ce;font-size:14px}
 dialog{background:var(--p1);color:inherit;border:0;border-radius:18px;padding:26px 30px;width:min(820px,92vw);box-shadow:0 0 0 2px var(--m),0 30px 80px #000}dialog::backdrop{background:#000b}dialog h2{font-size:26px}
@@ -179,7 +179,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <button data-ir="luminarias"><svg viewBox="0 0 32 32"><path d="M9 4h14M16 4v4M10 8h12v9a6 6 0 0 1-12 0zM16 26v3M8 24l-2 3M24 24l2 3"/></svg>Luminarias</button>
 <button data-ir="twitch"><svg viewBox="0 0 32 32"><path d="M6 4h21v14l-6 6h-5l-4 4v-4H6zM14 10v6M21 10v6"/></svg>Twitch</button>
 <button id="abremanual" title="CÓMO SE USA CADA PARTE DEL PROGRAMA"><svg viewBox="0 0 32 32"><path d="M16 8c-3-3-7-3-12-3v20c5 0 9 0 12 3 3-3 7-3 12-3V5c-5 0-9 0-12 3zM16 8v20"/></svg>Manual</button>
-<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 34<br>29-12-2026</p></nav>
+<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 37<br>29-12-2026</p></nav>
 <main>
 <section id="p-directo"><div id="caja"><div id="paginas"><button id="pagmas" title="CREAR UNA PÁGINA NUEVA DE LA BOTONERA">Crear página</button><div id="pagnav"><button id="pagant" title="PÁGINA ANTERIOR" aria-label="PÁGINA ANTERIOR">◀</button><div id="pagtabs" class="segmento" role="group" aria-label="PÁGINAS DE LA BOTONERA"></div><button id="pagsig" title="PÁGINA SIGUIENTE" aria-label="PÁGINA SIGUIENTE">▶</button><button id="pagnom" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA" aria-label="CAMBIAR EL NOMBRE DE ESTA PÁGINA">✎</button></div><button id="pagmenos" title="ELIMINAR LA PÁGINA QUE ESTÁS VIENDO">Eliminar página</button></div><div id="rejilla"></div>
 <div id="pie"><div id="acciones" class="fila"><button id="elegir">Seleccionar</button><button id="sugabre" aria-pressed="false">Sugerir cambio</button><button id="vercab" aria-pressed="true">Ocultar cabina</button><button id="completa">⛶ Solo botonera</button></div>
@@ -198,7 +198,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <div data-hoja="luces"><div class="panel" id="luces"><h2>Cambiar las luminarias de shows que ya has creado</h2><p class="nota">Elige qué shows, marca las luminarias que quieres que usen y pulsa el botón. Sus colores, ritmo y nombre no cambian.</p>
 <div class="fila"><label>Qué shows <select id="quecambio"></select></label><button id="luztodas">Marcar todas</button><button id="luzninguna">Desmarcar todas</button><button id="soltarcol" title="LOS SHOWS ELEGIDOS DEJAN SUS COLORES FIJOS Y VAN CAMBIANDO DE COLOR">Que cambien de color</button><button id="aplicar" class="m">Cambiar</button></div><div id="cuales"></div>
 <div id="listas" class="fila" role="status"><span id="listastxt"></span><button id="darpor" hidden>Ya las probé: usarlas en los shows</button></div></div></div>
-<div data-hoja="humo"><div class="panel"><h2>Máquinas de humo</h2><p class="nota">El humo fijo dispara al encenderlo y después cada vez que pasan sus minutos; el pulsado, siempre que lo pulsas. El fader es la fuerza con la que sale: 0 nada, 255 todo. Al llegar a sus segundos, el disparo se corta solo. Con la ventana minimizada o tapada no hay humo.</p><div id="maquinas"></div><div class="potencia" id="cajapot"><p id="pottxt" class="nota"></p><div class="fila"><button id="pottodos">Poner estos faders a mis shows de humo</button><button id="potnormal">Volver a los valores normales</button></div></div></div>
+<div data-hoja="humo"><div class="panel"><h2>Máquinas de humo</h2><p class="nota">El humo fijo dispara al encenderlo y después cada vez que pasan sus minutos, y dura sus segundos. El pulsado echa humo mientras mantienes el botón, sin límite. El fader es la fuerza con la que sale: 0 nada, 255 todo. Con la ventana minimizada o tapada no hay humo.</p><div id="maquinas"></div><div class="potencia" id="cajapot"><p id="pottxt" class="nota"></p><div class="fila"><button id="pottodos">Poner estos faders a mis shows de humo</button><button id="potnormal">Volver a los valores normales</button></div></div></div>
 </section>
 
 <section id="p-cabina" hidden><div class="cab"><div><h1>Cabina 3D</h1><p class="nota">Pincha un objeto para moverlo. Arrastra para girar la vista.</p></div></div><div class="editor3d"><div class="visor"><div id="hueco-cabina" class="hueco"><div id="marco3d"><canvas id="lienzo" width="900" height="520"></canvas><button id="candado" aria-pressed="false"></button><button id="centrar" hidden>Ver todo</button><div id="zooms"><button id="zmas" aria-label="Acercar" title="ACERCAR">+</button><button id="zmenos" aria-label="Alejar" title="ALEJAR">−</button></div><div id="joystick" tabindex="0" role="group" aria-label="Desplazar la vista" title="DESPLAZAR LA VISTA"><span style="left:50%;top:5px;transform:translateX(-50%)">▲</span><span style="left:50%;bottom:5px;transform:translateX(-50%)">▼</span><span style="left:5px;top:50%;transform:translateY(-50%)">◀</span><span style="right:5px;top:50%;transform:translateY(-50%)">▶</span><div id="palanca"></div></div></div></div>
@@ -248,7 +248,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 </main>
 <dialog id="asistente" aria-labelledby="pregunta"><h2 id="pregunta"></h2>
 <div id="paso1" class="opciones"><button data-uno="1"><b>Un show individual</b><span>Para un solo botón</span></button><button data-uno="0"><b>Un grupo de shows</b><span>Varios botones de golpe, todos distintos</span></button><button data-uno="h"><b>💨 Show de humo</b><span>Fijo, que dispara cada varios minutos, o pulsado con un botón</span></button><button data-uno="o"><b>⬛ Botón de blackout</b><span>Lo apaga todo. Fijo, o solo mientras lo pulsas</span></button></div>
-<div id="paso2" class="opciones"><button data-clase="p"><b>🌙 Bajón / Parada</b><span>Suave, pocas luces, fundidos</span></button><button data-clase="b"><b>📈 Subidón / Build up</b><span>Golpe a golpe, con más luz y más fuerza hasta el final</span></button><button data-clase="d"><b>🔥 Drop / Energía</b><span>Más luces, movimiento y strobo</span></button>
+<div id="paso2" class="opciones"><button data-clase="p"><b>🌙 Bajón / Parada</b><span>Suave, pocas luces, fundidos</span></button><button data-clase="b"><b>📈 Subidón / Build up</b><span>64 pasos, cada vez con más strobo hasta el final</span></button><button data-clase="d"><b>🔥 Drop / Energía</b><span>Más luces, movimiento y strobo</span></button>
 <button data-clase="f"><b>Fijo</b><span>Luz de fondo, se suma a otro show</span></button><button data-clase="k"><b>Pulsado: strobo</b><span>Solo mientras lo pulsas</span></button><button data-clase="h"><b>💨 Show de humo</b><span>Fijo, que dispara cada varios minutos, o pulsado con un botón</span></button><button data-clase="o"><b>⬛ Botón de blackout</b><span>Lo apaga todo. Fijo, o solo mientras lo pulsas</span></button></div>
 <div id="paso5" class="opciones"><button data-humo="1"><b>Humo fijo</b><span>Se queda encendido y dispara solo, cada máquina a su tiempo. Se suma al show que esté sonando</span></button><button data-humo="0"><b>Humo pulsado</b><span>Echa humo cada vez que pulsas el botón, sin esperas</span></button></div>
 <div id="mini" hidden></div>
@@ -270,7 +270,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <dialog id="bienvenida" aria-labelledby="bien"><h2 id="bien">Bienvenido a Pulse DMX</h2><p id="bientxt" class="nota" style="margin-top:10px"></p><p id="bienojo" class="nota" style="margin-top:8px;color:var(--av)"></p><div class="opciones"><button id="bientraer"><b>Traer mis datos</b><span>Copia lo de la versión anterior, que se queda como está</span></button><button id="biencopia"><b>Cargar una copia</b><span>Un archivo guardado con «Guardar copia de todo»</span></button><button id="biencero"><b>Empezar de cero</b><span>El manual te lleva paso a paso: cable, luminarias, shows y cabina</span></button></div></dialog>
 <section id="editor" hidden><div class="cab"><div><h1 id="titulo"></h1></div><div class="fila"><button id="borrar">Borrar</button><button id="cerrar">Cerrar</button><button id="crear" class="m">Guardar show</button></div></div>
 <div class="dos"><div class="panel"><div class="par"><label class="c">Nombre <input id="nombre" placeholder="Nombre"></label><label class="c">Tipo de show <select id="tipo"><option value="A">Automático</option><option value="P">Pulsado</option><option value="F">Fijo</option></select></label>
-<label class="c">Color del botón <select id="color" aria-label="Color"><option value="#22cc44">🟢 Verde</option><option value="#ff2222">🔴 Rojo</option><option value="#ffcc00">🟡 Amarillo</option><option value="#2255ff">🔵 Azul</option><option value="#e6007e">🩷 Magenta</option><option value="#aa33dd">🟣 Morado</option><option value="#ff8800">🟠 Naranja</option><option value="#ffffff">⚪ Blanco</option><option value="">⚫ Sin color</option></select></label><label class="c">Pasos del bucle <select id="largo"><option>96</option><option selected>128</option><option>160</option></select></label></div><label class="c">Luz del botón <select id="led" aria-label="Luz del botón"><option value="A">Fija, parpadea al activar</option><option value="P">Parpadeo rápido, se apaga al pulsar</option><option value="F">Fija, se apaga al activar</option></select></label>
+<label class="c">Color del botón <select id="color" aria-label="Color"><option value="#22cc44">🟢 Verde</option><option value="#ff2222">🔴 Rojo</option><option value="#ffcc00">🟡 Amarillo</option><option value="#2255ff">🔵 Azul</option><option value="#e6007e">🩷 Magenta</option><option value="#aa33dd">🟣 Morado</option><option value="#ff8800">🟠 Naranja</option><option value="#ffffff">⚪ Blanco</option><option value="">⚫ Sin color</option></select></label><label class="c">Pasos del bucle <select id="largo"><option>96</option><option selected>128</option><option>160</option></select></label></div>
 <label class="c">Qué quieres que haga <textarea id="texto" placeholder="Ej.: cabezas azules con mucho movimiento, rápido y strobo de vez en cuando"></textarea></label><button id="ednegro" style="align-self:flex-start">Blackout en todo lo demás</button><button id="edmovs" style="align-self:flex-start"></button><div id="entendido2" role="status"></div><div id="cajapotshow" class="potencia"><div id="potshow" class="pots"></div><p class="nota" id="potshowtxt"></p></div></div>
 <div class="panel"><h2>Luminarias de este show</h2><div id="focos"></div><div id="focosno"></div></div></div></section>
 <div id="estado" role="status"></div>
@@ -485,14 +485,23 @@ const ESCENAS=['golpe','vivo','circulo','flash','zoom','vivo','barrido','autom',
 const enOrden=(lista,s,k)=>{const n=lista.length,p=[7,11,17,19,23].filter(x=>n%x),q=n<3?1:p[Math.floor(azar(s,'q')*p.length)];return lista[(Math.floor(azar(s,'o')*n)+k*q)%n]};
 // Patrones que son una línea sola: los señalados en la página de luminarias o, si no hay ninguno, uno de ejemplo
 const lineasNS=id=>lum[id]?.lineas?.length?lum[id].lineas:[90];
-function pintarLaser(id,sh,ok,poner,flash){
-  const total=Math.floor((sh.pos||0)/sh.paso),largo=sh.largo||128,vuelta=Math.floor(total/largo),paso=total%largo,avance=((sh.pos||0)/sh.paso)%8/8,resto=paso%8;
+// Un subidón dura siempre 64 pasos; los demás, lo que diga su show
+const pasosDe=s=>s?.mom=='b'?64:s?.largo||128;
+// Golpes con strobo de cada 8 pasos, a lo largo del subidón: cada tramo lleva más que el anterior y el final es todo strobo
+const CRECE={poco:[0,0,0,0,0,1,2,4],si:[0,1,2,3,4,6,7,8],mucho:[1,2,3,5,6,7,8,8]};
+// Los subidones de propuestas anteriores a la versión 37 decían cuánto strobo: ahora mandan solo los filtros y lo que se escriba a mano
+const VIEJASB=[['Despegue','Empieza con las cabezas dando vueltas, van entrando más luces y termina con strobo'],['Todos arriba','A pulsos, con las cabezas abriéndose en abanico hacia arriba, muchas luces y sin strobo'],['Sirena','Alternando de lado a lado, van entrando más luces. Las cabezas cruzándose en tijera y con strobo'],['Escalada','Las cabezas subiendo y bajando por las paredes, van entrando más luces y strobo de vez en cuando'],['Remolino','Las cabezas recorriendo las paredes, la luz de las barras cruzando la cabina de punta a punta, van entrando más luces y sin strobo'],['Latigazo','Las cabezas dando latigazos, los PAR encendiéndose con cada golpe, muchas luces y termina con strobo']];
+function strobosDe(sh){
+  const t=String(sh.texto||''),v=VIEJASB.find(x=>t.startsWith(x[1])),q=sh.plan?.strobo;if(v&&!/strob|flash/i.test(t.slice(v[1].length)))return CRECE.si;
+  if(q=='no'||q=='algunos'&&!sh.strobo||!q&&niega(pedido(sh),'strobo'))return null;return CRECE[q]||CRECE.si}
+function pintarLaser(id,sh,ok,poner,flash,crece){
+  const total=Math.floor((sh.pos||0)/sh.paso),largo=pasosDe(sh),vuelta=Math.floor(total/largo),paso=total%largo,avance=((sh.pos||0)/sh.paso)%8/8,resto=paso%8;
   const si=k=>ok.some(x=>x[0]+': '+x[1]==k),sinStrobo=niega(pedido(sh),'strobo');
   const fijos=ok.filter(x=>/^Patrones( fijos)?$/.test(x[0])),vivos=ok.filter(x=>x[0]=='Patrones dinámicos'),apagado=ok.find(x=>x[0]=='Modos'&&x[1]=='Apagado'),
     autos=ok.filter(x=>x[0]=='Modos'&&x[1]=='Automático'||/^Auto: /.test(x[1])),mueve=ok.filter(x=>x[0]=='Movimiento'),forma=ok.filter(x=>x[0]=='Tamaño y color');
   // Lo que no esté confirmado, o el texto no quiera, se cambia por otra escena
   const escena=i=>{let e=ESCENAS[(i+Math.floor(azar(sh.s,id)*16))%16];
-    if(e=='flash'&&(sinStrobo||!apagado||!/^(si|mucho)$/.test(sh.plan?.strobo||'')&&sh.mom!='k'&&i%32>7))e='golpe';if(e=='autom'&&(!autos.length||!TODO.test(pedido(sh))))e='zoom';if(e=='vivo'&&!vivos.length)e=mueve.length&&!sh.quieto?'circulo':'golpe';
+    if(e=='flash'&&(sinStrobo||!apagado||!/^(si|mucho)$/.test(sh.plan?.strobo||'')&&sh.mom!='k'&&i%32>7||crece))e='golpe';if(e=='autom'&&(!autos.length||!TODO.test(pedido(sh))))e='zoom';if(e=='vivo'&&!vivos.length)e=mueve.length&&!sh.quieto?'circulo':'golpe';
     if(sh.quieto&&['circulo','barrido','salto'].includes(e))e='zoom';if(!fijos.length&&e!='autom'&&vivos.length)e='vivo';return e};
   const cambios=e=>e=='autom'?0:8,num=paso>>3,e=escena(num),grupo=e=='vivo';
   let k=0,porVuelta=0;for(let i=0;i<largo/8;i++){const q=escena(i);if((q=='vivo')==grupo){if(i<num)k+=cambios(q);porVuelta+=cambios(q)}}
@@ -526,7 +535,7 @@ function pintarLaser(id,sh,ok,poner,flash){
     
     const cual=num%3==2&&sueltos.length||!mezclas.length?sueltos:mezclas;if(cual.length)poner(enOrden(cual,sh.s,n2)[2]);
   }
-  if(e=='flash'&&!flash)poner(apagado[2]);
+  if((e=='flash'||crece?.strobo&&apagado)&&!flash)poner(apagado[2]);
 }
 // La prueba de un gobo puede traer también el color con el que se probó: aquí solo interesa su canal
 const soloGobo=(d,c)=>{if(!d.canales)return c;const g=d.canales.filter(x=>x.r=='gobo').map(x=>x.i);return Object.fromEntries(Object.entries(c).filter(([k])=>g.includes(Number(k))))};
@@ -565,14 +574,14 @@ function soltarColores(s){const n=JSON.parse(JSON.stringify(s));if(n.orden==null
   const p=n.plan||={};for(const k of['colores','tonos','base','gama','tam','multi','parejas','reparto','tinte'])delete p[k];n.orden=n.orden.split(' , ').filter(w=>w&&!leeColores(w).length).join(' , ');n.auto=true;delete n.idea;n.texto=[s.texto,'colores libres'].filter(Boolean).join('. ');n.colores=ruedaDe(n).slice(0,2);
   if(/^Fijo [a-z]+ \d+$/i.test(n.nombre||''))n.nombre=n.nombre.replace(/^Fijo \S+ /,'Fijo ');return n}
 function pintarLuz(trama,sh){
-  const largo=sh.largo||128,tiempo=(sh.pos||0)%(largo*sh.paso),paso=Math.floor(tiempo/sh.paso),bloque=Math.floor(tiempo/32),texto=pedido(sh),todo=TODO.test(texto);
+  const largo=pasosDe(sh),tiempo=(sh.pos||0)%(largo*sh.paso),paso=Math.floor(tiempo/sh.paso),bloque=Math.floor(tiempo/32),texto=pedido(sh),todo=TODO.test(texto);
   // Cada bloque de 16 pasos cambia de estilo, salvo que el texto pida uno concreto
-  const E=sh.estilo,M=sh.mom||'',subida=M=='b'&&sh.build?performance.now()-sh.build:0;
-  const P=sh.plan||{},entra=Math.max(0,subida-((sh.pos||0)%sh.paso)*60000/bpmAhora());
+  const E=sh.estilo,M=sh.mom||'',subida=M=='b'&&sh.build?Math.max(1,performance.now()-sh.build):0;
+  const P=sh.plan||{},tramos=subida?strobosDe(sh):null,tramo=paso>>3,entra=subida?paso/largo*16000:0;
   const forma=[TURNOS,ALTERNO,JUNTOS].some(x=>x.test(texto))?sh.forma:E?E.formas[bloque%E.formas.length]:uno(['todos','alterno','persecucion','libre'],sh.s,'f',bloque);
   const efecto=/\b(fundid|degrad)/.test(texto)?'fundido':/\b(puls[oe]s?\b|latid)/.test(texto)?'pulso':E?E.efectos[bloque%E.efectos.length]:uno(['cambio','fundido','pulso','cambio'],sh.s,'e',bloque);
   const dibujo=E?E.dibujos[bloque%E.dibujos.length]:uno(['todo','degradado','carrera','alternas','centro','degradado'],sh.s,'b',bloque);
-  const paleta=libreColor(sh)?coloresAhora(sh,sh.pos||0):sh.colores?.length?sh.colores:uno(PALETAS,sh.s,'c',bloque>>1),PMs=(entra>8000&&!P.veto?.includes('blanco')?['blanco',paleta[Math.floor((sh.pos||0)/8)%paleta.length]]:paleta).map(c=>MEZCLA[c]||MEZCLA.blanco);let PM=PMs;
+  const paleta=libreColor(sh)?coloresAhora(sh,sh.pos||0):sh.colores?.length?sh.colores:uno(PALETAS,sh.s,'c',bloque>>1),PMs=(entra>=12000&&!P.veto?.includes('blanco')?['blanco',paleta[Math.floor((sh.pos||0)/8)%paleta.length]]:paleta).map(c=>MEZCLA[c]||MEZCLA.blanco);let PM=PMs;
   // Color de la paleta en la posición q; con decimales, mezcla dos seguidos
   const color=q=>{const n=PM.length,i=((Math.floor(q)%n)+n)%n,f=q-Math.floor(q);return f?mezclaViva(PM[i],PM[(i+1)%n],f):PM[i]};
   // Cada frase de 16 golpes (32 en los bajones) cambia la escena: otras luminarias y otro movimiento
@@ -580,17 +589,19 @@ function pintarLuz(trama,sh){
   // El golpe da un acento suave que se va apagando; el primero de cada compás es el más fuerte
   const pg=sh.pos||0,golpe=Math.floor(pg),dGolpe=pg-golpe,dPaso=pg-Math.floor(pg/sh.paso)*sh.paso,acento=Math.exp(-dPaso*3.2)*(paso%4==0?1:.85),seco=P.sosten===0;
   // El strobo es un remate al final de la frase, no algo continuo
-  const strobo=sh.strobo&&(M=='k'||(P.strobo=='mucho'?golpe%16>11:P.strobo=='si'?golpe%32>27:P.strobo=='poco'||M!='d'&&sh.familias?golpe%64>61:golpe%32>29)),porGolpe=[4,3,2,1].find(n=>n*bpmAhora()/60<=9)||1,flash=(pg*porGolpe%1+1)%1<.5?1:0;
+  const strobo=subida?!!tramos&&paso%8>=8-tramos[tramo]:sh.strobo&&(M=='k'||(P.strobo=='mucho'?golpe%16>11:P.strobo=='si'?golpe%32>27:P.strobo=='poco'||M!='d'&&sh.familias?golpe%64>61:golpe%32>29)),porGolpe=[...(subida&&tramo<4?[2,1]:[4,3,2,1])].find(n=>n*bpmAhora()/60<=9)||1,flash=(pg*porGolpe%1+1)%1<.5?1:0;
   // Nunca van todas todo el rato: se turnan hasta que han salido todas las elegidas
-  let ids=sh.ids,G=null;
+  let ids=sh.ids,G=null;const reposan=new Set();
   if(sh.familias){const todas=idsDe(sh);G=usaGuion(sh)?guion(sh,todas):null;ids=G?G.ids:encendidas(sh,todas,paso,num,entra);if(!seco&&M!='k')ids=conFondo(sh,todas,ids,num);
-    // Las cabezas que descansan siguen el movimiento a oscuras: así entran ya colocadas
-    todas.filter(id=>CAB[id]&&!ids.includes(id)).forEach(id=>{const d=L.find(x=>x.id==id),pon=c=>Object.entries(c).forEach(([k,v])=>trama[d.dir+Number(k)-1]=v);if(buenas(d).some(x=>x[0]=='Movimiento'))moverCabeza(id,sh,numMov,subida,pon,texto);else CAB[id].forEach(c=>pon({[c]:127}))});
+    // Una cabeza no se mueve nunca a oscuras: la que descansa sigue el movimiento con luz suave. Solo se apaga si el texto las pide únicamente al final de la frase
+    todas.filter(id=>CAB[id]&&!ids.includes(id)).forEach(id=>{const d=L.find(x=>x.id==id),pon=c=>Object.entries(c).forEach(([k,v])=>trama[d.dir+Number(k)-1]=v);if(P.papeles?.[2]!='r'&&partesLuz(d).length&&buenas(d).some(x=>x[0]=='Movimiento'))reposan.add(id);else if(buenas(d).some(x=>x[0]=='Movimiento'))moverCabeza(id,sh,numMov,subida,pon,texto);else CAB[id].forEach(c=>pon({[c]:127}))});
     ids=todas.filter(id=>ids.includes(id))}
+  // En el subidón, cada tramo lleva también más luces con strobo, y al final todas
+  const cuantas=subida?Math.ceil(ids.length*(tramos==CRECE.poco?.5:tramo<2?.34:tramo<4?.5:tramo<6?.75:1)):0;
   const enFila=ids.filter(id=>!CAB[id]),stroboTodo=strobo,conStrobo=new Set();
-  ids.forEach((id,n)=>{
+  [...ids,...reposan].forEach((id,n)=>{const calma=reposan.has(id);
     // Si las luces deben aguantar, el strobo va en unas sí y otras no
-    const esFoco=FAM[1].includes(id),strobo=stroboTodo&&(G&&ids.some(x=>FAM[1].includes(x))&&ids.some(x=>!FAM[1].includes(x)&&!CAB[x])?esFoco==(Math.floor(golpe/64)%2==1)&&(esFoco||n%2==0||ids.length<4):!(!seco&&M!='k'&&ids.length>1&&n%2==0));
+    const esFoco=FAM[1].includes(id),strobo=calma?stroboTodo&&M=='k':subida?stroboTodo&&(n+tramo)%ids.length<cuantas:stroboTodo&&(G&&ids.some(x=>FAM[1].includes(x))&&ids.some(x=>!FAM[1].includes(x)&&!CAB[x])?esFoco==(Math.floor(golpe/64)%2==1)&&(esFoco||n%2==0||ids.length<4):!(!seco&&M!='k'&&ids.length>1&&n%2==0));
     const d=L.find(x=>x.id==id),m0=mod(id); if(!d)return;
     const ok=buenas(d); if(!ok.length||sh.humoFijo&&SOLOHUMO.test(texto))return;
     const si=k=>ok.some(x=>x[0]+': '+x[1]==k),poner=c=>Object.entries(c).forEach(([k,v])=>trama[d.dir+Number(k)-1]=v);
@@ -603,15 +614,16 @@ function pintarLuz(trama,sh){
     let papelG=G?fuerzaDe(G.modo[id]?G:{...G,modo:{...G.modo,[id]:'w'}},id,sh,paso,acento,dPaso):null;const pos=papelG?papelG[1]:forma=='libre'?Math.floor(azar(sh.s,turno,n)*PM.length):turno+g+bloque;
     let suave=0,fuerza=(M=='k'?.55+.45*acento:M=='p'?.7+.3*marca:efecto=='pulso'?seco?1-.85*dPaso/sh.paso:.3+.7*marca:efecto=='fundido'?.7+.3*marca:.5+.5*marca)*(M=='p'?.55:1),golpeLuz=strobo?flash:1;{const q=Math.floor(pos);suave=pos!=q?pos:q-1+blando(Math.min(1,dPaso/Math.min(1,sh.paso*.6)))}if(papelG&&G.modo[id]=='a')suave=pos;if(papelG)fuerza=seco&&M=='d'&&'gc'.includes(G.modo[id])?1-.85*dPaso/sh.paso:papelG[0];
     // El subidón crece en fuerza y en luces, no en velocidad: en cada paso se contestan dos mitades y el contraste va a más
-    if(sh.build&&M=='b'){const q=Math.min(1,subida/12000);fuerza=(.5+.5*q)*(ids.length<2||(paso+n)%2?.5+.5*acento:.5-.25*q)}
-    PM=P.tonos&&!(entra>8000)?(P.tonos[FAM.findIndex(f=>f.includes(id))]||0).length?P.tonos[FAM.findIndex(f=>f.includes(id))].map(c=>MEZCLA[c]):PMs:PMs;
+    if(sh.build&&M=='b'){const q=Math.min(1,entra/12000);fuerza=strobo?.6+.4*q:(.5+.5*q)*(ids.length<2||(paso+n)%2?.5+.5*acento:.5-.25*q)}
+    if(calma)fuerza=(P.cant<1?.25:M=='p'?.35:.45)*(seco?1-.6*dPaso/sh.paso:1);
+    PM=P.tonos&&!(entra>=12000)?(P.tonos[FAM.findIndex(f=>f.includes(id))]||0).length?P.tonos[FAM.findIndex(f=>f.includes(id))].map(c=>MEZCLA[c]):PMs:PMs;
     // Dos colores mandan a la vez: el principal y el que contrasta. Van avanzando por la paleta en cada frase; las cabezas y los focos los mantienen
     if((G||sh.build)&&PM.length>2){const k=G?G.frase:Math.floor(pg/16);PM=[PM[k%PM.length],PM[(k+1)%PM.length]]}
     if(strobo&&P.blancoStrobo)PM=[MEZCLA.blanco];if(strobo)conStrobo.add(id);
     poner(d.base);
-    if(['las1','dm','ns'].includes(mod(id)))return pintarLaser(id,sh,ok,poner,flash);
-    // Humo a mano: solo en los shows pulsados. La duración máxima la pone filtroHumo(). El humo fijo va en humoAuto()
-    if(d.humo&&sh.tipo=='P'&&!sh.sinHumo&&!niega(texto,'humo')){const c=ok.find(x=>x[0]=='Humo');if(c&&performance.now()-sh.desde<HUMO_TOPE*1000){const n=canalHumo(d);trama.humo||={};trama.humo[n]=Math.max(trama.humo[n]||0,potDe(sh,d))}}
+    if(['las1','dm','ns'].includes(mod(id)))return pintarLaser(id,sh,ok,poner,flash,subida?{strobo}:null);
+    // Humo a mano: solo en los shows pulsados. Sale mientras se mantiene el botón, sin límite de tiempo. El humo fijo va en humoAuto()
+    if(d.humo&&sh.tipo=='P'&&!sh.sinHumo&&!niega(texto,'humo')){const c=ok.find(x=>x[0]=='Humo');if(c){const n=canalHumo(d);trama.humo||={};trama.humo[n]=Math.max(trama.humo[n]||0,potDe(sh,d))}}
     if(d.humo&&SOLOHUMO.test(texto)){d.canales?.forEach(c=>{if(!/humo|fijo/.test(c.r))poner({[c.i]:0})});return}
     const programas=m0=='amz'&&todo?ok.filter(x=>x[0]=='Programas'&&/^(punto|degradado)/.test(x[1])):[];
     const zona=d.humo?'Luces: Color ':'Colores: Color ',mezclaTodo=CANALES[id]&&LUCES6.slice(0,3).every(c=>si(zona+c));
@@ -641,7 +653,7 @@ function pintarLuz(trama,sh){
       if((m0=='gob'||m0=='mh')&&(!sh.colores?.length||sh.auto)&&PM==PMs&&!G&&!P.gama&&!P.base&&bloque%4==2){const dobles=ok.filter(x=>x[0]=='Colores'&&x[1].includes('+')&&!(P.veto?.includes('blanco')&&/blanco/.test(x[1])));if(dobles.length)poner(uno(dobles,sh.s,paso>>1)[2])}
       if(/^(par|amz|ml)/.test(m0)&&!cols.length){const alt=ok.filter(x=>/^(Colores fijos|Programas)$/.test(x[0])&&paleta.some(w=>pide(x,w)));if(alt.length)poner(uno(alt,sh.s,turno,g)[2])}
     }
-    if(m0=='gob'&&si('Intensidad: Media intensidad'))poner({6:Math.round(255*fuerza)});
+    if(m0=='gob'&&si('Intensidad: Media intensidad'))poner({6:Math.round(255*fuerza)});if(m0=='mh'&&calma)poner({3:Math.round(255*fuerza)});
     // Luminaria propia sin mezcla de colores: la fuerza se lleva con su canal de intensidad
     if(d.canales&&!mezclaTodo&&si('Intensidad: Media intensidad'))d.canales.forEach(c=>{if(c.r=='dimmer')poner({[c.i]:Math.round(d.base[c.i]*fuerza*(STROBO[id]?1:golpeLuz))})});
     const vivos=bloque%2==1,dibujos=ok.filter(x=>(vivos&&/^Patrones (dinámicos|móviles)/.test(x[0])&&!/lento|rápido/i.test(x[1]))||(/^(Patrones|Gobos)/.test(x[0])&&!(todo?/dinámic|móvil|autom/i:/dinámic|móvil|autom|vibra/i).test(x[0]+x[1])));
@@ -720,7 +732,7 @@ function crearDe(mom,i,tipo,texto,luces,banco,ia){
   if(P.ritmo)P.movVel=i%2?0:2
   const libres=mezclar(M.paletas.filter(q=>!q.every(c=>veto.includes(c)))).sort((a,b)=>(banco.pal[a.join()]||0)-(banco.pal[b.join()]||0)),elegida=libres[0]||['blanco'],pal=elegida.filter(c=>!veto.includes(c)),colores=p.colores.length?p.colores:pal.length?pal:['blanco'];
   banco.pal[elegida.join()]=(banco.pal[elegida.join()]||0)+1;const suelto=!P.colores?.length,s0=suelto?semilla(P,mom,t,banco):Math.floor(Math.random()*1e9);
-  return{s:s0,tipo,led:tipo,largo:128,texto,nombre:M.n+' '+(i+1),color:M.color||VERDE,mom,orden:t,plan:P,...(ia?.idea&&{idea:ia.idea}),estilo:estiloDe(M,i,P),...luces,colores:suelto?ruedaDe({s:s0,mom,plan:P,orden:t}).slice(0,2):colores,auto:suelto,
+  return{s:s0,tipo,led:tipo,largo:mom=='b'?64:128,texto,nombre:M.n+' '+(i+1),color:M.color||VERDE,mom,orden:t,plan:P,...(ia?.idea&&{idea:ia.idea}),estilo:estiloDe(M,i,P),...luces,colores:suelto?ruedaDe({s:s0,mom,plan:P,orden:t}).slice(0,2):colores,auto:suelto,
     paso:P.ritmo||ritmo?p.paso:M.paso[i%M.paso.length],forma:p.forma,strobo:!sinStrobo&&(mom=='d'||mom=='k'||p.strobo||mom=='n'&&i%3==2),quieto:p.quieto||mom=='f',mov:'circulo',...(tipo=='P'&&{sinHumo:true})};
 }
 function faltaLuz(texto){
@@ -812,7 +824,7 @@ function verLuces(){
   $('maquinas').replaceChildren(...L.filter(d=>d.humo).map(d=>{const f=document.createElement('div');f.className='humo';const m=crear('div','','maq');m.append(icono(d),crear('b',d.n+(buenas(d).some(x=>x[0]=='Humo')?'':' (sin probar)')));f.append(m);
     const q=crear('div','','tiempos'),z=crear('span','','espera');z.dataset.id=d.id;q.style.display='contents';const dos=(txt,i)=>{const l=crear('label','','tiempo');l.append(crear('small',txt),i);return l},c=campoCanal(d);
     const vl=crear('div','','tiempo');vl.append(crear('small','Fader de humo: valor máximo (0 a 255)'),faderPot(d));const cl=dos('Canal que tira humo',c);cl.append(' de '+d.ch);
-    q.append(numero(d,'min','Humo fijo: cada','minutos',60),vl,numero(d,'seg','Cada disparo dura','segundos (máx. 4)',4),cl,z);f.append(q);return f}));verEsperas()}
+    q.append(numero(d,'min','Humo fijo: cada','minutos',60),vl,numero(d,'seg','Humo fijo: dura','segundos (máx. '+HUMO_TOPE+')',HUMO_TOPE),cl,z);f.append(q);return f}));verEsperas()}
 const todasLuz=si=>{sinLuz=si?[]:L.filter(d=>buenas(d).length).map(d=>d.id);grabar('sinluz',sinLuz);verLuces()};
 $('luztodas').onclick=()=>todasLuz(true);$('luzninguna').onclick=()=>todasLuz(false);
 // Cambia las luminarias de los shows marcados en la botonera, o de todos si no hay ninguno marcado. No toca los de humo.
@@ -885,14 +897,14 @@ const enCompas=(pos,solo)=>{const otro=!solo&&Object.values(activos).find(a=>a.t
 function avanzar(){
   const ahora=performance.now(),d=(ahora-antes)/60000*bpmAhora();antes=ahora;fase+=d;if(premio){premio.s.pos+=d;premio.s.paso=golpesDe()}
   for(const k in activos){const s=activos[k];s.pos=(s.pos||0)+d;s.paso=golpesDe();
-    if(s.tipo!='P'&&!s.humoFijo&&!s.apagon&&!$('bucle').checked&&s.pos>=(s.largo||128)*s.paso){if(s.tipo=='A')finAuto=true;delete activos[k];delete posiciones[k]}}
+    if(s.tipo!='P'&&!s.humoFijo&&!s.apagon&&!$('bucle').checked&&s.pos>=pasosDe(s)*s.paso){if(s.tipo=='A')finAuto=true;delete activos[k];delete posiciones[k]}}
 }
 function parar(k){if(activos[k]){posiciones[k]=activos[k].pos;delete activos[k]}}
 // Pone el reloj justo en el golpe; con «uno», además, en el primero del compás
 function alinear(uno){const c=uno?4:1,f=Math.round(fase/c)*c,x=f-fase;correr(x);if(uno)for(const k in activos)activos[k].pos=Math.round((activos[k].pos||0)/4)*4}
 // ---------- Humo: cada máquina tiene su tiempo mínimo entre disparos y su duración máxima ----------
-// Todo el humo de los shows pasa por filtroHumo(), lo pida quien lo pida. El humo fijo espera su tiempo; el pulsado sale siempre. Ninguno pasa de la duración máxima: para seguir hay que volver a pulsar.
-const HUMO_TOPE=4,ahoraMs=()=>performance.timeOrigin+performance.now();
+// Todo el humo de los shows pasa por filtroHumo(), lo pida quien lo pida. El humo fijo espera su tiempo y se corta a sus segundos; el pulsado sale siempre y dura lo que se mantenga el botón.
+const HUMO_TOPE=10,ahoraMs=()=>performance.timeOrigin+performance.now();
 let humoT=leer('humotiempos',{});if(!esPlano(humoT))humoT={};
 // Quien ya tenía una pausa común la conserva en cada máquina
 const tiempoHumo=id=>{const q=humoT[id]||{},m=Math.round(Number(q.min??leer('humopausa',5))),g=Math.round(Number(q.seg??3));return{min:m>=1&&m<=60?m:5,seg:g>=1&&g<=HUMO_TOPE?g:3}};
@@ -913,7 +925,7 @@ function filtroHumo(t){
     if(!t[c]){if(e.ini)guardarTiros();e.ini=0;if(!e.corta)e.niega=false;e.corta=false;return}
     const p=pulsadoDe(d.id);if(e.ini){if(p)e.vez=p}else if(p&&p!=e.vez){e.niega=false;e.vez=p}
     if(!e.ini&&!e.niega){if(document.hidden||!p&&faltaHumo(d.id)>0)e.niega=true;else e.ini=a}
-    if(e.ini&&(document.hidden||a-e.ini>=tiempoHumo(d.id).seg*1000)){e.ini=0;e.niega=true;guardarTiros()}
+    if(e.ini&&(document.hidden||!p&&a-e.ini>=tiempoHumo(d.id).seg*1000)){e.ini=0;e.niega=true;guardarTiros()}
     if(e.niega)t[c]=0;else apuntarTiro(d.id)});
   return t}
 let disparo=null;
@@ -958,9 +970,9 @@ function pulsar(i){
   avanzar();const pos=sh.tipo!='P'&&$('inicio').value=='c'?posiciones[i]||0:0;
   // Con BPM fijo, el primer show marca dónde está el golpe
   if($('modo').value=='fijo'&&!Object.keys(activos).length)alinear(true);
-  if(sh.tipo=='P'){const x=enMarcha(sh,enCompas(pos));activos[i]={...x,giro:i,entra:Math.floor(x.pos),desde:performance.now()}}
+  if(sh.tipo=='P'){const x=enMarcha(sh,enCompas(pos,sh.mom=='b'));activos[i]={...x,giro:i,entra:Math.floor(x.pos),desde:performance.now()}}
   else if(activos[i])parar(i);
-  else{if(sh.tipo=='A')for(const k in activos)if(activos[k].tipo=='A')parar(k);const nuevo=enMarcha(sh,enCompas(pos,sh.tipo=='A'));
+  else{if(sh.tipo=='A')for(const k in activos)if(activos[k].tipo=='A')parar(k);const nuevo=enMarcha(sh,enCompas(pos,sh.tipo=='A'||sh.mom=='b'));
     // Al entrar un show automático, los fijos que ya suenan se cuadran con él
     if(sh.tipo=='A')for(const k in activos){const a=activos[k],p=a.pos||0;a.pos=Math.floor(p/32)*32+nuevo.pos%32;a.entra=(a.entra||0)+Math.round(a.pos-p)}activos[i]={...nuevo,giro:i,entra:Math.floor(nuevo.pos),...(sh.mom=='b'&&{build:performance.now()})}}
 }
@@ -1017,7 +1029,7 @@ function verEleccion(){
   const c=crea.clase,h=c=='h',vale=valenPara(c);crea.luces=elegidas();
   $('p3txt').textContent=h?'Marca las que quieras. '+(crea.fijo?'Debajo de cada una: cada cuánto dispara y cuánto dura el disparo.':'Debajo de cada una: lo que dura el disparo como mucho.')+' El show guarda el fader que pongas aquí.':'Pulsa para poner o quitar. Las de borde magenta están elegidas.';
   $('eligeluz').classList.toggle('muchas',L.length>16);
-  $('eligeluz').replaceChildren(...L.filter(d=>!h||d.humo).map(d=>{const lista=vale.includes(d.id),T=h&&tiempoHumo(d.id),[e,i]=tarjeta(d,!lista?(buenas(d).length?'Sin luces':'Sin probar'):h?(crea.fijo?'Cada '+T.min+' min · '+T.seg+' s':'Máximo '+T.seg+' s'):'',h?d.n:nombreLuz(d));i.disabled=!lista;i.checked=crea.luces.includes(d.id);i.onchange=()=>{crea.luces=i.checked?[...crea.luces,d.id]:crea.luces.filter(x=>x!=d.id);pie()};return e}));
+  $('eligeluz').replaceChildren(...L.filter(d=>!h||d.humo).map(d=>{const lista=vale.includes(d.id),T=h&&tiempoHumo(d.id),[e,i]=tarjeta(d,!lista?(buenas(d).length?'Sin luces':'Sin probar'):h?(crea.fijo?'Cada '+T.min+' min · '+T.seg+' s':'Mientras lo pulsas'):'',h?d.n:nombreLuz(d));i.disabled=!lista;i.checked=crea.luces.includes(d.id);i.onchange=()=>{crea.luces=i.checked?[...crea.luces,d.id]:crea.luces.filter(x=>x!=d.id);pie()};return e}));
   $('p3todas').onclick=()=>{crea.luces=vale;verEleccion()};$('p3ninguna').onclick=()=>{crea.luces=[];verEleccion()};
   $('p3prob').hidden=!faltan().some(d=>!h||d.humo);$('p3prob').onclick=async()=>{await $('darpor').onclick();crea.luces=null;verEleccion()};
   $('lreparto').hidden=crea.uno||c=='f';$('reparto').replaceChildren(...(h?[['alternar','Un botón para cada una y otro con todas'],['todas','Todas en cada botón']]:[['todas','Todas en cada show, por turnos'],['alternar','Cada show lleva solo una parte']]).map(([v,t])=>new Option(t,v)));$('reparto').value=crea.reparto||(h?'alternar':'todas');$('reparto').onchange=()=>crea.reparto=$('reparto').value;
@@ -1033,7 +1045,7 @@ const IDEAS={
   ['Final de fiesta','Cada frase empieza suave y van entrando más luces hasta el golpe grande. Las cabezas en mariposa por la pared, los PAR ambientando con degradados y strobo de vez en cuando'],
   ['Ola gigante','Muchas luces, las cabezas en ola por las paredes y por el suelo, los PAR y las barras contestándose de lado a lado y los láseres solo al final de cada frase. Strobo de vez en cuando'],
   ['Flores de luz','Las cabezas haciendo flores por toda la sala con gobos, los PAR marcando el compás, las barras de fondo y los láseres marcando el golpe. Sin strobo y que la luz aguante más']],
- p:[['Un haz en la niebla','Las cabezas en abanico, despacio, con pocas luces encendidas, y los PAR ambientando con degradados. Las barras descansan y no hay strobo'],
+ p:[['Un haz en la niebla','Las cabezas en abanico, despacio, con pocas luces encendidas, y los PAR ambientando con degradados. Las barras de fondo y sin strobo'],
   ['Despertar','Los PAR ambientando con degradados, las cabezas subiendo por las paredes y las barras de fondo. Los colores cambian despacio y la luz aguanta mucho más'],
   ['Cielo de estrellas','Las cabezas con gobos girando en círculos lentos por toda la sala, los PAR de fondo y pocas luces. Sin strobo'],
   ['Aurora','La luz de las barras cruzando la cabina, los PAR ambientando con degradados y las cabezas balanceándose en péndulo por la pared. Suave'],
@@ -1042,13 +1054,13 @@ const IDEAS={
   ['Espiral','Las cabezas en espiral, despacio y por toda la sala, las barras ambientando con degradados y los PAR de fondo. Pocas luces y sin strobo'],
   ['Respiro','Los PAR ambientando con cambios de intensidad, las cabezas en mariposa con gobos, despacio, y las barras solo al final de cada frase. Sin strobo']],
  b:[['Cuenta atrás','Las luces van entrando poco a poco, a pulsos. Las cabezas subiendo en espiral, con muchas luces'],
-  ['Despegue','Empieza con las cabezas dando vueltas, van entrando más luces y termina con strobo'],
-  ['Todos arriba','A pulsos, con las cabezas abriéndose en abanico hacia arriba, muchas luces y sin strobo'],
-  ['Sirena','Alternando de lado a lado, van entrando más luces. Las cabezas cruzándose en tijera y con strobo'],
-  ['Escalada','Las cabezas subiendo y bajando por las paredes, van entrando más luces y strobo de vez en cuando'],
+  ['Despegue','Empieza con las cabezas dando vueltas y van entrando más luces hasta el final'],
+  ['Todos arriba','A pulsos, con las cabezas abriéndose en abanico hacia arriba y muchas luces'],
+  ['Sirena','Alternando de lado a lado, van entrando más luces. Las cabezas cruzándose en tijera'],
+  ['Escalada','Las cabezas subiendo y bajando por las paredes, van entrando más luces'],
   ['Suspense','Las cabezas en péndulo con gobos, a pulsos y con pocas luces, para que el drop sorprenda'],
-  ['Remolino','Las cabezas recorriendo las paredes, la luz de las barras cruzando la cabina de punta a punta, van entrando más luces y sin strobo'],
-  ['Latigazo','Las cabezas dando latigazos, los PAR encendiéndose con cada golpe, muchas luces y termina con strobo']],
+  ['Remolino','Las cabezas recorriendo las paredes, la luz de las barras cruzando la cabina de punta a punta, van entrando más luces'],
+  ['Latigazo','Las cabezas dando latigazos, los PAR encendiéndose con cada golpe y muchas luces']],
  f:[['Un color cada vez','Toda la cabina de un solo color, latiendo con el bombo'],
   ['Ambiente con PAR','Solo los PAR, ambientando con degradados y cambios de intensidad'],
   ['Todo a una','Toda la cabina cambiando al ritmo de la música, con todas las luces a la vez'],
@@ -1060,9 +1072,9 @@ const IDEAS={
  k:[['Flash total','Strobo con todas las luces a la vez'],['Lado a lado','Strobo alternando de lado a lado'],['Ráfaga','Strobo con mucha energía y muchas luces'],['Carrera','Strobo en persecución'],['Tijera','Strobo con las cabezas cruzándose en tijera'],['Círculos','Strobo con las cabezas haciendo círculos por toda la sala'],
   ['Abanico','Strobo con las cabezas en abanico'],
   ['Paredes','Strobo con las cabezas en ola por las paredes']],
- h:[['Solo humo','Solo humo, sin luz'],['Humo que cambia','Humo iluminado, cambiando de color'],['Niebla suave','Humo iluminado, sin strobo'],['Chimenea','Humo iluminado, con mucha energía'],['Tormenta','Humo iluminado, con strobo'],['Fiesta','Humo iluminado, con muchos colores'],
+ h:[['Solo humo','Solo humo, sin luz'],['Humo que cambia','Humo iluminado, cambiando de color'],['Niebla suave','Humo iluminado, sin strobo'],['Chimenea','Humo iluminado, de un solo color cada vez'],['Tormenta','Humo iluminado, con strobo'],['Fiesta','Humo iluminado, con muchos colores'],
   ['Dos tonos','Humo iluminado, con dos colores'],
-  ['Explosión','Humo iluminado, con mucha energía y strobo']]};
+  ['Explosión','Humo iluminado, con mucho strobo y muchos colores']]};
 let ideaPropia='';
 function verIdeas(){
   const z=$('ideas'),lista=(IDEAS[crea.clase]||[]).map(([n,t])=>/solo los PAR/i.test(t)&&!FAM[1].some(id=>elegidas().includes(id))?['Ambiente',t.replace(/solo los PAR/i,'Toda la cabina')]:[n,t]);
@@ -1080,7 +1092,7 @@ function eligeMovs(ya,listo){
     requestAnimationFrame(pinta)};
   $('movno').onclick=()=>{van.length=0;cuenta()};$('movtodos').onclick=()=>{van.splice(0,van.length,...LISTAMOV);cuenta()};$('movok').onclick=()=>d.close();d.onclose=()=>{$('movl').replaceChildren();listo(LISTAMOV.filter(k=>van.includes(k)))};cuenta();dice();d.showModal();pinta()}
 // La propuesta con la que se creó el show, si se eligió una
-const propuestaDe=(c,t)=>(IDEAS[c]||[]).find(([n,x])=>String(t||'').startsWith(x))?.[0]||'';
+const propuestaDe=(c,t)=>[...(c=='b'?VIEJASB:[]),...(IDEAS[c]||[])].find(([n,x])=>String(t||'').startsWith(x))?.[0]||'';
 const momentoDe=s=>{if(s.apagon)return' (Blackout)';const c=claseDe(s),p=s.propuesta||propuestaDe(c,s.texto);return' ('+[CLASES[c]||'Otro momento',p].filter(Boolean).join(' · ')+')'};
 const marcaIdea=()=>document.querySelectorAll('#ideas button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==$('desc').value));
 $('desc').addEventListener('input',marcaIdea);
@@ -1266,7 +1278,7 @@ function interpretar(texto,c,ia=c=='h'?null:iaDe(texto),puls=c=='k'||c=='h'){
       GRUPOLUZ.forEach(([o,nom,re],f)=>idea(re,'cosa',(n,q,m,a,z)=>{if(n)plan.sin.push(f);else if(/^(solo|solamente|unicamente)$/.test(a.slice(-3).find(w=>/^(solo|solamente|unicamente)$/.test(w))||'')||a.slice(-3).join(' ')=='nada mas que'||/^(solo|solamente|unicamente)$/.test(z[0])||z[0]=='nada'&&z[1]=='mas'||plan.solo.length&&tipos.length&&a.at(-1)=='y'){plan.solo.push(f);tipos.push(f)}else{tipos.push(f);return false}}));
       idea(/\bmaquinas? de humo\b/,'cosa',n=>{if(n){plan.sin.push(5)}else{plan.humo=true}});
       idea(/\bhumo\b/,'cosa',n=>{if(n)pon('sin humo');else raros.push('El humo se crea aparte, en «Show de humo»')})}
-    else{idea(/\bsin (?:las |la )?luz\b|\bsin (?:las )?luces\b|\bsolo (?:el )?humo\b/,'cosa',()=>pon('sin luz, solo humo','sin luz'));idea(/\bhumo\b/,'cosa',n=>{if(n)orden.push('sin humo')})}
+    else{idea(/\bhumo (?:ilumin\w*|con luz)\b/,'modo',n=>{if(!n)pon('humo con luz')});idea(/\bsin (?:las |la )?luz\b|\bsin (?:las )?luces\b|\bsolo (?:el )?humo\b/,'cosa',()=>pon('sin luz, solo humo','sin luz'));idea(/\bhumo\b/,'cosa',n=>{if(n)orden.push('sin humo')})}
     idea(/\bde menos a mas\b|\bde mas a menos\b|\b(?:al|en el|para el|hacia el|y) (?:final|principio|inicio)\b/,'modo',()=>{raros.push('Un show no puede empezar de una manera y acabar de otra')});
     if(!h){idea(/\b(?:en )?cada show (?:con |lleva )?otr[oa]s? (?:pareja|parejas|mezcla|mezclas|combinacion|combinaciones) de colores\b/,'modo',()=>{plan.parejas=true;pon('en un grupo, cada show con otra mezcla de colores')});
       idea(/\bcambi\w* de intensidad\b|\bintensidad\b(?: (?:que )?(?:suba|sube|varia|varie|cambie)\w*(?: y baj\w*)?)?/,'cosa',n=>{if(n)return;pon('la luz de los focos sube y baja');plan.papeles||={};plan.papeles[1]??='a'});
@@ -1439,7 +1451,7 @@ $('borrarsel').onclick=async()=>{const con=[...marcadas||[]].filter(i=>shows[i])
   if(!await preguntar(('¿Borrar '+con.length+' shows?').toUpperCase()))return;con.forEach(i=>{delete shows[i];delete activos[i];delete posiciones[i]});grabar('shows',shows);marcadas=null;verSeleccion();$('editor').hidden=true;estado('Borrados '+con.length+' shows.')};
 function editar(i){
   sel=i;const s=shows[i]||{};$('editor').hidden=false;$('editor').classList.toggle('negro',!!s.apagon);$('titulo').textContent=lugarDe(i).replace('b','B');
-  $('nombre').value=s.nombre||'';$('texto').value=s.texto||'';$('tipo').value=$('led').value=s.tipo||'A';if(s.led)$('led').value=s.led;if(s.color&&![...$('color').options].some(o=>o.value==s.color))$('color').add(new Option(s.color,s.color));$('color').value=s.color??VERDE;$('largo').value=s.largo||128;
+  $('nombre').value=s.nombre||'';$('texto').value=s.texto||'';$('tipo').value=s.tipo||'A';if(s.color&&![...$('color').options].some(o=>o.value==s.color))$('color').add(new Option(s.color,s.color));$('color').value=s.color??VERDE;const L64=s.mom=='b';$('largo').replaceChildren(...(L64?[64]:[96,128,160]).map(n=>new Option(n,n)));$('largo').disabled=L64;$('largo').value=pasosDe(s);
   $('focos').replaceChildren(...L.map(d=>{const e=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.value=d.id;c.disabled=!buenas(d).length;c.checked=!!s.ids&&idsDe(s).includes(d.id);e.className='elige';const n=crear('span',d.n+(c.disabled?' (sin probar)':''));if(d.humo)n.dataset.humo=d.n;e.append(c,icono(d),n);return e}));
   $('focosno').style.color=faltan().length?'#ffcc00':'#cfcfd6';$('focosno').textContent=faltan().length?'Las que están en gris no constan probadas en este navegador. Actívalas en Crear shows, «Cambiar mis shows».':'El humo sale únicamente en los shows de humo.';
   potsShow={...(shows[i]?.pots||{})};verPotShow();verEntendido($('entendido2'),$('texto').value,shows[i]?claseDe(shows[i]):'d');verNegro();
@@ -1450,11 +1462,11 @@ const movsTexto=()=>[...$('texto').value.matchAll(RE_MOVI)].flatMap(m=>deNombre(
 $('edmovs').onclick=()=>eligeMovs(movsTexto(),l=>{const t=$('texto'),v=t.value.replace(RE_MOVI,'')+filtroMovs(l);if(v!=t.value){t.value=v.replace(/^, /,'');t.oninput()}});
 const verNegro=()=>{{const n=movsTexto().length,b=$('edmovs');b.hidden=!L.some(d=>CAB[d.id])||claseDe(shows[sel]||{})=='h';b.textContent='Movimientos de cabezas: '+(n?n+(n==1?' elegido':' elegidos'):'automático')+' ▸'}const b=$('ednegro');b.hidden=$('tipo').value!='P';b.setAttribute('aria-pressed',!!interpretar($('texto').value,shows[sel]?claseDe(shows[sel]):'k',null,true).plan.blackout)};
 $('ednegro').onclick=()=>{const t=$('texto'),v=t.value;t.value=interpretar(v,shows[sel]?claseDe(shows[sel]):'k',null,true).plan.blackout?quitaNegro(v):(v+', filtro blackout en todo lo demás').replace(/^, /,'');t.oninput()};
-$('tipo').onchange=()=>{$('led').value=$('tipo').value;verPotShow();verEntendido($('entendido2'),$('texto').value,shows[sel]?claseDe(shows[sel]):'d');verNegro()};
+$('tipo').onchange=()=>{verPotShow();verEntendido($('entendido2'),$('texto').value,shows[sel]?claseDe(shows[sel]):'d');verNegro()};
 $('crear').onclick=async()=>{const cual=sel,g=$('crear');if(g.disabled)return;if(shows[sel]?.apagon){delete activos[sel];delete posiciones[sel];shows[sel]=hazNegro($('tipo').value=='P'?'P':'F',{nombre:$('nombre').value||'Blackout',color:$('color').value});grabar('shows',shows);$('editor').hidden=true;return estado('Blackout guardado.')}if(!shows[sel]||claseDe(shows[sel])!='h'){g.disabled=true;try{await esperaIA($('texto').value,m=>{if(m)estado(m)})}finally{g.disabled=false}if(sel!=cual||$('editor').hidden)return}const ids=[...$('focos').querySelectorAll('input:checked')].map(c=>c.value);if(!ids.length)return estado('Marca alguna luminaria.');
   delete activos[sel];delete posiciones[sel];const viejo=shows[sel],nuevo=crearShow($('texto').value,$('tipo').value,ids,viejo&&claseDe(viejo));if(viejo?.orden!=null&&$('texto').value==viejo.texto)Object.assign(nuevo,{orden:viejo.orden,plan:viejo.tipo==$('tipo').value?viejo.plan:{...viejo.plan,blackout:nuevo.plan.blackout,corte:nuevo.plan.corte},quieto:viejo.quieto,forma:viejo.forma});
   if(viejo?.mom){const f=FAM.map((_,k)=>k).filter(k=>FAM[k].some(id=>ids.includes(id)));Object.assign(nuevo,{mom:viejo.mom,estilo:$('texto').value==viejo.texto||!viejo.estilo||!MOMENTOS[viejo.mom]?viejo.estilo:estiloDe(MOMENTOS[viejo.mom],nuevo.s,nuevo.plan),...luces5(f,ids),auto:!nuevo.plan.colores,colores:$('texto').value==viejo.texto&&viejo.orden!=null||!nuevo.colores.length?viejo.colores:nuevo.colores,strobo:$('texto').value==viejo.texto?viejo.strobo:nuevo.plan.strobo!='no'&&(viejo.strobo||nuevo.strobo),paso:$('texto').value!=viejo.texto&&nuevo.plan.vel?nuevo.paso:viejo.paso,...(viejo.sinHumo&&{sinHumo:true})})}
-  shows[sel]={...nuevo,...(viejo?.sinHumo&&$('tipo').value=='P'&&{sinHumo:true}),...(viejo?.humoFijo&&$('tipo').value=='F'&&{humoFijo:true}),texto:$('texto').value,largo:Number($('largo').value),nombre:$('nombre').value||'Show '+(sel+1),color:$('color').value,led:$('led').value,...(echaAlGuardar()&&{pots:Object.fromEntries(ids.map(luz).filter(d=>d?.humo).map(d=>[d.id,potEditor(d)]))})};grabar('shows',shows);estado('Show guardado. Púlsalo para probarlo.')};
+  shows[sel]={...nuevo,...(viejo?.sinHumo&&$('tipo').value=='P'&&{sinHumo:true}),...(viejo?.humoFijo&&$('tipo').value=='F'&&{humoFijo:true}),texto:$('texto').value,largo:Number($('largo').value),nombre:$('nombre').value||'Show '+(sel+1),color:$('color').value,led:$('tipo').value,...(echaAlGuardar()&&{pots:Object.fromEntries(ids.map(luz).filter(d=>d?.humo).map(d=>[d.id,potEditor(d)]))})};grabar('shows',shows);estado('Show guardado. Púlsalo para probarlo.')};
 $('borrar').onclick=()=>{delete shows[sel];delete activos[sel];grabar('shows',shows);$('editor').hidden=true};
 $('cerrar').onclick=()=>$('editor').hidden=true;
 const apagar=()=>Object.keys(activos).forEach(parar);$('off').onclick=()=>{ensayo=null;quitaPremios();$('auto').checked=false;apagar()};
@@ -1475,14 +1487,20 @@ function tono(hex){const[r,g,b]=[1,3,5].map(i=>parseInt(hex.substr(i,2),16));ret
 let previo=[];
 // Cada botón es una goma con luz detrás: solo se toca el dibujo cuando algo ha cambiado
 const pintados=[],claro=c=>{const[r,g,b]=[1,3,5].map(i=>parseInt(c.substr(i,2),16));return r*.299+g*.587+b*.114>140};
+// Qué hace la luz de un botón, en la pantalla y en la botonera MIDI: vacío, apagado siempre; el que suena, al ritmo; normal, encendido;
+// fijo, encendido con 2 parpadeos cortos cada 3 segundos; pulsado, apagado con un destello corto cada 2 segundos
+// Cada compás avanza como mucho una fase por vuelta: aunque el ordenador vaya cargado, no se salta ningún destello
+const compas=(...fases)=>({fases,i:0,fin:0,si:fases[0][0]}),LUZ={F:compas([1,2550],[0,150],[1,150],[0,150]),P:compas([0,1850],[1,150])};
+function marcaLuces(t){for(const c of Object.values(LUZ))if(t>=c.fin){if(c.fin)c.i=(c.i+1)%c.fases.length;const [si,ms]=c.fases[c.i];c.si=si;c.fin=t-c.fin<ms/2?c.fin+ms:t+ms}}
+function luzBoton(s,a,t){if(!s)return false;
+  if(a)return bpmAhora()?(a.pos||0)%a.paso<a.paso/2:t%1000<500; // sin ritmo todavía, parpadea igual
+  return LUZ[s.tipo]?!!LUZ[s.tipo].si:true}
 function pintarBoton(b,i,s,a,luz,paso,largo){const n=i%64;
-  const c=s?.color||'',clase=(s?'hay':'')+(s&&c&&(luz||a)?' luz':'')+(a?' on'+(c&&(luz||s.led!='A')?' viva':''):'')+(marcadas?.has(i)?' sel':''),fuerte=fuerteHumo(s),falta=a?esperaBoton(s):0,espera=falta>0?minSeg(falta):'',clave=[clase,c,s?.nombre||i,paso,fuerte,espera].join('|');if(pintados[n]===clave)return;pintados[n]=clave;
+  const c=s?.color||'',clase=(s?'hay':'')+(s&&c&&(luz||a)?' luz':'')+(a?' on':'')+(c&&luz&&(a||s.tipo=='P')?' viva':'')+(marcadas?.has(i)?' sel':''),fuerte=fuerteHumo(s),falta=a?esperaBoton(s):0,espera=falta>0?minSeg(falta):'',clave=[clase,c,s?.nombre||i,paso,fuerte,espera].join('|');if(pintados[n]===clave)return;pintados[n]=clave;
   b.className=clase.trim();if(c){b.style.setProperty('--c',c);b.style.setProperty('--sobre',claro(c)?'#101014':'#fff')}else b.style.removeProperty('--c');
   b.replaceChildren(s?.nombre||String(i+1));if(espera)b.append(crear('small','⏳ '+espera));else if(fuerte)b.append(crear('small','💨 '+fuerte));if(a){const u=crear('u');u.style.width=paso/largo*100+'%';b.append(crear('small',paso+'/'+largo),u)}}
-setInterval(()=>{avanzar();tocaPremio();vigilaAuto();const t=performance.now();
-  celdas.forEach((b,c)=>{const i=c+pag*64,s=shows[i],suyo=premio?.i==i?premio.s:null,on=!!(activos[i]||suyo);let luz=!!s;
-    if(s){if(s.led=='A'&&on){const a=suyo||activos[i];luz=(a.pos||0)%a.paso<a.paso/2}if(s.led=='F')luz=!on;if(s.led=='P')luz=!on&&t%200<100}
-    const a=suyo||activos[i],largo=s?.largo||128;
+setInterval(()=>{avanzar();tocaPremio();vigilaAuto();const t=performance.now();marcaLuces(t);
+  celdas.forEach((b,c)=>{const i=c+pag*64,s=shows[i],suyo=premio?.i==i?premio.s:null,a=suyo||activos[i],luz=luzBoton(s,a,t),largo=pasosDe(s);
     pintarBoton(b,i,s,a,luz,a?(Math.floor((a.pos||0)/a.paso)%largo+1):0,largo);
     if(bot){const v=luz&&s.color?bot.col[tono(s.color)]:0;if(previo[c]!==v){previo[c]=v;mandaMidi([bot.on,bot.nota(c),v])}}});
   // Las dos flechas se encienden cuando hay página hacia ese lado
@@ -1493,6 +1511,8 @@ setInterval(()=>{avanzar();tocaPremio();vigilaAuto();const t=performance.now();
 function puertosDe(m,B){const de=x=>{const t=[...x.values()].filter(p=>p.state!='disconnected'&&BOTONERAS.find(b=>b.re.test(p.name))==B);let u=t.filter(p=>!B.puerto||B.puerto(p.name));if(!u.length)u=t;
   // En Windows los botones de la Launchpad Mini MK3 van por el segundo puerto
   const dos=B.segundo?u.filter(p=>/MIDI(IN|OUT)2/i.test(p.name)):[];return dos.length?dos:B.segundo?u:u.slice(0,1)};return [de(m.inputs),de(m.outputs)]}
+// Si la ventana pierde el foco ya no llega el aviso de soltar el ratón o la tecla: se sueltan solos. La botonera MIDI sigue avisando
+addEventListener('blur',()=>[...apretados.keys()].filter(k=>k[0]=='r').forEach(k=>levantar(k.slice(1))));
 const sueltaMidi=()=>{hundidos.forEach(c=>levantar(c,'m'));hundidos.clear()};
 function oyeMidi({data:[e,n,v]}){const tipo=e&0xf0,f=tipo==bot?.fl?bot.flechas.indexOf(n):-1;if(!bot)return;
   if(f>=0){if(v)irPagina(pag+(f?1:-1));return}
@@ -1573,7 +1593,7 @@ function cambiarZona(acabado){
 function vigilaAuto(){
   if(!$('auto').checked){finAuto=false;pagAuto=null;return}
   let acaba=finAuto;finAuto=false;
-  for(const k in activos){const a=activos[k];if(a.tipo!='A')continue;const v=Math.floor((a.pos||0)/((a.largo||128)*a.paso));if(a.pasoAuto!=a.paso||a.vueltaAuto==null){a.pasoAuto=a.paso;a.vueltaAuto=v}else if(v>a.vueltaAuto){a.vueltaAuto=v;acaba=true}}
+  for(const k in activos){const a=activos[k];if(a.tipo!='A')continue;const v=Math.floor((a.pos||0)/(pasosDe(a)*a.paso));if(a.pasoAuto!=a.paso||a.vueltaAuto==null){a.pasoAuto=a.paso;a.vueltaAuto=v}else if(v>a.vueltaAuto){a.vueltaAuto=v;acaba=true}}
   if(acaba)cambiarZona(true);
   if(pagAuto!=null&&pantalla=='directo'&&!marcadas&&!sugiere&&$('editor').hidden&&!document.querySelector('dialog[open]')){irPagina(pagAuto);pagAuto=null}}
 let grupos=leer('grupos',[{n:'Drop / Energía',a:1,b:3,rol:'d'},{n:'Bajón / Parada',a:4,b:5,rol:'p'},{n:'Build up / Subidón',a:6,b:6,rol:'b'},{n:'Fijos',a:7,b:7,rol:''},{n:'Pulsados',a:8,b:8,rol:''}]),rotulos=[];
@@ -2249,7 +2269,7 @@ function encendidas(sh,todas,paso,num,subida){
   if(sh.mom=='f'||JUNTOS.test(pedido(sh)))return todas;
   if(sh.mom=='b'&&sh.build){const P=piezasDe(sh,todas)(0),N=P.length;
     // El subidón empieza con pocas y va sumando; si se alarga, se contestan dos mitades
-    if(subida<14000)return P.slice(0,Math.max(1,Math.ceil(N*(.25+.75*subida/12000)))).flat();return P.filter((_,i)=>i%2==paso%2).flat()}
+    if(subida<14000||strobosDe(sh))return P.slice(0,Math.max(1,Math.ceil(N*(.25+.75*subida/12000)))).flat();return P.filter((_,i)=>i%2==paso%2).flat()}
   if(sh.mom!='k'&&sh.plan?.sosten!==0)return enTurnos(sh,todas);
   const e=escenaDe(sh,num,todas);return e.b&&Math.floor((sh.pos||0)/(sh.paso<2?4:8))%2?e.b:e.a}
 // ---------- Movimientos de las cabezas ----------
@@ -2351,7 +2371,7 @@ function moverCabeza(id,sh,num,subida,poner,texto){
   if(cp==ct)return poner({[cp]:b(127+Math.sin((sh.pos||0)/base*TAU+n)*50)});
   // Todas llevan el mismo paso: el de la que más tiene que girar
   const R=rutaDe(id,k,e,q,G,semi),seg=Math.max(...fila.map((x,i)=>rutaDe(x,k,e,deFila(i),G,semi).seg)),porGolpes=/^(tirones|saltos|escalera)$/.test(k),vuelta=TIEMPOS.find(v=>v>=base&&v*bpms>=seg*(lentas?2:porGolpes?.85:1)&&(!porGolpes||v%8==0))||96;
-  let h=((sh.pos||0)-(sh.entra||0))/vuelta;if(subida)h=subida/1000*(.45+Math.min(1,subida/12000)*.25)/Math.max(seg,1.2);if(g%2&&!porGolpes)h=-h;h-=Math.floor(h);if(para)h=.12+.1*(sh.s%3);
+  let h=((sh.pos||0)-(sh.entra||0))/vuelta;if(subida)h=subida/1000*(.45+Math.min(1,subida/(64*sh.paso*60000/bpm))*.25)/Math.max(seg,1.2);if(g%2&&!porGolpes)h=-h;h-=Math.floor(h);if(para)h=.12+.1*(sh.s%3);
   if(!R.cierra)h=h<.5?2*h:2-2*h;
   const f=h*NRUTA,i=Math.min(NRUTA-1,Math.floor(f)),x=R.l[i],y=R.l[i+1];let a=x[0]+(y[0]-x[0])*(f-i),t=x[1]+(y[1]-x[1])*(f-i);
   // De una escena a la siguiente la cabeza viaja, no salta
@@ -2780,7 +2800,7 @@ setInterval(()=>{
     if(todos.length>caben)$('sonando').append(crear('p','Y '+(todos.length-caben)+' más encendidos','nota'));
     if(!todos.length&&!premio)$('sonando').append(crear('p','Nada todavía. Pulsa un botón de la botonera.','nota'))}
   if(premio&&premioQ){const x=quedaPremio();if(premioQ.textContent!=x)premioQ.textContent=x}
-  for(const k in vias){const a=activos[k];if(a){const n=a.largo||128;vias[k].style.width=(Math.floor((a.pos||0)/a.paso)%n+1)/n*100+'%'}}
+  for(const k in vias){const a=activos[k];if(a){const n=pasosDe(a);vias[k].style.width=(Math.floor((a.pos||0)/a.paso)%n+1)/n*100+'%'}}
 },100);
 
 // ---------- Luminarias: listado y pruebas ----------
@@ -3198,9 +3218,10 @@ const MANUAL=[
  {n:'Conectar las luces',id:'cable',ve:['Conectar el cable',()=>$('con').onclick()],q:'Un solo cable lleva las órdenes a todas las luces.',p:['Enchufa el cable USB a DMX al ordenador y el otro extremo a la primera luz.','De esa luz saca otro cable a la siguiente, y así una detrás de otra.','Cierra FreeStyler o cualquier otro programa de luces.','Pulsa «Conectar cable», arriba. Si sale una lista, elige el cable. Cuando conecta, su punto rojo se pone verde.'],c:'¿Aún no tienes las luces a mano? Puedes crear shows y verlos en la cabina 3D sin conectar nada.'},
  {n:'Añadir una luz',id:'alta',ir:'luminarias',ve:['Añadir luminaria',()=>abrirAlta()],q:'El programa necesita saber qué luces tienes. Se hace una sola vez.',p:['Pulsa «+ Añadir luminaria».','Haz una foto a la tabla de canales DMX de su manual y cárgala, o elige qué tipo de luz es.','Ponle un nombre y su dirección: el número DMX que tiene puesto el aparato.','Repasa qué hace cada canal. Si dudas con uno, déjalo en «No usar».'],c:'La dirección es como el número de una casa: cada luz tiene el suyo, y el programa te avisa si dos se pisan.'},
  {n:'Probar una luz',id:'probar',ve:['Ir a luminarias',()=>ir('luminarias')],q:'Así el programa aprende qué hace de verdad cada luz. Necesita el cable conectado.',p:['Entra en «Luminarias» y pincha la luz.','Pulsa «Probar» y mira qué hace.','Responde «Sí, lo hace» o «No lo hace». Si no lo sabes, pulsa «Saltar».','Cuando has respondido todo, la luz sale en verde: «Configurada».'],c:'No puedes estropear nada por responder mal: las pruebas se pueden repetir cuando quieras.'},
- {n:'Crear shows',id:'shows',ir:'shows',ve:['Crear un show',()=>{ir('shows');abrirCrear()}],q:'Un show es lo que hacen las luces al pulsar un botón. Los hace el programa: tú solo eliges.',p:['Elige «Un show individual» o «Un grupo de shows».','Elige el momento. «Bajón»: la parte tranquila. «Subidón»: cuando va creciendo. «Drop»: la parte fuerte.','Deja marcadas las luces que quieras usar.','Pincha un botón libre, elige una propuesta y pulsa «Crear».'],c:'¿No te convence uno? En «Directo», pulsa «Sugerir cambio» y escribe qué quieres distinto. También puedes deshacerlo.'},
+ {n:'Crear shows',id:'shows',ir:'shows',ve:['Crear un show',()=>{ir('shows');abrirCrear()}],q:'Un show es lo que hacen las luces al pulsar un botón. Los hace el programa: tú solo eliges.',p:['Elige «Un show individual» o «Un grupo de shows».','Elige el momento. «Bajón»: la parte tranquila. «Subidón»: va creciendo 64 pasos, cada vez con más strobo. «Drop»: la parte fuerte.','Deja marcadas las luces que quieras usar.','Pincha un botón libre, elige una propuesta y pulsa «Crear».'],c:'¿No te convence uno? En «Directo», pulsa «Sugerir cambio» y escribe qué quieres distinto. También puedes deshacerlo.'},
  {n:'Usarlo en directo',ir:'directo',ve:['Ir a directo',()=>ir('directo')],q:'Aquí se maneja todo durante la sesión.',p:['Pulsa un botón para encender su show. Púlsalo otra vez para apagarlo.','Pon el ritmo arriba: escribe los BPM, márcalos con «Tap» o deja que los escuche con «Sonido».','¿Quieres que lo haga solo? En «Sonido», marca «Cambiar de show solo».','«Apagar todo» apaga todas las luces al momento.'],c:'Los shows fijos se suman al que esté sonando. Los pulsados duran solo mientras aprietas el botón.'},
- {n:'Humo',humo:1,ve:['Máquinas de humo',()=>{ir('shows');ficha($('p-shows'),'humo')}],q:'El humo solo sale con los shows de humo. Los demás usan esas máquinas solo como luz.',p:['En «Máquinas de humo», pon la fuerza, cada cuántos minutos dispara y cuántos segundos dura.','En «Crear shows», elige «Show de humo».','«Fijo» dispara solo cada varios minutos. «Pulsado», cada vez que aprietas.'],c:'Empieza con poca fuerza y ve subiendo. Ningún disparo dura más de 4 segundos seguidos.'},
+ {n:'Luces de los botones',ve:['Ir a directo',()=>ir('directo')],q:'La luz de cada botón te dice qué show tiene. Es igual en la pantalla y en tu botonera.',p:['«Encendido»: show normal. Se queda sonando cuando lo pulsas.','«Encendido, con 2 parpadeos cortos»: show fijo. Se suma al que esté sonando.','«Apagado, con un destello corto»: show pulsado. Dura mientras aprietas.','«Parpadeo continuo»: es el que está sonando.'],c:'Si un botón no se enciende nunca, está vacío o su show no tiene color. El color lo eliges tú.'},
+ {n:'Humo',humo:1,ve:['Máquinas de humo',()=>{ir('shows');ficha($('p-shows'),'humo')}],q:'El humo solo sale con los shows de humo. Los demás usan esas máquinas solo como luz.',p:['En «Máquinas de humo», pon la fuerza, cada cuántos minutos dispara y cuántos segundos dura.','En «Crear shows», elige «Show de humo».','«Fijo» dispara solo cada varios minutos. «Pulsado», mientras mantienes el botón.'],c:'Empieza con poca fuerza y ve subiendo. El fijo dura como mucho 10 segundos; el pulsado, lo que mantengas el botón.'},
  {n:'Cabina 3D',id:'cabina',ir:'cabina',ve:['Ir a la cabina',()=>ir('cabina')],q:'Es un dibujo de tu sala para ver los shows sin encender nada. No es obligatorio.',p:['En «Sala», pon las medidas en centímetros.','En «Objetos», elige en la lista tus luces y tus muebles para añadirlos.','Pincha un objeto y arrástralo a su sitio. En «Girar» lo orientas.','Lanza un show en «Directo» y míralo en la cabina.'],c:'Cuanto más se parezca a tu sala, mejor sabrá el programa adónde apuntan las cabezas móviles.'},
  {n:'Botonera MIDI',id:'midi',ve:['Conectar la botonera',()=>$('midi').onclick()],q:'Los botones de tu botonera hacen lo mismo que los de la pantalla. Es opcional: también puedes usar el ratón.',p:['Enchúfala al ordenador por USB.','Pulsa «Botonera MIDI», arriba, y da permiso si te lo pide.','Cada botón lanza el show que está en su mismo sitio.','Sus flechas cambian de página.'],c:'No todas las botoneras funcionan. Si la tuya no conecta, usa el ratón: puedes hacer lo mismo.'},
  {n:'IA (opcional)',id:'ia',ve:['Ir a la IA',()=>{ir('ajustes');ficha($('p-ajustes'),'ia')}],q:'Entiende mejor lo que escribes al crear shows. Es gratis y sin ella también funciona todo.',p:['Entra en «Ajustes», «IA». El programa busca Ollama, que es la IA que usa.','Si no lo tienes, sigue los pasos que salen en esa pantalla para instalarlo.','Al crear un show, escribe con tus palabras lo que quieres.'],c:'Lo que escribes no sale de tu ordenador.'},
@@ -3555,7 +3576,7 @@ $('sugok').onclick=async()=>{const l=listaSug(),t=$('sugtexto').value,b=$('sugok
 $('sugatras').onclick=()=>{const q=cambiosHechos.pop();if(!q)return;q.forEach(([i,s])=>ponShow(i,s));if(!marcadas){irPagina(q[0][0]>>6);$('sugnum').value=q[0][0]+1}verSugerir();$('sugdice').append(crear('b','Deshecho. '),q.length>1?'Los '+q.length+' shows vuelven a estar como antes.':'El show del '+lugarDe(q[0][0])+' vuelve a estar como antes.')};
 // ---------- Actualizaciones ----------
 // SITIO: carpeta pública con versiones.json y los archivos de cada versión. Solo se lee; no se envía ningún dato
-const VERSION=34,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
+const VERSION=37,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
 let novedades=null;
 const textoCorto=(t,n)=>typeof t=='string'?t.slice(0,n):'';
 // versiones.json: [{"v":11,"fecha":"5-1-2027","archivo":"pulse-dmx-v11.html","sha256":"…","bytes":123,"mejoras":["…"]}]
@@ -3593,7 +3614,7 @@ async function buscarVersion(aMano){
   b.disabled=false}
 $('buscaver').onclick=()=>novedades?.length?verNovedades():buscarVersion(true);
 // Lo que trae esta versión
-const MEJORAS=["Sección nueva «Twitch»: tus oyentes canjean sus puntos del canal y ponen un show de luces.", "El show canjeado manda sobre los demás durante el tiempo que tú elijas, 30 segundos como mínimo. Si hay varios, van en cola.", "Cada DJ tiene sus 20 recompensas y enseña solo las suyas cuando emite."];
+const MEJORAS=["La luz de cada botón dice qué show tiene: normal, fijo o pulsado. El que suena parpadea al ritmo de la música.", "Las cabezas móviles ya no se mueven a oscuras: cuando descansan, siguen con una luz suave.", "Los subidones duran 64 pasos y el strobo va de menos a más, hasta un final a tope. También los que ya tenías.", "Los botones de humo pulsado echan humo mientras los mantienes, sin límite de tiempo. El humo fijo puede durar hasta 10 segundos.", "Las propuestas de los shows de humo se entienden enteras."];
 $('vertit').textContent='Tienes la versión '+VERSION;$('vermej').replaceChildren(...MEJORAS.map(m=>crear('li',m)));$('pubmej').value=MEJORAS.join('\n');
 // ---------- Publicar: solo en el .exe y solo en el PC que tiene la clave de GitHub ----------
 // La clave la guarda Windows cifrada y esta página no puede leerla. Sin clave no se enseña nada: para ponerla la primera vez, 5 clics en el número de versión
