@@ -21,6 +21,7 @@ const bw=(a,f)=>a.evaluate(({BrowserWindow},f)=>new Function('w','return '+f)(Br
  await p.evaluate(()=>{shows[3]={tipo:'A',n:'PRUEBA'};grabar('shows',shows)});
  const desc=await a.evaluate(({app},d)=>{app.setPath('downloads',d);return app.getPath('downloads')},ud);await p.evaluate(()=>$('exp').onclick());await p.evaluate(()=>$('exp').onclick());await es(1500);
  const cop=fs.readdirSync(desc).filter(f=>/^COPIA/.test(f));ok('copias en Descargas sin pisarse',cop.length==2,cop.join(' | '));
+ await p.evaluate(()=>{shows={};grabar('shows',shows)});await p.locator('#imp').setInputFiles(path.join(desc,cop[0]));await p.waitForFunction(()=>$('pregunta2').open);await p.evaluate(()=>$('preguntasi').click());await es(500);ok('cargar una copia devuelve los shows',await p.evaluate(()=>shows[3]?.n+' '+leer('shows',{})[3]?.n)=='PRUEBA PRUEBA');
  // Permisos
  ok('MIDI permitido',await p.evaluate(()=>navigator.requestMIDIAccess().then(()=>true,e=>e.name+e.message)));
  ok('sonido permitido',await p.evaluate(async()=>(await navigator.permissions.query({name:'microphone'})).state)=='granted');
