@@ -1,17 +1,16 @@
 # Pulse DMX by DJ Miho
 
-Programa para crear shows de luces DMX y lanzarlos desde una botonera. Se abre en Chrome, sin instalar nada.
+Programa gratuito para Windows para crear shows de luces DMX y lanzarlos desde una botonera.
 
-## Descargar
+## Instalar
 
-1. Abre el archivo `pulse-dmx-v….html` de la lista de arriba.
-2. Pulsa el botón de descargar (**Download raw file**, la flecha hacia abajo).
-3. Abre el archivo descargado con Chrome.
+1. [Descarga el instalador](https://github.com/soportepartydjbroadcast-coder/pulse-dmx/releases/latest/download/Instalar-Pulse-DMX.exe) y ábrelo.
+2. Si Windows avisa de que no conoce el programa, pulsa «Más información» y después «Ejecutar de todas formas». Sale porque el instalador no está firmado.
 
 El programa empieza vacío y te guía para añadir tus luminarias.
 
 ## Actualizaciones
 
-Al abrirse, el programa mira `versiones.json`. Si hay una versión nueva, enseña las mejoras y ofrece descargarla. Solo lee: no envía ningún dato.
+Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las novedades y se actualiza con un botón. Para eso solo lee los archivos de esta página: no envía ningún dato.
 
-Tus shows, tu cabina y tus luminarias se guardan en tu navegador y nunca se publican aquí.
+Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
