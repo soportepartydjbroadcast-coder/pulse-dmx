@@ -1,5 +1,19 @@
 [
  {
+  "v": 45,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v45.html",
+  "sha256": "8862f795cce4c53ee521d539095dbaa27a08b7e4e0ef04e20354dd317374c261",
+  "bytes": 18032988,
+  "mejoras": [
+   "Página manual: en Ajustes, filas de la botonera, elige el tipo «Manual». Ocupa la página entera y llevas tú todo el show.",
+   "En la página manual suenan a la vez shows de luminarias distintas. Si dos usan la misma, el nuevo apaga al anterior.",
+   "Al encender un show automático se apaga lo manual, y al revés. Los faders de strobo funcionan también en modo manual.",
+   "En la página manual, cada fila lleva un rótulo encima. Pínchalo para poner qué luminaria es y saber qué tocar.",
+   "El botón «Blackout» de la pantalla va en gris. Solo se pone rojo, y parpadea, cuando está puesto."
+  ]
+ },
+ {
   "v": 44,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v44.html",
