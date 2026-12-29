@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 33</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 34</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e6007e'/%3E%3Cpath d='M4 17h6l3-9 5 17 4-11 2 3h4' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--f:#111114;--p1:#19191e;--p2:#222228;--p3:#2d2d35;--p4:#3b3b45;--linea:#34343d;--t:#f1f1f5;--t2:#a9a9b5;--m:#e6007e;--m2:#ff4fa8;--ok:#2ecc71;--av:#ffc933;--no:#ff3b47;--r:10px;--barra:72px;--menu:104px;--z:1}
@@ -159,6 +159,13 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 #manpasos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:8px}#manpasos button{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;align-items:center;padding:6px 10px;border-radius:12px;background:var(--p2);line-height:1.2}#manpasos button:hover{background:var(--p4)}#manpasos i{font-style:normal;font-weight:700;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--p4)}#manpasos b,#manpasos small{display:block;font-size:13px}#manpasos small{color:var(--t2);font-size:12px;margin-top:2px}#manpasos .hecho i{background:var(--ok);color:#06200f}#manpasos .ahora{box-shadow:inset 0 0 0 2px var(--m)}
 #mancaja{margin-top:10px}#manlista button{padding:7px 8px}#manhoja{padding:12px 22px;gap:8px;min-height:380px}#manhoja li{min-height:48px;padding:4px 12px}#manhoja ol{gap:7px}
 @media(max-height:600px){#manual{padding:10px 26px}#mannota{display:none}#manlista{gap:3px}#manlista button{padding:6px 8px}#manhoja{min-height:360px;padding:8px 22px;gap:6px}#manhoja ol{gap:5px}#manhoja li{min-height:44px;padding:2px 12px}#manual>.fila{margin-top:8px}}
+#p-twitch>[data-hoja=recs]{flex:1;display:flex;flex-direction:column;min-height:0}#twfila{margin:0 0 8px;justify-content:center}#twfila b{color:var(--t2)}#twdice{min-height:1.4em;margin-bottom:8px}.ojo,#recmal,#twdice.ojo{color:var(--av)!important}
+#reclista{flex:1;min-height:0;display:grid;grid-template:repeat(4,minmax(0,1fr))/repeat(5,minmax(0,1fr));gap:10px}#reclista.sin{display:block}#reclista .rec{--c:#666670;min-width:0;min-height:0;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px 10px;background:var(--p1);border:0;border-radius:12px;box-shadow:inset 0 0 0 1px var(--linea),inset 0 4px var(--c);text-align:center;line-height:1.2}#reclista .rec:hover{background:var(--p2)}.rec b{font-size:15px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.rec span{font-size:13px;color:var(--t2)}.rec small{font-size:12px;color:var(--t2);max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#twcanal{text-align:center}#twcanal .fila{justify-content:center}#twcanal .pasospub{gap:8px;margin-block:16px}#twapp{text-transform:none;width:min(360px,40vw)}#twapp::placeholder{text-transform:uppercase}#twcod{font-size:52px;font-weight:700;letter-spacing:.14em;margin:14px 0;user-select:all}#twmal{min-height:1.4em}
+#recdlg{width:min(860px,96vw);padding:20px 28px}#reccaja{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px;margin-top:12px}#reccampos{display:grid;gap:8px;align-content:center}#reccampos label{display:grid;gap:4px;font-size:14px}#reccampos input{margin:0!important;width:100%;text-align:center}.recab{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:6px}.recab b{flex:1}.recab button{padding:3px 10px}.recrej{display:grid;grid-template-columns:repeat(8,1fr);gap:3px}.recrej button{padding:0;height:26px;font-size:11px;line-height:1;border-radius:4px;background:transparent;border:1px solid #55555f;color:var(--t2);min-width:0}.recrej .lleno,.recrej .lleno:hover:not(:disabled){background:var(--c);border-color:var(--c);color:#fff;font-weight:700;text-shadow:0 0 2px #000,0 0 3px #000}.recrej .va{outline:3px solid #fff}#recmini .nota{margin-top:6px;font-size:13px;min-height:2.6em}#recmal{min-height:1.4em;margin-top:6px}#recdlg .fila{justify-content:center;margin:8px 0 0}
+#manlista{gap:4px}@media(max-height:720px){#manlista{gap:3px}#manlista button{padding:4px 8px!important}}@media(max-height:600px){#manlista{gap:2px!important}#manlista button{padding:2px 8px!important}}
+.suena.premio{box-shadow:inset 0 0 0 2px var(--m)}
+@media(max-height:560px){#recdlg{padding:12px 24px}#reccaja{margin-top:6px}.recrej button{height:21px}#reccampos{gap:4px}#reccampos input{padding-block:5px}.rec b{font-size:13px;-webkit-line-clamp:1}.rec{gap:1px!important}#twcanal .pasospub{gap:3px;margin-block:6px}#twcod{font-size:38px;margin:6px 0}}
 </style></head><body>
 <header id="barra"><div id="marca"><b>PULSE<i> DMX</i></b><span>BY DJ MIHO</span></div>
 <div id="ritmo" role="group" aria-label="RITMO"><div class="segmento" id="modos"><button data-modo="fijo">BPM fijo</button><button data-modo="tap">Tap</button><button data-modo="sonido">Sonido</button></div><select id="modo" hidden><option value="fijo">BPM</option><option value="tap">Tap</option><option value="sonido">Sonido</option></select>
@@ -170,8 +177,9 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <button data-ir="shows"><svg viewBox="0 0 32 32"><path d="M5 27L20 12M17 9l6 6M24 3v6M21 6h6M8 5v4M6 7h4M26 20v4M24 22h4"/></svg>Crear shows</button>
 <button data-ir="cabina"><svg viewBox="0 0 32 32"><path d="M16 3l12 6v14l-12 6L4 23V9zM4 9l12 6 12-6M16 15v14"/></svg>Cabina 3D</button>
 <button data-ir="luminarias"><svg viewBox="0 0 32 32"><path d="M9 4h14M16 4v4M10 8h12v9a6 6 0 0 1-12 0zM16 26v3M8 24l-2 3M24 24l2 3"/></svg>Luminarias</button>
+<button data-ir="twitch"><svg viewBox="0 0 32 32"><path d="M6 4h21v14l-6 6h-5l-4 4v-4H6zM14 10v6M21 10v6"/></svg>Twitch</button>
 <button id="abremanual" title="CÓMO SE USA CADA PARTE DEL PROGRAMA"><svg viewBox="0 0 32 32"><path d="M16 8c-3-3-7-3-12-3v20c5 0 9 0 12 3 3-3 7-3 12-3V5c-5 0-9 0-12 3zM16 8v20"/></svg>Manual</button>
-<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 33<br>29-12-2026</p></nav>
+<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 34<br>29-12-2026</p></nav>
 <main>
 <section id="p-directo"><div id="caja"><div id="paginas"><button id="pagmas" title="CREAR UNA PÁGINA NUEVA DE LA BOTONERA">Crear página</button><div id="pagnav"><button id="pagant" title="PÁGINA ANTERIOR" aria-label="PÁGINA ANTERIOR">◀</button><div id="pagtabs" class="segmento" role="group" aria-label="PÁGINAS DE LA BOTONERA"></div><button id="pagsig" title="PÁGINA SIGUIENTE" aria-label="PÁGINA SIGUIENTE">▶</button><button id="pagnom" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA" aria-label="CAMBIAR EL NOMBRE DE ESTA PÁGINA">✎</button></div><button id="pagmenos" title="ELIMINAR LA PÁGINA QUE ESTÁS VIENDO">Eliminar página</button></div><div id="rejilla"></div>
 <div id="pie"><div id="acciones" class="fila"><button id="elegir">Seleccionar</button><button id="sugabre" aria-pressed="false">Sugerir cambio</button><button id="vercab" aria-pressed="true">Ocultar cabina</button><button id="completa">⛶ Solo botonera</button></div>
@@ -209,6 +217,9 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 
 <section id="p-luminarias" hidden><div class="cab"><div><h1 id="lumtitulo">Mis luminarias</h1><p class="nota" id="lumnota">Pulsa una luminaria para probarla. En verde, las que ya están configuradas.</p></div><button id="lumvolver" hidden>Volver a mis luminarias</button><button id="lumnueva" class="m">+ Añadir luminaria</button></div><div id="lista"></div><div id="alta" hidden></div><div id="ensayar" hidden></div></section>
 
+<section id="p-twitch" hidden><div class="cab"><div><h1>Recompensas de Twitch</h1><p class="nota" id="twnota" role="status"></p></div><div class="fichas"><button data-ficha="recs">Mis recompensas</button><button data-ficha="canal">Canal</button></div></div>
+<div data-hoja="recs"><div class="fila" id="twfila"><button id="twviva" class="m"></button><button id="recnueva">+ Crear recompensas</button><b id="recn"></b></div><p id="twdice" class="nota" role="status"></p><div id="reclista"></div></div>
+<div data-hoja="canal"><div class="panel" id="twcanal"></div></div></section>
 <section id="p-ajustes" hidden><div class="cab"><div><h1>Ajustes</h1><p class="nota">Lo que se configura una vez.</p></div><div class="fichas"><button data-ficha="repro">Reproducción</button><button data-ficha="sonido">Sonido</button><button data-ficha="filas">Filas de la botonera</button><button data-ficha="ia">IA</button><button data-ficha="copias">Copias</button><button data-ficha="act">Actualizaciones</button></div><button id="verguia" class="m">Abrir el manual</button></div>
 <div data-hoja="repro"><div class="panel"><h2>Al pulsar un show</h2><div class="fila"><label><input id="bucle" type="checkbox" checked> Repetir en bucle</label></div><div class="fila"><label>Empezar <select id="inicio"><option value="1">Desde el paso 1</option><option value="c">Donde lo dejé</option></select></label></div></div>
 <div class="panel"><h2>Qué show manda</h2><p class="nota">Cuando dos shows usan la misma luz, se ve el primero de esta lista.</p><div class="uso"><label>1º <select id="p0"></select></label><label>2º <select id="p1"></select></label><label>3º <select id="p2"></select></label></div></div></div>
@@ -254,6 +265,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <dialog id="fotodlg" aria-label="FOTO DEL MANUAL"></dialog>
 <dialog id="nombredlg" aria-labelledby="nombredlgt"><p id="nombredlgt"></p><div class="fila"><input id="nombredlgi" maxlength="24" style="flex:1" aria-label="NOMBRE DE LA PÁGINA"></div><div class="fila"><button id="nombredlgok" class="m">Guardar</button><button id="nombredlgno">Cancelar</button></div></dialog>
 <dialog id="movdlg" aria-labelledby="movt"><div id="movcab"><h2 id="movt">Movimientos de las cabezas</h2><span class="nota" id="movn"></span></div><div id="movl"></div><div class="fila" id="movpie"><p class="nota" id="movd"></p><button id="movno">Automático</button><button id="movtodos">Marcar todos</button><button id="movok" class="m">Listo</button></div></dialog>
+<dialog id="recdlg" aria-labelledby="rect"><h2 id="rect"></h2><div id="reccaja"><div id="reccampos"><label>Nombre que verán en Twitch<input id="recnom" maxlength="45" autocomplete="off"></label><label>Precio en puntos<input id="recpre" type="number" min="1"></label><label>Cuánto dura, en segundos (30 o más)<input id="recseg" type="number" min="30" max="600"></label><label>Espera hasta poder canjearla otra vez, en minutos<input id="recmin" type="number" min="0" max="1440"></label></div><div id="recmini"></div></div><p id="recmal" role="alert"></p><div class="fila"><button id="recok" class="m"></button><button id="recprueba">Probar</button><button id="recborra">Borrar</button><button id="recno">Cancelar</button></div></dialog>
 <dialog id="pregunta2" aria-labelledby="preguntat"><p id="preguntat"></p><div class="fila"><button id="preguntasi" class="m">Sí, seguir</button><button id="preguntano">Cancelar</button></div></dialog>
 <dialog id="bienvenida" aria-labelledby="bien"><h2 id="bien">Bienvenido a Pulse DMX</h2><p id="bientxt" class="nota" style="margin-top:10px"></p><p id="bienojo" class="nota" style="margin-top:8px;color:var(--av)"></p><div class="opciones"><button id="bientraer"><b>Traer mis datos</b><span>Copia lo de la versión anterior, que se queda como está</span></button><button id="biencopia"><b>Cargar una copia</b><span>Un archivo guardado con «Guardar copia de todo»</span></button><button id="biencero"><b>Empezar de cero</b><span>El manual te lleva paso a paso: cable, luminarias, shows y cabina</span></button></div></dialog>
 <section id="editor" hidden><div class="cab"><div><h1 id="titulo"></h1></div><div class="fila"><button id="borrar">Borrar</button><button id="cerrar">Cerrar</button><button id="crear" class="m">Guardar show</button></div></div>
@@ -272,6 +284,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 const $=i=>document.getElementById(i),espera=ms=>new Promise(r=>setTimeout(r,ms)),crear=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e},boton=(t,f,c)=>{const b=crear('button',t,c);b.onclick=f;return b};
 // Los avisos salen abajo y se quitan solos
 let reloj=0;const estado=t=>{$('estado').textContent=t;clearTimeout(reloj);reloj=setTimeout(()=>$('estado').textContent='',4000+t.length*60)};
+let premio=null; // recompensa de Twitch que manda ahora
 let pantalla='directo',ensayo=null,sub='mover';
 // Valor máximo del canal que tira humo, de 0 a 255, en cada máquina. El de la Rage es 10 si no se cambia, y al abrir el programa nunca empieza por encima
 const HUMO_NORMAL=10,sana=v=>{const p=Math.round(Number(v));return p>=1&&p<=255?p:HUMO_NORMAL},nivel=(v,d)=>{const p=v===''||v==null?NaN:Math.round(Number(v));return p>=0&&p<=255?p:d};
@@ -839,7 +852,7 @@ function oirTrozo(b,t){
   if(f>25)O.ultOir=t;if(t-(O.ultCalc||0)>=500||t<O.ultCalc){O.ultCalc=t;oirCalcula(t)}
   // El desfase se corrige poco a poco para que nada dé tirones
   if(O.fallo){const x=Math.abs(O.fallo)<.004?O.fallo:O.fallo*.06;O.fallo-=x;correr(x)}}
-function correr(x){fase+=x;for(const k in activos)activos[k].pos=(activos[k].pos||0)+x}
+function correr(x){fase+=x;if(premio)premio.s.pos+=x;for(const k in activos)activos[k].pos=(activos[k].pos||0)+x}
 function oirCalcula(t){
   const O=oido,N=400,x=new Float32Array(N);let m=0;for(let i=0;i<N;i++)x[i]=O.E[(O.n+1+i)%N];
   // Un pico suelto (una voz, un golpe al micro, un efecto) cuenta como un golpe normal de la canción, no más
@@ -870,7 +883,7 @@ const enMarcha=(s,pos)=>({...s,paso:golpesDe(s),pos});
 // El sitio dentro de la frase de 32 golpes lo marca el show que ya está sonando; si no hay ninguno, el compás del reloj
 const enCompas=(pos,solo)=>{const otro=!solo&&Object.values(activos).find(a=>a.tipo=='A')||!solo&&Object.values(activos)[0],n=otro?32:4,c=otro?(otro.pos||0):fase;return Math.floor((pos||0)/n)*n+((c%n)+n)%n};
 function avanzar(){
-  const ahora=performance.now(),d=(ahora-antes)/60000*bpmAhora();antes=ahora;fase+=d;
+  const ahora=performance.now(),d=(ahora-antes)/60000*bpmAhora();antes=ahora;fase+=d;if(premio){premio.s.pos+=d;premio.s.paso=golpesDe()}
   for(const k in activos){const s=activos[k];s.pos=(s.pos||0)+d;s.paso=golpesDe();
     if(s.tipo!='P'&&!s.humoFijo&&!s.apagon&&!$('bucle').checked&&s.pos>=(s.largo||128)*s.paso){if(s.tipo=='A')finAuto=true;delete activos[k];delete posiciones[k]}}
 }
@@ -936,7 +949,7 @@ function trama(){
   if(negro.length)L.forEach(d=>{if(d.humo&&!t[canalHumo(d)]&&(fondo[canalHumo(d)]||tiro[d.id]?.ini)){const e=tiro[d.id];if(e&&(e.ini||e.niega)){if(e.ini)guardarTiros();e.ini=0;e.niega=true;e.corta=true}}});
   // Tope: el valor guardado en los shows que ahora echan humo con esa máquina
   const echan=(negro.length?negro:suenan).filter(echaHumo);toparHumo(t,d=>Math.max(0,...echan.filter(s=>idsDe(s)?.includes(d.id)).map(s=>potDe(s,d))));
-  return filtroHumo(t);
+  return filtroHumo(conPremio(t));
 }
 function pulsar(i){
   if(ensayo)ensayo=null;
@@ -984,7 +997,7 @@ $('pagmenos').onclick=async()=>{if(paginas<2)return;const p=pag,n=Object.keys(sh
 function quitarPagina(p){
   // Las páginas siguientes bajan un número y se llevan sus shows, lo que suena y sus grupos
   const mueve=i=>i>>6==p?null:i>>6>p?i-64:i,pasa=o=>Object.entries(o).forEach(([k,v])=>{const j=mueve(Number(k));if(j===Number(k))return;delete o[k];if(j!=null)o[j]=v});
-  [shows,activos,posiciones].forEach(pasa);cambiosHechos=cambiosHechos.map(l=>l.map(([i,s])=>[mueve(i),s]).filter(x=>x[0]!=null)).filter(l=>l.length);
+  [shows,activos,posiciones].forEach(pasa);recs.forEach(x=>{x.i=mueve(x.i)??-1});if(premio)premio.i=mueve(premio.i)??-1;guardaRecs();cambiosHechos=cambiosHechos.map(l=>l.map(([i,s])=>[mueve(i),s]).filter(x=>x[0]!=null)).filter(l=>l.length);
   apretados.forEach((i,k)=>{const j=mueve(i);j==null?apretados.delete(k):apretados.set(k,j)});marcadas=null;verSeleccion();
   nombresPag.splice(p,1);grabar('nombrespag',nombresPag);grupos=grupos.filter(g=>(g.pg||0)!=p).map(g=>(g.pg||0)>p?{...g,pg:g.pg-1}:g);grabar('grupos',grupos);grabar('shows',shows);$('editor').hidden=true;paginas--;ajustaPaginas(paginas)}
 const celdas=[...Array(64)].map((_,c)=>{const b=document.createElement('button');
@@ -1444,7 +1457,7 @@ $('crear').onclick=async()=>{const cual=sel,g=$('crear');if(g.disabled)return;if
   shows[sel]={...nuevo,...(viejo?.sinHumo&&$('tipo').value=='P'&&{sinHumo:true}),...(viejo?.humoFijo&&$('tipo').value=='F'&&{humoFijo:true}),texto:$('texto').value,largo:Number($('largo').value),nombre:$('nombre').value||'Show '+(sel+1),color:$('color').value,led:$('led').value,...(echaAlGuardar()&&{pots:Object.fromEntries(ids.map(luz).filter(d=>d?.humo).map(d=>[d.id,potEditor(d)]))})};grabar('shows',shows);estado('Show guardado. Púlsalo para probarlo.')};
 $('borrar').onclick=()=>{delete shows[sel];delete activos[sel];grabar('shows',shows);$('editor').hidden=true};
 $('cerrar').onclick=()=>$('editor').hidden=true;
-const apagar=()=>Object.keys(activos).forEach(parar);$('off').onclick=()=>{ensayo=null;$('auto').checked=false;apagar()};
+const apagar=()=>Object.keys(activos).forEach(parar);$('off').onclick=()=>{ensayo=null;quitaPremios();$('auto').checked=false;apagar()};
 
 // Botonera: el clic derecho edita. El parpadeo se hace por programa.
 // Cada botonera: cómo se llama su puerto, qué nota es cada botón (0 arriba a la izquierda), sus flechas y sus colores
@@ -1466,10 +1479,10 @@ function pintarBoton(b,i,s,a,luz,paso,largo){const n=i%64;
   const c=s?.color||'',clase=(s?'hay':'')+(s&&c&&(luz||a)?' luz':'')+(a?' on'+(c&&(luz||s.led!='A')?' viva':''):'')+(marcadas?.has(i)?' sel':''),fuerte=fuerteHumo(s),falta=a?esperaBoton(s):0,espera=falta>0?minSeg(falta):'',clave=[clase,c,s?.nombre||i,paso,fuerte,espera].join('|');if(pintados[n]===clave)return;pintados[n]=clave;
   b.className=clase.trim();if(c){b.style.setProperty('--c',c);b.style.setProperty('--sobre',claro(c)?'#101014':'#fff')}else b.style.removeProperty('--c');
   b.replaceChildren(s?.nombre||String(i+1));if(espera)b.append(crear('small','⏳ '+espera));else if(fuerte)b.append(crear('small','💨 '+fuerte));if(a){const u=crear('u');u.style.width=paso/largo*100+'%';b.append(crear('small',paso+'/'+largo),u)}}
-setInterval(()=>{avanzar();vigilaAuto();const t=performance.now();
-  celdas.forEach((b,c)=>{const i=c+pag*64,s=shows[i],on=!!activos[i];let luz=!!s;
-    if(s){if(s.led=='A'&&on){const a=activos[i];luz=(a.pos||0)%a.paso<a.paso/2}if(s.led=='F')luz=!on;if(s.led=='P')luz=!on&&t%200<100}
-    const a=activos[i],largo=s?.largo||128;
+setInterval(()=>{avanzar();tocaPremio();vigilaAuto();const t=performance.now();
+  celdas.forEach((b,c)=>{const i=c+pag*64,s=shows[i],suyo=premio?.i==i?premio.s:null,on=!!(activos[i]||suyo);let luz=!!s;
+    if(s){if(s.led=='A'&&on){const a=suyo||activos[i];luz=(a.pos||0)%a.paso<a.paso/2}if(s.led=='F')luz=!on;if(s.led=='P')luz=!on&&t%200<100}
+    const a=suyo||activos[i],largo=s?.largo||128;
     pintarBoton(b,i,s,a,luz,a?(Math.floor((a.pos||0)/a.paso)%largo+1):0,largo);
     if(bot){const v=luz&&s.color?bot.col[tono(s.color)]:0;if(previo[c]!==v){previo[c]=v;mandaMidi([bot.on,bot.nota(c),v])}}});
   // Las dos flechas se encienden cuando hay página hacia ese lado
@@ -1594,7 +1607,7 @@ async function enviar(p){let s;try{s=p.writable.getWriter();while(puerto===p){aw
 $('con').onclick=async()=>{if(puerto)return;try{const p=await navigator.serial.requestPort({filters:[{usbVendorId:0x0403}]});await p.open({baudRate:250000,dataBits:8,stopBits:2,parity:'none'});olvidarSimulados();puerto=p;enviar(p);estado('Cable conectado.')}catch(e){estado('No se ha podido conectar. Cierra FreeStyler y las otras páginas.')}};
 // Copia de seguridad: shows, cabina, sala, grupos, ajustes y pruebas de luminarias
 const AJUSTES=['ubajo','udrop','usube','mediason','colorv','colorsel'],esObjeto=v=>!!v&&typeof v=='object'&&!Array.isArray(v);
-const crearCopia=()=>({formato:'programa-dmx',version:1,fecha:new Date().toISOString(),shows,paginas,nombresPag,cabina,sala,grupos,lum,equipo,humoValor:potsDe(L.map(d=>d.id)),humoTiempos:Object.fromEntries(L.filter(d=>d.humo).map(d=>[d.id,tiempoHumo(d.id)])),ajustes:{orden,vermedidas:$('vermedidas').checked,...Object.fromEntries(AJUSTES.map(k=>[k,leer(k,null)]).filter(([,v])=>v!==null))}});
+const crearCopia=()=>({formato:'programa-dmx',version:1,fecha:new Date().toISOString(),shows,paginas,nombresPag,cabina,sala,grupos,lum,equipo,recompensas:recs.map(({mal,...x})=>x),humoValor:potsDe(L.map(d=>d.id)),humoTiempos:Object.fromEntries(L.filter(d=>d.humo).map(d=>[d.id,tiempoHumo(d.id)])),ajustes:{orden,vermedidas:$('vermedidas').checked,...Object.fromEntries(AJUSTES.map(k=>[k,leer(k,null)]).filter(([,v])=>v!==null))}});
 const sonShows=v=>esObjeto(v)&&Object.entries(v).every(([k,x])=>/^\d+$/.test(k)&&k<64*TOPEPAG&&esObjeto(x)&&'tipo'in x);
 const sonObjetos=v=>Array.isArray(v)&&v.every(o=>esObjeto(o)&&typeof o.n=='string'&&['x','y','z','w','h','d'].every(k=>Number.isFinite(o[k])));
 async function cargarCopia(v){
@@ -1607,7 +1620,7 @@ async function cargarCopia(v){
   else{if(!sonShows(v.shows)||!sonObjetos(v.cabina)||!esObjeto(v.sala)||!Array.isArray(v.grupos))throw 0;
     if(!await preguntar(`ESTA COPIA TIENE ${Object.keys(v.shows).length} SHOWS Y ${v.cabina.length} OBJETOS EN LA CABINA. SUSTITUIRÁ TUS LUMINARIAS, TUS SHOWS, TU CABINA Y TUS AJUSTES. ¿SEGUIR?`))return'Copia no cargada.'}
   if(nueva&&v.equipo!==undefined&&!(Array.isArray(v.equipo)&&v.equipo.every(valeLuz)&&new Set(v.equipo.map(e=>e.id)).size==v.equipo.length))throw 0;
-  ensayo=null;apagar();Object.keys(posiciones).forEach(k=>delete posiciones[k]);shows=nueva?v.shows:v;grabar('shows',shows);cambiosHechos=[];marcadas=null;verSeleccion();pag=0;ajustaPaginas(1);
+  ensayo=null;quitaPremios();apagar();Object.keys(posiciones).forEach(k=>delete posiciones[k]);shows=nueva?v.shows:v;grabar('shows',shows);cambiosHechos=[];marcadas=null;verSeleccion();pag=0;ajustaPaginas(1);
   if(!nueva)return'Shows cargados. La cabina no ha cambiado.';
   cabina=v.cabina;cabina.forEach(migrar);elegido=-1;grabar('cabina2',cabina);
   sala={...SALA,...v.sala};grabar('sala',sala);['w','d','h'].forEach(k=>$('s'+k).value=sala[k]);verAcabado();
@@ -1620,6 +1633,7 @@ async function cargarCopia(v){
   if(esObjeto(v.lum)){const vacio=!Object.keys(lum).length;Object.entries(v.lum).forEach(([k,x])=>{if(vacio||!lum[k]||v.equipo?.some(e=>e.id==k&&e.canales))lum[k]=x});grabar('lum2',lum)}
   if(esPlano(v.humoTiempos)){humoT={...humoT,...v.humoTiempos};grabar('humotiempos',humoT)}
   humoP=esPlano(v.humoValor)?v.humoValor:{};if(v.equipo){equipo=v.equipo;bajaRage();cambiarEquipo()}else sumarSerie(SERIE.map(d=>d.id));grabar('humovalor',humoP);
+  if(Array.isArray(v.recompensas)){recs=limpiaRecs(v.recompensas);guardaRecs();sincro()}
   panel();return leer('cabina2',[]).length==cabina.length?'Copia cargada: luminarias, shows, cabina y ajustes.':'Copia cargada, pero el navegador no ha podido guardarla.';
 }
 $('imp').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{estado(await cargarCopia(JSON.parse(await f.text())))}catch(x){estado('Ese archivo no es una copia válida. No se ha cambiado nada.')}e.target.value=''};
@@ -2509,7 +2523,7 @@ function dibujar(){
   const visible=carasVisibles(),fueraDeVista=ocultos();
   Object.entries(CARAS).forEach(([k,[,f]])=>{if(visible[k]){poli(f.map(i=>E[i]),sala[k][1]);acabado(f.map(i=>E3[i]),sala[k][0])}});
   const vivos=new Map(cabina.filter(o=>o.id).map(o=>[o,aparato(o,t)]));
-  const modoLuz=$('luzsala').value,meta=modoLuz=='no'||modoLuz=='auto'&&Object.keys(activos).length?1:0;osc=Math.abs(meta-osc)<.02?meta:osc+(meta-osc)*.2;
+  const modoLuz=$('luzsala').value,meta=modoLuz=='no'||modoLuz=='auto'&&(premio||Object.keys(activos).length)?1:0;osc=Math.abs(meta-osc)<.02?meta:osc+(meta-osc)*.2;
   alumbrar(vivos,fueraDeVista);
   if(G){
     malla={caras:[],cristal:[],lineas:[],elegido:[],haces:[],telas:[],rotulos:[],capa:0};
@@ -2674,12 +2688,12 @@ else{const c=leer('camara',null);if(c&&['giro','incl','zoom','despX','despY'].ev
 panel();setInterval(dibujar,50);
 
 // ---------- Secciones y menús ----------
-function ir(p){cerrarPrueba();if(p!='directo')cerrarSugerir();pantalla=p;['directo','shows','cabina','luminarias','ajustes'].forEach(x=>$('p-'+x).hidden=x!=p);$('editor').hidden=true;
+function ir(p){cerrarPrueba();if(p!='directo')cerrarSugerir();pantalla=p;['directo','shows','cabina','luminarias','twitch','ajustes'].forEach(x=>$('p-'+x).hidden=x!=p);$('editor').hidden=true;
   document.querySelectorAll('#menu [data-ir]').forEach(b=>b.dataset.ir==p?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
   // La misma cabina se ve en Directo y en su sección
   if(p=='directo'||p=='cabina')$('hueco-'+p).append($('marco3d'));if(p=='directo'){elegido=-1;encima=-1;panel()}
   if(p=='ajustes')$('hueco-medidor').append($('medidor'));else $('zona').parentNode.after($('medidor'));
-  if(p=='luminarias')verLuminarias();if(p=='shows')verResumen();$('panelviejo').hidden=!hayViejos()}
+  if(p=='luminarias')verLuminarias();if(p=='twitch')verTw();if(p=='shows')verResumen();$('panelviejo').hidden=!hayViejos()}
 document.querySelectorAll('#menu [data-ir]').forEach(b=>b.onclick=()=>ir(b.dataset.ir));
 function ficha(caja,k,tipo='ficha'){const hoja=tipo=='sub'?'subhoja':'hoja';caja.querySelectorAll(`[data-${tipo}]`).forEach(b=>b.setAttribute('aria-selected',b.dataset[tipo]==k));caja.querySelectorAll(`[data-${hoja}]`).forEach(h=>h.hidden=h.dataset[hoja]!=k)}
 [['fcab','objetos'],['p-ajustes','repro'],['p-shows','crear']].forEach(([id,k])=>{const c=$(id);c.querySelectorAll('[data-ficha]').forEach(b=>b.onclick=()=>{ficha(c,b.dataset.ficha);if(id=='p-shows')verResumen()});ficha(c,k)});
@@ -2760,11 +2774,12 @@ setInterval(()=>{
   [['con',!!puerto,'Cable conectado','Conectar cable'],['midi',!!salidaMidi&&salidaMidi.state!='disconnected','Botonera conectada','Botonera MIDI']].forEach(([id,si,a,b])=>{$(id).classList.toggle('ok',si);const t=$(id).lastChild;if(t.textContent!=(si?a:b))t.textContent=si?a:b});
   if(pantalla=='ajustes'){const oye=!!micro&&m=='sonido',da=oye&&performance.now()-ultimoGolpe<180,x=oye?da?'● Golpe':'Escuchando…':'Pon el ritmo en «Sonido», arriba, para verlo';$('golpeado').classList.toggle('si',da);if($('golpeado').textContent!=x)$('golpeado').textContent=x}
   if(pantalla=='shows'&&!$('resumen').closest('[data-hoja]').hidden)verResumen();
-  const clave=(m=='sonido')+'|'+Object.keys(activos).map(k=>k+(activos[k].nombre||'')+activos[k].tipo).join();
-  if(clave!==claveSuena){claveSuena=clave;vias={};const todos=Object.keys(activos),tope=m=='sonido'?1:3,caben=todos.length>tope?Math.max(1,tope-1):tope;$('sonando').replaceChildren(...todos.slice(0,caben).map(k=>{const s=activos[k],f=crear('div','','suena'),c=crear('div'),v=crear('div','','via');f.style.setProperty('--c',s.color||'#888');vias[k]=v.appendChild(crear('u'));
+  const clave=(m=='sonido')+'|'+(premio?premio.ini:'')+'|'+Object.keys(activos).map(k=>k+(activos[k].nombre||'')+activos[k].tipo).join();
+  if(clave!==claveSuena){claveSuena=clave;vias={};const todos=Object.keys(activos),tope=m=='sonido'?1:premio?2:3,caben=todos.length>tope?Math.max(1,tope-1):tope;$('sonando').replaceChildren(...filaPremio(),...todos.slice(0,caben).map(k=>{const s=activos[k],f=crear('div','','suena'),c=crear('div'),v=crear('div','','via');f.style.setProperty('--c',s.color||'#888');vias[k]=v.appendChild(crear('u'));
       c.append(crear('b',s.nombre||'Botón '+(Number(k)+1)),crear('span',(paginas>1?' · '+nombrePag(k>>6):'')+' · '+(esFijoHumo(s)?'Humo fijo':NOMBRES[s.tipo])+momentoDe(s)+(fuerteHumo(s)?' · 💨 humo '+fuerteHumo(s):''),'nota'),v);f.append(crear('i'),c);if(s.tipo!='P')f.append(boton('Parar',()=>parar(k)));return f}));
     if(todos.length>caben)$('sonando').append(crear('p','Y '+(todos.length-caben)+' más encendidos','nota'));
-    if(!todos.length)$('sonando').append(crear('p','Nada todavía. Pulsa un botón de la botonera.','nota'))}
+    if(!todos.length&&!premio)$('sonando').append(crear('p','Nada todavía. Pulsa un botón de la botonera.','nota'))}
+  if(premio&&premioQ){const x=quedaPremio();if(premioQ.textContent!=x)premioQ.textContent=x}
   for(const k in vias){const a=activos[k];if(a){const n=a.largo||128;vias[k].style.width=(Math.floor((a.pos||0)/a.paso)%n+1)/n*100+'%'}}
 },100);
 
@@ -3189,6 +3204,7 @@ const MANUAL=[
  {n:'Cabina 3D',id:'cabina',ir:'cabina',ve:['Ir a la cabina',()=>ir('cabina')],q:'Es un dibujo de tu sala para ver los shows sin encender nada. No es obligatorio.',p:['En «Sala», pon las medidas en centímetros.','En «Objetos», elige en la lista tus luces y tus muebles para añadirlos.','Pincha un objeto y arrástralo a su sitio. En «Girar» lo orientas.','Lanza un show en «Directo» y míralo en la cabina.'],c:'Cuanto más se parezca a tu sala, mejor sabrá el programa adónde apuntan las cabezas móviles.'},
  {n:'Botonera MIDI',id:'midi',ve:['Conectar la botonera',()=>$('midi').onclick()],q:'Los botones de tu botonera hacen lo mismo que los de la pantalla. Es opcional: también puedes usar el ratón.',p:['Enchúfala al ordenador por USB.','Pulsa «Botonera MIDI», arriba, y da permiso si te lo pide.','Cada botón lanza el show que está en su mismo sitio.','Sus flechas cambian de página.'],c:'No todas las botoneras funcionan. Si la tuya no conecta, usa el ratón: puedes hacer lo mismo.'},
  {n:'IA (opcional)',id:'ia',ve:['Ir a la IA',()=>{ir('ajustes');ficha($('p-ajustes'),'ia')}],q:'Entiende mejor lo que escribes al crear shows. Es gratis y sin ella también funciona todo.',p:['Entra en «Ajustes», «IA». El programa busca Ollama, que es la IA que usa.','Si no lo tienes, sigue los pasos que salen en esa pantalla para instalarlo.','Al crear un show, escribe con tus palabras lo que quieres.'],c:'Lo que escribes no sale de tu ordenador.'},
+ {n:'Twitch (opcional)',id:'twitch',ir:'twitch',ve:['Ir a Twitch',()=>ir('twitch')],q:'Quien ve tu directo gasta sus puntos del canal y pone un show de luces.',p:['En «Twitch», «Canal», conecta el canal. El código lo acepta la cuenta dueña del canal.','Pulsa «+ Crear recompensas» y pincha los shows que quieras ofrecer.','Al empezar el directo, pulsa «Enseñar mis recompensas». Se ocultan las del otro DJ.','Al terminar, pulsa «Ocultar mis recompensas».'],c:'El show canjeado manda sobre los demás hasta que acaba su tiempo. «Saltar» lo corta y devuelve los puntos. Ninguna recompensa echa humo.'},
  {n:'Si algo falla',ve:['Guardar una copia',()=>{ir('ajustes');ficha($('p-ajustes'),'copias')}],q:'Casi siempre es una de estas cuatro cosas.',p:['No se enciende nada: mira que «Cable conectado» esté en verde y que las luces tengan corriente.','Se enciende otra luz: revisa que la dirección del aparato sea la misma que en el programa.','Una luz hace cosas raras: entra en «Luminarias» y repite sus pruebas.','No sigue la música: usa «Tap» o cambia la entrada en «Ajustes», «Sonido».'],c:'Guarda de vez en cuando una copia en «Ajustes», «Copias». Con ella lo recuperas todo.'}];
 let temaMan=0;const temasMan=()=>MANUAL.filter(t=>!t.humo||L.some(d=>d.humo));
 const conMarcas=(e,t)=>{t.split(/«([^»]*)»/).forEach((x,i)=>e.append(i%2?crear('b',x):x));return e};
@@ -3539,7 +3555,7 @@ $('sugok').onclick=async()=>{const l=listaSug(),t=$('sugtexto').value,b=$('sugok
 $('sugatras').onclick=()=>{const q=cambiosHechos.pop();if(!q)return;q.forEach(([i,s])=>ponShow(i,s));if(!marcadas){irPagina(q[0][0]>>6);$('sugnum').value=q[0][0]+1}verSugerir();$('sugdice').append(crear('b','Deshecho. '),q.length>1?'Los '+q.length+' shows vuelven a estar como antes.':'El show del '+lugarDe(q[0][0])+' vuelve a estar como antes.')};
 // ---------- Actualizaciones ----------
 // SITIO: carpeta pública con versiones.json y los archivos de cada versión. Solo se lee; no se envía ningún dato
-const VERSION=33,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
+const VERSION=34,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
 let novedades=null;
 const textoCorto=(t,n)=>typeof t=='string'?t.slice(0,n):'';
 // versiones.json: [{"v":11,"fecha":"5-1-2027","archivo":"pulse-dmx-v11.html","sha256":"…","bytes":123,"mejoras":["…"]}]
@@ -3577,7 +3593,7 @@ async function buscarVersion(aMano){
   b.disabled=false}
 $('buscaver').onclick=()=>novedades?.length?verNovedades():buscarVersion(true);
 // Lo que trae esta versión
-const MEJORAS=["La guía y el manual ahora son lo mismo: un solo botón «Manual», con lo que te falta por configurar arriba y los temas debajo.", "Tema nuevo en el manual: la IA, que es opcional.", "Funciona con más botoneras MIDI: las reconoce al conectarlas.", "Si la botonera se desenchufa, vuelve a funcionar al enchufarla."];
+const MEJORAS=["Sección nueva «Twitch»: tus oyentes canjean sus puntos del canal y ponen un show de luces.", "El show canjeado manda sobre los demás durante el tiempo que tú elijas, 30 segundos como mínimo. Si hay varios, van en cola.", "Cada DJ tiene sus 20 recompensas y enseña solo las suyas cuando emite."];
 $('vertit').textContent='Tienes la versión '+VERSION;$('vermej').replaceChildren(...MEJORAS.map(m=>crear('li',m)));$('pubmej').value=MEJORAS.join('\n');
 // ---------- Publicar: solo en el .exe y solo en el PC que tiene la clave de GitHub ----------
 // La clave la guarda Windows cifrada y esta página no puede leerla. Sin clave no se enseña nada: para ponerla la primera vez, 5 clics en el número de versión
@@ -3605,7 +3621,170 @@ $('pubsi').onclick=async()=>{
   if(q.ok)pubDice('Publicada la versión '+VERSION+'. A tu amigo le saldrá el aviso al abrir su programa, en unos 5 minutos.');else if(q.cancelado)pubDice('No se ha publicado nada.');else pubDice(q.error||'No se ha podido publicar. Mira la conexión a internet y prueba otra vez.',true)};
 verPublicar();
 // Al abrir el programa mira una vez. El aviso espera a que no haya otra ventana abierta ni luces en marcha
-buscarVersion(false).then(()=>{if(!novedades?.length)return;const t=setInterval(()=>{if(document.querySelector('dialog[open]')||Object.keys(activos).length||ensayo||completa)return;clearInterval(t);if(!$('nuevaversion').dataset.visto)verNovedades()},700);$('nuevaversion').addEventListener('close',()=>{$('nuevaversion').dataset.visto=1})});
+buscarVersion(false).then(()=>{if(!novedades?.length)return;const t=setInterval(()=>{if(document.querySelector('dialog[open]')||Object.keys(activos).length||premio||activa||ensayo||completa)return;clearInterval(t);if(!$('nuevaversion').dataset.visto)verNovedades()},700);$('nuevaversion').addEventListener('close',()=>{$('nuevaversion').dataset.visto=1})});
+
+// ---------- Twitch: recompensas de los puntos del canal ----------
+// El identificador de la aplicación es público, no es una clave. El permiso del canal se queda en este ordenador: no va en el programa ni en las copias
+const TWITCH_APP='sl9xq1qw4wzgd45n584lfxgj6w3uvv',TW={id:'https://id.twitch.tv/oauth2/',api:'https://api.twitch.tv/helix/',ws:'wss://eventsub.wss.twitch.tv/ws?keepalive_timeout_seconds=30'};
+const TOPEREC=20,idApp=()=>TWITCH_APP||String(leer('twitchapp','')||''),entero=(v,a,b,d)=>{v=Math.round(Number(v));return Number.isFinite(v)?Math.max(a,Math.min(b,v)):d};
+// Cada recompensa: t nombre, c precio, i botón, s segundos, m minutos de espera, tw su número en Twitch, f lo último que se mandó
+const limpiaRecs=l=>(Array.isArray(l)?l:[]).filter(r=>esPlano(r)&&typeof r.t=='string'&&r.t.trim()).slice(0,TOPEREC).map(r=>({t:r.t.trim().toUpperCase().slice(0,45),c:entero(r.c,1,1e9,500),i:Number.isInteger(r.i)&&r.i>=0&&r.i<64*TOPEPAG?r.i:-1,s:entero(r.s,30,600,30),m:entero(r.m,0,1440,2),tw:typeof r.tw=='string'?r.tw:null,f:typeof r.f=='string'?r.f:''}));
+let tw=leer('twitch',null),recs=limpiaRecs(leer('recompensas',[])),recFuera=leer('recborrar',[]),twPend=leer('twpend',[]),activa=false,vistos=[],cola=[],pidiendo=null,twAviso='',twOcupado=false;const canjes=new Set();
+if(!esPlano(tw)||!tw.at)tw=null;if(!Array.isArray(recFuera))recFuera=[];if(!Array.isArray(twPend))twPend=[];
+const guardaRecs=()=>{grabar('recompensas',recs.map(({mal,...r})=>r));grabar('recborrar',recFuera);verTw()},guardaTw=()=>grabar('twitch',tw);
+const valeRec=r=>{const s=shows[r.i];return!!s&&!s.apagon&&claseDe(s)!='h'};
+const diceTw=(t='')=>{twAviso=t;verTw()};
+// ----- Hablar con Twitch
+async function pideRed(u,o){const c=new AbortController(),f=setTimeout(()=>c.abort(),15000);
+  try{const r=await fetch(u,{...o,credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:c.signal}),t=await r.text();let j={};try{j=JSON.parse(t)}catch(e){}return{s:r.status,j:j||{}}}
+  catch(e){throw Error('No se ha podido hablar con Twitch. Mira la conexión a internet.')}finally{clearTimeout(f)}}
+const twForm=(k,o)=>pideRed(TW.id+k,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(o)});
+let renovando=null;
+// El permiso dura unas horas y se renueva solo. Cada renovación trae uno nuevo y el viejo deja de valer
+const renueva=()=>renovando||=(async()=>{const viejo=tw?.rt;try{if(!viejo)return false;const q=await twForm('token',{grant_type:'refresh_token',refresh_token:viejo,client_id:idApp()});
+  if(!tw)return false;if(q.s==200&&q.j.access_token){Object.assign(tw,{at:q.j.access_token,rt:q.j.refresh_token||viejo});guardaTw();return true}
+  if(q.s!=400&&q.s!=401)throw Error('Twitch no responde bien ahora. Prueba dentro de un rato.');
+  // Otra ventana del programa puede haberlo renovado antes
+  const g=leer('twitch',null);if(g?.rt&&g.rt!=viejo){tw=g;return true}
+  sueltaTw('Twitch ha cerrado la conexión. Conecta el canal otra vez.');return false}finally{renovando=null}})();
+async function helix(m,ruta,cuerpo,otra){if(!tw)throw Error('Primero conecta el canal.');
+  const q=await pideRed(TW.api+ruta,{method:m,headers:{Authorization:'Bearer '+tw.at,'Client-Id':idApp(),...(cuerpo&&{'Content-Type':'application/json'})},...(cuerpo&&{body:JSON.stringify(cuerpo)})});
+  if(q.s!=401)return q;if(!otra&&await renueva())return helix(m,ruta,cuerpo,1);throw Error(twAviso||'Conecta el canal otra vez.')}
+const enRuta=(k,o={})=>k+'?'+new URLSearchParams({broadcaster_id:tw?.uid||'',...o}),RUTA='channel_points/custom_rewards';
+const falloTw=q=>{const t=JSON.stringify(q.j||'');return/DUPLICATE/i.test(t)?'Ya hay otra con ese nombre en el canal':/TOO_MANY|MAXIMUM/i.test(t)?'El canal ya tiene 50 recompensas, el máximo de Twitch':/AUTOMOD/i.test(t)?'Twitch no admite ese nombre':q.s==403?'El canal tiene que ser afiliado o partner':'Twitch no la ha aceptado ('+q.s+')'};
+// ----- Conectar el canal: Twitch da un código y el dueño del canal lo acepta en su cuenta
+let turnoTw=0;
+async function conectaTw(){const mio=++turnoTw,id=idApp();if(!id)return;twAviso='';twOcupado=true;verTw();
+  try{const q=await twForm('device',{client_id:id,scopes:'channel:manage:redemptions'});if(mio!=turnoTw)return;
+    if(q.s!=200||!q.j.device_code||!/^https:\/\/www\.twitch\.tv\//.test(q.j.verification_uri))throw Error(/client/i.test(q.j.message||'')?'Twitch no conoce ese identificador. Cópialo otra vez.':'Twitch no ha dado el código. Prueba otra vez.');
+    pidiendo={cod:textoCorto(q.j.user_code,20),uri:q.j.verification_uri,fin:Date.now()+(Number(q.j.expires_in)||1800)*1000};twOcupado=false;verTw();let cada=entero(q.j.interval,1,60,5);
+    for(;;){await espera(cada*1000);if(mio!=turnoTw)return;if(Date.now()>pidiendo.fin)throw Error('El código ha caducado. Pide otro.');
+      let r;try{r=await twForm('token',{client_id:id,scopes:'channel:manage:redemptions',device_code:q.j.device_code,grant_type:'urn:ietf:params:oauth:grant-type:device_code'})}catch(e){continue}
+      if(mio!=turnoTw)return;const m=String(r.j.message||'');
+      if(r.s==200&&r.j.access_token){tw={at:r.j.access_token,rt:r.j.refresh_token,uid:'',canal:''};break}
+      if(/slow_down/i.test(m)){cada+=5;continue}if(/pending/i.test(m)||r.s>=500)continue;
+      throw Error(/secret/i.test(m)?'En Twitch, pon la aplicación como tipo «Público» y prueba otra vez.':'Twitch no ha dado permiso. Pide otro código.')}
+    const u=await helix('GET','users'),c=u.j.data?.[0];if(mio!=turnoTw)return;if(!c)throw Error('Twitch no ha dicho qué canal es. Prueba otra vez.');
+    if(!c.broadcaster_type){twForm('revoke',{client_id:id,token:tw.at}).catch(()=>{});throw Error('La cuenta «'+textoCorto(c.display_name,40)+'» no es de afiliado ni partner. Acepta el código con la cuenta del canal.')}
+    tw.uid=String(c.id);tw.canal=textoCorto(c.display_name||c.login,40);guardaTw();pidiendo=null;verTw();estado('Canal conectado: '+tw.canal+'.');await sincro()}
+  catch(e){if(mio!=turnoTw)return;if(!tw?.uid)tw=null;pidiendo=null;twAviso=e.message}
+  finally{if(mio==turnoTw){twOcupado=false;verTw()}}}
+function sueltaTw(t){turnoTw++;tw=null;grabar('twitch',null);pidiendo=null;activa=false;grabar('twviva',0);cierraWs();diceTw(t)}
+async function desconectaTw(){if(!await preguntar('¿DESCONECTAR EL CANAL? PARA VOLVER A CONECTARLO, SU DUEÑO TENDRÁ QUE ACEPTAR OTRO CÓDIGO. TUS RECOMPENSAS SE OCULTAN EN TWITCH Y AQUÍ NO SE BORRAN.'))return;
+  if(activa&&!await oculta())return;const t=tw?.at;sueltaTw('');if(t)twForm('revoke',{client_id:idApp(),token:t}).catch(()=>{})}
+// ----- Llevar a Twitch lo que hay aquí. Van de una en una para que dos cambios seguidos no se pisen
+const cuerpoRec=r=>({title:r.t,cost:r.c,prompt:'CAMBIA LAS LUCES DEL DIRECTO DURANTE '+(r.s%60?r.s+' SEGUNDOS':r.s/60+(r.s==60?' MINUTO':' MINUTOS'))+'.',background_color:(/^#[0-9a-f]{6}$/i.test(shows[r.i]?.color)?shows[r.i].color:'#e6007e').toUpperCase(),...(r.m?{is_global_cooldown_enabled:true,global_cooldown_seconds:r.m*60}:{is_global_cooldown_enabled:false})});
+let filaTw=Promise.resolve();
+const sincro=(otras=false)=>filaTw=filaTw.then(async()=>{if(!tw?.uid)return false;try{await llevar(otras);guardaRecs();return true}catch(e){guardaRecs();diceTw(e.message);return false}});
+async function llevar(otras){
+  const q=await helix('GET',enRuta(RUTA,{only_manageable_rewards:true}));if(q.s!=200||!Array.isArray(q.j.data))throw Error(falloTw(q)+'.');const M=new Map(q.j.data.map(x=>[x.id,x]));
+  for(const id of [...recFuera]){if(M.has(id)){const d=await helix('DELETE',enRuta(RUTA,{id}));if(d.s!=204&&d.s!=404)continue;M.delete(id)}recFuera=recFuera.filter(x=>x!=id)}
+  // Si las ha ocultado el programa del otro DJ o alguien desde Twitch, aquí también se dan por ocultas
+  if(activa&&!otras&&vistos.length&&!vistos.some(id=>M.get(id)?.is_enabled)){activa=false;vistos=[];grabar('twviva',0);cierraWs();twAviso='Tus recompensas se han ocultado desde otro sitio. Pulsa «Enseñar» para que vuelvan.'}
+  if(otras)for(const x of M.values())if(x.is_enabled&&!recs.some(r=>r.tw==x.id)){const d=await helix('PATCH',enRuta(RUTA,{id:x.id}),{is_enabled:false});if(d.s!=200)throw Error('No se han podido ocultar las del otro DJ.')}
+  for(const r of [...recs]){if(!recs.includes(r))continue;if(r.tw&&!M.has(r.tw)){r.tw=null;r.f=''}
+    const c=cuerpoRec(r),f=JSON.stringify(c),ver=activa&&valeRec(r);r.mal='';if(r.tw&&r.f==f&&M.get(r.tw).is_enabled==ver)continue;if(!r.tw&&!valeRec(r))continue;
+    const d=r.tw?await helix('PATCH',enRuta(RUTA,{id:r.tw}),{...(r.f!=f&&c),is_enabled:ver}):await helix('POST',enRuta(RUTA),{...c,is_enabled:ver});
+    if(d.s!=200||!d.j.data?.[0]?.id){r.mal=falloTw(d);
+      // Un nombre rechazado no puede dejar a la vista una que tiene que estar oculta
+      if(r.tw&&M.get(r.tw).is_enabled!=ver)await helix('PATCH',enRuta(RUTA,{id:r.tw}),{is_enabled:ver});continue}
+    // Si se ha borrado mientras Twitch contestaba, se borra también allí
+    if(!recs.includes(r)){recFuera.push(d.j.data[0].id);continue}
+    r.tw=d.j.data[0].id;r.f=f;grabar('recompensas',recs.map(({mal,...x})=>x))}
+  vistos=activa?recs.filter(r=>r.tw&&valeRec(r)).map(r=>r.tw):[]}
+async function ensena(){
+  if(twOcupado||!tw)return;if(!recs.some(valeRec))return diceTw('Crea alguna recompensa con un show.');twOcupado=true;twAviso='';verTw();
+  try{await recupera(true);if(!await oye())throw Error('Twitch no deja escuchar los canjes. Prueba otra vez.');activa=true;grabar('twviva',1);
+    if(!await sincro(true)){const t=twAviso;await oculta(1);twAviso=t}else if(recs.some(r=>r.mal))twAviso='Alguna no se ha podido poner en Twitch: míralas en la lista.'}
+  catch(e){if(!activa)cierraWs();twAviso=e.message}finally{twOcupado=false;verTw()}}
+async function oculta(dentro){if(twOcupado&&!dentro)return false;twOcupado=true;activa=false;verTw();let ok=false;
+  try{ok=await sincro();if(ok){grabar('twviva',0);twAviso='';await recupera(true);cierraWs()}else{twAviso='No se han podido ocultar: siguen a la vista en Twitch. Prueba otra vez.';activa=!!tw}}catch(e){twAviso=e.message;cierraWs()}
+  if(!dentro)twOcupado=false;verTw();return ok}
+// ----- Escuchar los canjes
+let ws=null,wsUlt=0,wsCada=30000,wsReloj=0,wsEspera=2000;
+function cierraWs(){clearTimeout(wsReloj);const v=ws;ws=null;try{v?.close()}catch(e){}}
+function oye(url){return new Promise(ok=>{let w,vale=false;const reloj=setTimeout(()=>{ok(false);if(!vale)w?.close()},20000),fin=v=>{clearTimeout(reloj);ok(v)};try{w=new WebSocket(url||TW.ws)}catch(e){return fin(false)}
+  w.onmessage=async e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}const t=m.metadata?.message_type,p=m.payload||{};if(!ws||ws==w||t=='session_welcome')wsUlt=performance.now();
+    if(t=='session_welcome'){wsCada=(Number(p.session?.keepalive_timeout_seconds)||30)*1000;
+      // Al cambiar de línea por orden de Twitch, los avisos siguen: no hay que pedirlos otra vez
+      if(!url)try{const q=await helix('POST','eventsub/subscriptions',{type:'channel.channel_points_custom_reward_redemption.add',version:'1',condition:{broadcaster_user_id:tw?.uid},transport:{method:'websocket',session_id:p.session?.id}});if(q.s!=202)throw 0}catch(x){w.close();return fin(false)}
+      const v=ws;ws=w;vale=true;wsEspera=2000;if(v&&v!=w)v.close();fin(true)}
+    else if(t=='notification')canje(p.event);
+    else if(t=='session_reconnect'){const u=String(p.session?.reconnect_url||'');if(/^wss:\/\/[\w.-]+\.twitch\.tv\//.test(u))oye(u).then(v=>{if(!v&&ws==w)w.close()})}
+    else if(t=='revocation'&&ws==w){w.close()}};
+  w.onclose=()=>{fin(false);if(ws==w){ws=null;vuelve()}}})}
+// Si se corta, lo intenta cada vez más despacio y luego recoge los canjes que se haya perdido
+function vuelve(){clearTimeout(wsReloj);if(!activa)return;verTw();wsReloj=setTimeout(async()=>{if(!activa||ws)return;const ok=await oye();if(!activa){cierraWs();return}if(ok){verTw();recupera().catch(()=>{})}else{wsEspera=Math.min(60000,wsEspera*2);vuelve()}},wsEspera)}
+// Canjes sin atender: los de hace menos de dos minutos entran; a los demás se les devuelven los puntos
+async function recupera(devuelve){await Promise.all(recs.filter(r=>r.tw).map(async r=>{const q=await helix('GET',enRuta(RUTA+'/redemptions',{reward_id:r.tw,status:'UNFULFILLED',first:50}));if(q.s!=200)return;
+  for(const x of q.j.data||[]){if(canjes.has(x.id))continue;if(!devuelve&&Date.now()-Date.parse(x.redeemed_at)<120000)canje({...x,reward:{id:r.tw}});else{canjes.add(x.id);resuelve(x.id,r.tw,'CANCELED')}}}))}
+let echando=false;
+// Dice a Twitch si se ha cumplido o si hay que devolver los puntos. Si no hay internet, lo guarda para luego
+function resuelve(id,rw,status){twPend.push({id,rw,status});grabar('twpend',twPend);echaPend()}
+async function echaPend(){if(echando||!tw?.uid)return;echando=true;try{while(twPend.length){const x=twPend[0],q=await helix('PATCH',enRuta(RUTA+'/redemptions',{id:x.id,reward_id:x.rw}),{status:x.status});if(q.s==429||q.s>=500)break;twPend=twPend.filter(y=>y!=x);grabar('twpend',twPend)}}catch(e){}finally{echando=false}}
+function canje(e){if(!e||typeof e.id!='string'||canjes.has(e.id))return;const r=recs.find(r=>r.tw&&r.tw==e.reward?.id);if(!r)return;canjes.add(e.id);
+  if(!activa||!valeRec(r))return resuelve(e.id,r.tw,'CANCELED');
+  cola.push({r,quien:textoCorto(e.user_name||e.user_login,40)||'ALGUIEN',id:e.id,rw:r.tw});estado('🎁 '+cola.at(-1).quien+' ha canjeado «'+r.t+'».'+(premio||cola.length>1?' Espera su turno.':''))}
+// ----- El show canjeado manda sobre todos los demás hasta que acaba su tiempo. Lo de antes sigue contando por debajo
+function tocaPremio(){
+  const a=performance.now();if(premio&&a>=premio.fin)acabaPremio('FULFILLED');
+  while(!premio&&cola.length){const x=cola.shift(),s=shows[x.r.i];if(!valeRec(x.r)){devuelvePremio(x);continue}
+    avanzar();const n=enMarcha(calco(s),enCompas(0,true));Object.assign(n,{giro:x.r.i,entra:Math.floor(n.pos),desde:a,...(s.mom=='b'&&{build:a})});premio={...x,i:x.r.i,t:x.r.t,s:n,ini:a,fin:a+x.r.s*1000}}}
+const devuelvePremio=x=>{if(x.id)resuelve(x.id,x.rw,'CANCELED')};
+function acabaPremio(como){const x=premio;premio=null;if(x?.id)resuelve(x.id,x.rw,como)}
+function quitaPremios(){if(premio)acabaPremio('CANCELED');cola.splice(0).forEach(devuelvePremio)}
+// Pone las luces de la recompensa. El humo se queda como estaba: ninguna recompensa echa humo
+function conPremio(t){if(!premio)return t;const p=new Uint8Array(513);pintarLuz(p,premio.s);L.forEach(d=>{if(d.humo)p[canalHumo(d)]=t[canalHumo(d)]});return p}
+let premioQ=null;const quedaPremio=()=>premio.quien+' · Quedan '+minSeg(Math.max(0,premio.fin-performance.now()))+(cola.length?' · '+cola.length+' en cola':'');
+function filaPremio(){premioQ=null;if(!premio)return[];const f=crear('div','','suena premio'),c=crear('div'),b=boton('Saltar',()=>acabaPremio('CANCELED'));f.style.setProperty('--c',premio.s.color||'#e6007e');b.title='LO CORTA Y DEVUELVE LOS PUNTOS';premioQ=crear('span',quedaPremio(),'nota');c.append(crear('b','🎁 '+premio.t),document.createElement('br'),premioQ);f.append(crear('i'),c,b);return[f]}
+// ----- Página de recompensas
+const tiempoTw=s=>s%60?s+' s':s/60+' min';
+function verTw(){
+  if(pantalla!='twitch')return;const con=!!tw?.uid,n=recs.length,b=$('twviva');
+  $('twnota').textContent=!con?'Canal sin conectar':'Conectado a '+tw.canal+' · '+(activa?ws?'Se ven en Twitch y escucho los canjes':'Se ha cortado la conexión, reintentando…':'Ocultas en Twitch');
+  b.textContent=twOcupado&&!pidiendo?'Un momento…':!con?'Conectar el canal':activa?'Ocultar mis recompensas':'Enseñar mis recompensas';b.className=activa?'':'m';b.disabled=twOcupado||con&&!activa&&!n;
+  $('recnueva').disabled=n>=TOPEREC;$('recn').textContent=n+' de '+TOPEREC;$('twdice').textContent=twAviso||(activa?'Antes de cerrar el programa, pulsa «Ocultar mis recompensas».':con&&n?'Al enseñarlas se ocultan las del otro DJ. Las que hayas hecho tú en Twitch no se tocan.':'');$('twdice').classList.toggle('ojo',!!twAviso);
+  const z=$('reclista');z.classList.toggle('sin',!n);
+  if(!n){const v=crear('div','','panel vacia');v.append(crear('h2','Aún no tienes recompensas'),crear('p','Elige shows de tu botonera. Cuando alguien canjee uno con sus puntos, mandará sobre los demás.','nota'),boton('+ Crear recompensas',()=>abreRec(),'m grande'));z.replaceChildren(v)}
+  else z.replaceChildren(...recs.map(r=>{const s=shows[r.i],e=boton('',()=>abreRec(r),'rec'),mal=r.mal||(valeRec(r)?'':'Su botón ya no tiene show');e.style.setProperty('--c',s?.color||'#666670');e.append(crear('b',r.t),crear('span',r.c+' puntos · '+tiempoTw(r.s)),crear('small',mal?'⚠ '+mal:(s.nombre||'Show')+' · botón '+(r.i+1),mal?'ojo':''));return e}));
+  verCanalTw()}
+let firmaCanal='';
+function verCanalTw(){const z=$('twcanal'),con=!!tw?.uid,id=idApp(),f=[con&&tw.canal,id,pidiendo?.cod,twOcupado,twAviso].join('|');if(f==firmaCanal&&z.children.length)return;firmaCanal=f;const h=(t,...x)=>z.replaceChildren(crear('h2',t),...x,Object.assign(crear('p',twAviso,'ojo'),{id:'twmal'})),fila=(...x)=>{const d=crear('div','','fila');d.append(...x);return d},pasos=l=>{const o=crear('ol','','pasospub');o.append(...l.map(t=>conMarcas(crear('li'),t)));return o};
+  if(con)return h('Canal conectado: '+tw.canal,crear('p','Se queda conectado en este ordenador. Si pasas más de un mes sin abrir el programa, tendrás que conectarlo otra vez.','nota'),fila(boton('Ver mis recompensas',()=>ficha($('p-twitch'),'recs'),'m'),boton('Desconectar',desconectaTw)));
+  if(pidiendo){const c=crear('div',pidiendo.cod);c.id='twcod';return h('Acepta este código en Twitch',crear('p','Lo tiene que aceptar la cuenta dueña del canal. Si no eres tú, mándale el enlace: puede hacerlo desde su móvil. Vale media hora.','nota'),c,fila(boton('Abrir Twitch',()=>window.open(pidiendo.uri,'_blank','noopener'),'m'),boton('Copiar enlace',()=>navigator.clipboard.writeText(pidiendo.uri).then(()=>estado('Enlace copiado.'),()=>estado('No se ha podido copiar.'))),boton('Cancelar',()=>{turnoTw++;pidiendo=null;twOcupado=false;verTw()})),crear('p','Esperando a que se acepte…','nota'))}
+  if(id){const b=boton(twOcupado?'Un momento…':'Conectar el canal',conectaTw,'m grande');b.disabled=twOcupado;return h('Conectar el canal',crear('p','Twitch te dará un código para aceptarlo con la cuenta del canal. El programa solo podrá tocar las recompensas de puntos: ni el chat, ni el directo, ni tu contraseña.','nota'),fila(b,...(TWITCH_APP?[]:[boton('Cambiar el identificador',()=>{grabar('twitchapp','');verTw()})])))}
+  const i=crear('input'),g=boton('Guardar',()=>{const v=i.value.trim();if(!/^[a-z0-9]{20,40}$/.test(v))return diceTw('Eso no parece un identificador: son unas 30 letras minúsculas y números.');grabar('twitchapp',v);twAviso='';verTw()},'m');i.id='twapp';i.placeholder='PEGA AQUÍ EL ID DE CLIENTE';i.setAttribute('aria-label','ID DE CLIENTE DE TWITCH');i.autocomplete='off';i.spellcheck=false;
+  h('Registrar el programa en Twitch',crear('p','Se hace una sola vez. El ID de cliente es público, no es una clave. No copies nunca el «secreto».','nota'),pasos(['Pulsa «Abrir Twitch Developers» y entra con tu cuenta. Tiene que tener la verificación en dos pasos.','Pulsa «Register Your Application» y ponle un nombre, por ejemplo LUCES y el nombre de tu canal.','En «OAuth Redirect URLs» escribe http://localhost y pulsa «Add».','En «Category» elige «Application Integration». En «Client Type», «Public». Pulsa «Create».','Pulsa «Manage», copia el «Client ID» y pégalo aquí. Si la página te sale en español, los botones van en el mismo orden.']),fila(boton('Abrir Twitch Developers',()=>window.open('https://dev.twitch.tv/console/apps','_blank','noopener')),i,g))}
+$('twviva').onclick=()=>!tw?.uid?(ficha($('p-twitch'),'canal'),verTw()):activa?oculta():ensena();
+$('p-twitch').querySelectorAll('[data-ficha]').forEach(b=>b.onclick=()=>{ficha($('p-twitch'),b.dataset.ficha);verTw()});ficha($('p-twitch'),'recs');
+// ----- Crear o cambiar una recompensa. Al crear se pueden marcar varios shows de golpe
+let recEs=null,recSel=[],recPag=0;
+const nombreRec=(i,usa)=>{const s=shows[i],b=('LUCES: '+(s.propuesta||propuestaDe(claseDe(s),s.texto)||s.nombre||'SHOW '+(i+1))).toUpperCase().slice(0,41);let n=b;for(let k=2;usa.has(n);k++)n=b+' '+k;usa.add(n);return n};
+function abreRec(r=null){
+  if(!r&&!Object.values(shows).some(s=>!s.apagon&&claseDe(s)!='h'))return estado('Primero crea algún show en «Crear shows».');
+  recEs=r;recSel=r&&valeRec(r)?[r.i]:[];recPag=recSel.length?r.i>>6:pag;$('rect').textContent=r?'Cambiar recompensa':'Crear recompensas';$('recnom').value=r?.t||'';$('recpre').value=r?.c??500;$('recseg').value=r?.s??30;$('recmin').value=r?.m??2;
+  $('recborra').hidden=$('recprueba').hidden=!r;$('recmal').textContent=r?.mal||'';verRecMini();if(!$('recdlg').open)$('recdlg').showModal()}
+function verRecMini(){
+  const libres=TOPEREC-recs.length,mueve=d=>{recPag+=d;verRecMini()},a=boton('◀',()=>mueve(-1)),b=boton('▶',()=>mueve(1)),cab=crear('div','','recab'),rej=crear('div','','recrej');a.disabled=recPag<1;b.disabled=recPag>=paginas-1;a.setAttribute('aria-label','PÁGINA ANTERIOR');b.setAttribute('aria-label','PÁGINA SIGUIENTE');cab.append(...(paginas>1?[a,crear('b',nombrePag(recPag)),b]:[crear('b',nombresPag[0]||'Tu botonera')]));
+  rej.append(...Array.from({length:64},(_,c)=>{const i=recPag*64+c,s=shows[i],ok=valeRec({i}),va=recSel.includes(i),e=boton(String(i+1),()=>{if(recEs)recSel=[i];else if(va)recSel=recSel.filter(x=>x!=i);else if(recSel.length>=libres)return $('recmal').textContent='Caben '+libres+' más.';else recSel.push(i);$('recmal').textContent='';verRecMini();$('recmini').querySelectorAll('.recrej button')[c].focus()},(ok?'lleno':'')+(va?' va':''));e.disabled=!ok;if(ok)e.style.setProperty('--c',s.color||'#666670');e.title=(!s?'LIBRE':ok?s.nombre||'SHOW':'CON HUMO O BLACKOUT NO SE PUEDE').toUpperCase();e.setAttribute('aria-label',(i+1)+', '+e.title);e.setAttribute('aria-pressed',va);return e}));
+  const n=recSel.length,s=n==1&&shows[recSel[0]];$('recmini').replaceChildren(cab,rej,crear('p',s?'Botón '+(recSel[0]+1)+': '+(s.nombre||'Show'):n?n+' shows: saldrá una recompensa de cada uno':recEs?'Pincha su show':'Pincha uno o varios shows','nota'));
+  $('recnom').disabled=n>1;$('recnom').placeholder=n>1?'CADA UNA CON EL NOMBRE DE SU SHOW':s?nombreRec(recSel[0],new Set(recs.map(r=>r.t))):'';$('recok').textContent=recEs?'Guardar':n>1?'Crear '+n:'Crear'}
+$('recok').onclick=()=>{
+  const lee=(k,a,b,t)=>{const v=$(k).value.trim(),n=Number(v);if(!v||!Number.isInteger(n)||n<a||n>b){$('recmal').textContent=t;$(k).focus();throw 0}return n},usa=new Set(recs.filter(r=>r!=recEs).map(r=>r.t));
+  try{if(!recSel.length){$('recmal').textContent='Pincha en la botonera el show que quieras.';return}
+    const v={c:lee('recpre',1,1e9,'El precio es de 1 punto o más.'),s:lee('recseg',30,600,'Tiene que durar entre 30 y 600 segundos.'),m:lee('recmin',0,1440,'La espera va de 0 a 1440 minutos.')},t=$('recnom').value.trim().toUpperCase().slice(0,45);
+    if(recSel.length==1&&t&&usa.has(t)){$('recmal').textContent='Ya tienes otra con ese nombre.';$('recnom').focus();return}
+    if(recEs)Object.assign(recEs,v,{t:t||nombreRec(recSel[0],usa),i:recSel[0]});else recs.push(...recSel.map(i=>({...v,i,t:recSel.length==1&&t||nombreRec(i,usa),tw:null,f:''})));
+    twAviso='';guardaRecs();$('recdlg').close();sincro()}catch(e){if(e!==0)throw e}};
+$('recnueva').onclick=()=>abreRec();$('recno').onclick=()=>$('recdlg').close();
+$('recprueba').onclick=()=>{const r=recEs;if(!valeRec(r))return $('recmal').textContent='Su botón ya no tiene show.';$('recdlg').close();cola.push({r,quien:'PRUEBA'});ir('directo')};
+$('recborra').onclick=async()=>{const r=recEs;if(!await preguntar('¿BORRAR LA RECOMPENSA «'+r.t+'»?'+(r.tw?' TAMBIÉN SE BORRA EN TWITCH.':'')))return;recs=recs.filter(x=>x!=r);cola=cola.filter(x=>x.r!=r||(devuelvePremio(x),false));if(r.tw)recFuera.push(r.tw);guardaRecs();$('recdlg').close();sincro()};
+// Cada minuto: que lo de aquí y lo de Twitch sigan igual
+let minutoTw=0;setInterval(()=>{if(ws&&activa&&performance.now()-wsUlt>wsCada+10000){const v=ws;ws=null;v.close();vuelve()}
+  if(performance.now()-minutoTw<60000)return;minutoTw=performance.now();echaPend();if(activa&&!twOcupado)sincro()},1000);
+// Al abrir no se enseña nada solo. Si se cerró con ellas a la vista, se ocultan y se devuelven los puntos de lo que nadie atendió
+if(tw?.uid&&idApp())(async()=>{try{const u=await helix('GET','users');if(u.s==200&&u.j.data?.[0]){tw.canal=textoCorto(u.j.data[0].display_name,40)||tw.canal;guardaTw()}
+  if(leer('twviva',0)&&await sincro()){await recupera(true);grabar('twviva',0);diceTw('El programa se cerró con las recompensas a la vista. Ya están ocultas.')}await echaPend()}catch(e){twAviso=e.message}verTw()})();
 
 // ---------- Copia automática: como mucho una al día, si algo ha cambiado desde la última ----------
 // Se guarda en Descargas con la primera pulsación del día, nunca con luces en marcha
@@ -3614,7 +3793,7 @@ let copiaSola=leer('copiasola',true),copiaMirada='';
 function verCopiaSola(){const d=leer('copiadia','');$('copiasola').checked=copiaSola;$('copianota').textContent='Al empezar el día, si has cambiado algo, se guarda sola en tu carpeta de Descargas.'+(d?' Última: '+d.split('-').reverse().join('-')+'.':'')}
 $('copiasola').onchange=()=>{copiaSola=$('copiasola').checked;grabar('copiasola',copiaSola);verCopiaSola()};
 document.addEventListener('click',e=>{
-  if(!copiaSola||!e.isTrusted||copiaMirada==hoy()||Object.keys(activos).length||ensayo||completa||document.querySelector('dialog[open]'))return;
+  if(!copiaSola||!e.isTrusted||copiaMirada==hoy()||Object.keys(activos).length||premio||activa||ensayo||completa||document.querySelector('dialog[open]'))return;
   copiaMirada=hoy();if(leer('copiadia','')==hoy()||!Object.keys(shows).length&&!cabina.length&&!Object.keys(lum).length)return;
   const h=huella();if(leer('copiahuella',0)==h)return;$('exp').onclick();grabar('copiahuella',h);grabar('copiadia',hoy());verCopiaSola();estado('Copia automática guardada en Descargas. Si pierdes algo, cárgala en Ajustes, Copias.')});
 verCopiaSola();

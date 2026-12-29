@@ -14,3 +14,9 @@ El programa empieza vacío y te guía para añadir tus luminarias.
 Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las novedades y se actualiza con un botón. Para eso solo lee los archivos de esta página: no envía ningún dato.
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
+
+## Pulse DMX by DJ Miho · Versión 34 (29-12-2026)
+
+- Sección nueva «Twitch»: tus oyentes canjean sus puntos del canal y ponen un show de luces.
+- El show canjeado manda sobre los demás durante el tiempo que tú elijas, 30 segundos como mínimo. Si hay varios, van en cola.
+- Cada DJ tiene sus 20 recompensas y enseña solo las suyas cuando emite.
