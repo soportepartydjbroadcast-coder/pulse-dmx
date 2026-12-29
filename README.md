@@ -15,11 +15,11 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 42 (29-12-2026)
+## Pulse DMX by DJ Miho · Versión 43 (29-12-2026)
 
-- Los 8 botones redondos de la derecha de tu botonera marcan la página: la que estás viendo parpadea en verde, de la 1, arriba, a la 8, abajo.
-- Si pulsas uno de esos botones redondos, vas directamente a esa página.
-- Los faders 3 a 9 son 7 strobos: rojo, amarillo, verde, cian, azul, fucsia y blanco, con todas las luces RGB menos los PAR LED.
-- Abajo del todo, el fader de strobo tiene un margen que no hace nada. Al pasarlo empieza lento y, cuanto más subes, más rápido va.
-- Al bajar el fader, las luces vuelven a lo que estaba sonando. «Apagar todo» también para los strobos.
-- En la lista de colores de los botones, los círculos y los nombres salen alineados y centrados.
+- Los shows fijos de humo van por máquina: puedes tener encendido uno de cada máquina a la vez, y cada una echa humo a su tiempo.
+- Cada máquina de humo forma su propio grupo de fijos, con su rótulo encima de los botones y su sitio en «Ordenar fijos».
+- Un show fijo que usa las dos máquinas apaga los que usen cualquiera de ellas.
+- Los faders de la pantalla son más cortos: al abrirlos, la vista 3D ya no se hace pequeña.
+- Blackout general: el botón SHIFT de tu botonera, o el botón rojo «Blackout» de «Directo», lo apaga todo. Púlsalo otra vez y vuelve lo que sonaba.
+- Mientras el blackout está puesto, su botón de la pantalla parpadea muy rápido en rojo. Las flechas de página ahora son amarillas.

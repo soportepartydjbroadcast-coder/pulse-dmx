@@ -1,5 +1,20 @@
 [
  {
+  "v": 43,
+  "fecha": "29-12-2026",
+  "archivo": "pulse-dmx-v43.html",
+  "sha256": "1a861587b635305405b7cdfbe951dbf950fd1a1b0b46722b6ad01a0f4df29c99",
+  "bytes": 18025061,
+  "mejoras": [
+   "Los shows fijos de humo van por máquina: puedes tener encendido uno de cada máquina a la vez, y cada una echa humo a su tiempo.",
+   "Cada máquina de humo forma su propio grupo de fijos, con su rótulo encima de los botones y su sitio en «Ordenar fijos».",
+   "Un show fijo que usa las dos máquinas apaga los que usen cualquiera de ellas.",
+   "Los faders de la pantalla son más cortos: al abrirlos, la vista 3D ya no se hace pequeña.",
+   "Blackout general: el botón SHIFT de tu botonera, o el botón rojo «Blackout» de «Directo», lo apaga todo. Púlsalo otra vez y vuelve lo que sonaba.",
+   "Mientras el blackout está puesto, su botón de la pantalla parpadea muy rápido en rojo. Las flechas de página ahora son amarillas."
+  ]
+ },
+ {
   "v": 42,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v42.html",
