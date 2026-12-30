@@ -1,5 +1,20 @@
 [
  {
+  "v": 48,
+  "fecha": "30-12-2026",
+  "archivo": "pulse-dmx-v48.html",
+  "sha256": "780cb2a68356b044e93981a3fb9f327edc795da3da8e35424ae501862d2e0014",
+  "bytes": 18062286,
+  "mejoras": [
+   "Nuevo «Show manual por luminaria»: marcas una o dos luces, dices cuántos y salen shows todos distintos, sin elegir nada más.",
+   "Con «Van cambiando», los colores aguantan más. Antes cambiaban en cada paso.",
+   "Cabezas móviles: cada show nuevo sale con otros movimientos, otras velocidades y otros efectos de luz.",
+   "Cuatro dibujos nuevos para la barra LED de 8 secciones en «Show manual por luminaria».",
+   "Los avisos salen abajo en el centro, pequeños y en una sola línea.",
+   "En «Ajustes», «Reproducción», eliges si echar humo con un pulsador reinicia o no la cuenta atrás del humo fijo."
+  ]
+ },
+ {
   "v": 47,
   "fecha": "30-12-2026",
   "archivo": "pulse-dmx-v47.html",
