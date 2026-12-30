@@ -1,5 +1,19 @@
 [
  {
+  "v": 50,
+  "fecha": "30-12-2026",
+  "archivo": "pulse-dmx-v50.html",
+  "sha256": "21ea1310b5e2d03d0e21c3e21cc1773d2c7204a10db74ffd224695d68d8d6b3b",
+  "bytes": 18082306,
+  "mejoras": [
+   "La botonera a pantalla completa ocupa ahora todo el ancho cuando la cabina 3D está oculta.",
+   "Líneas de separación: pulsa «Poner líneas», pincha encima de los botones que quieras y escribe su nombre. Se cambian o se quitan pinchándolas.",
+   "Los nombres sobre los botones ya no tapan nada: tienen su propio hueco entre fila y fila.",
+   "Barra entre la botonera y la cabina: arrástrala para agrandar una u otra. Con doble clic vuelve a su sitio.",
+   "Los botones de humo pulsado se leen mejor: el texto ya no es negro sobre rojo."
+  ]
+ },
+ {
   "v": 49,
   "fecha": "30-12-2026",
   "archivo": "pulse-dmx-v49.html",
