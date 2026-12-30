@@ -1,5 +1,17 @@
 [
  {
+  "v": 51,
+  "fecha": "30-12-2026",
+  "archivo": "pulse-dmx-v51.html",
+  "sha256": "08d2a719a2035b96c941123bf76d4cc4c14e9e075d1e4a7433b777151d95503c",
+  "bytes": 18084336,
+  "mejoras": [
+   "En la botonera a pantalla completa los faders son más bajos, y los botones, más altos.",
+   "Líneas solo donde tú quieras: pincha cualquiera y pulsa «Quitar línea». En la página manual ya no salen en las filas sin nombre.",
+   "Botón «Faders a la cabina»: pone los faders debajo de la cabina 3D y deja más sitio a los botones. Con el mismo botón vuelven debajo de la botonera."
+  ]
+ },
+ {
   "v": 50,
   "fecha": "30-12-2026",
   "archivo": "pulse-dmx-v50.html",
