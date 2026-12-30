@@ -1,5 +1,19 @@
 [
  {
+  "v": 49,
+  "fecha": "30-12-2026",
+  "archivo": "pulse-dmx-v49.html",
+  "sha256": "f839b2d430506c8a9c14083c1ea4a579b48ecb874ebd0d3698faaf21d862c1ce",
+  "bytes": 18074767,
+  "mejoras": [
+   "«Solo botonera» enseña ahora la botonera entera a pantalla completa, como la de verdad: botones redondos, faders y todo se puede pulsar.",
+   "Puedes poner nombre a todos sus botones con «Editar nombres» o con el clic derecho, para saber qué hace cada uno.",
+   "En tu botonera: «DEVICE» para todos los shows, «SEND» abre la pantalla completa al momento, «PAN» la cabina 3D y «VOLUME» los faders.",
+   "El botón redondo «▲» marca los BPM: púlsalo al ritmo de la música y las luces lo siguen. «▼» pone y quita el automático con sonido.",
+   "El nombre de la página se ve siempre entero, encima de los números de página."
+  ]
+ },
+ {
   "v": 48,
   "fecha": "30-12-2026",
   "archivo": "pulse-dmx-v48.html",

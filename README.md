@@ -15,11 +15,10 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 48 (30-12-2026)
+## Pulse DMX by DJ Miho · Versión 49 (30-12-2026)
 
-- Nuevo «Show manual por luminaria»: marcas una o dos luces, dices cuántos y salen shows todos distintos, sin elegir nada más.
-- Con «Van cambiando», los colores aguantan más. Antes cambiaban en cada paso.
-- Cabezas móviles: cada show nuevo sale con otros movimientos, otras velocidades y otros efectos de luz.
-- Cuatro dibujos nuevos para la barra LED de 8 secciones en «Show manual por luminaria».
-- Los avisos salen abajo en el centro, pequeños y en una sola línea.
-- En «Ajustes», «Reproducción», eliges si echar humo con un pulsador reinicia o no la cuenta atrás del humo fijo.
+- «Solo botonera» enseña ahora la botonera entera a pantalla completa, como la de verdad: botones redondos, faders y todo se puede pulsar.
+- Puedes poner nombre a todos sus botones con «Editar nombres» o con el clic derecho, para saber qué hace cada uno.
+- En tu botonera: «DEVICE» para todos los shows, «SEND» abre la pantalla completa al momento, «PAN» la cabina 3D y «VOLUME» los faders.
+- El botón redondo «▲» marca los BPM: púlsalo al ritmo de la música y las luces lo siguen. «▼» pone y quita el automático con sonido.
+- El nombre de la página se ve siempre entero, encima de los números de página.
