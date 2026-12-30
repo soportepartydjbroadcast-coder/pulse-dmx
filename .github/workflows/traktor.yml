@@ -1,0 +1,15 @@
+# Prueba el añadido de Traktor en un Windows de verdad. No publica nada
+name: Probar el añadido de Traktor
+on:
+  push:
+    branches: ['claude/project-thread-ro5pid']
+    paths: ['traktor/**', '.github/workflows/traktor.yml']
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: powershell -NoProfile -ExecutionPolicy Bypass -File traktor\prueba\prueba.ps1

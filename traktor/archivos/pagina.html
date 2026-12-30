@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>PRUEBA DE TRAKTOR</title>
+<style>
+body{margin:0;background:#1b1b1f;color:#eee;font:16px system-ui,sans-serif;text-transform:uppercase;padding:24px;max-width:1100px;margin:auto}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:28px 0 10px}.g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.c{background:#2a2a30;border-radius:10px;padding:14px;min-width:0}.c.on{outline:2px solid #e5189b}.t{font-weight:700;overflow-wrap:anywhere}
+.p{color:#b9b9c2;font-size:14px;margin-top:6px;overflow-wrap:anywhere}.r{font-size:30px;font-variant-numeric:tabular-nums;margin-top:8px}
+.ok{color:#4ade80}.no{color:#fbbf24}button{background:#e5189b;color:#fff;border:0;border-radius:8px;padding:12px 18px;font:inherit;font-weight:700;text-transform:inherit;cursor:pointer}
+.f{display:flex;gap:12px;align-items:center;margin:8px 0}.f span:first-child{width:130px}.b{flex:1;height:14px;background:#111;border-radius:7px;overflow:hidden}.b i{display:block;height:100%;background:#e5189b;width:0}
+</style>
+<h1>PRUEBA DE TRAKTOR</h1><div id="e" class="no">ESPERANDO A TRAKTOR</div>
+<h2>PLATOS</h2><div class="g" id="d"></div>
+<h2>FADERS DE LA MESA</h2><button id="m">ACTIVAR LA MESA</button><div id="me" class="p"></div><div id="fs"></div>
+<script>
+const $=i=>document.getElementById(i),mk=(p,c)=>{const x=document.createElement('div');x.className=c;p.append(x);return x};
+const D={};for(const l of 'ABCD'){const c=mk($('d'),'c');D[l]={c,t:mk(c,'t'),r:mk(c,'r'),p:mk(c,'p'),a:mk(c,'p')};D[l].t.textContent='PLATO '+l}
+const mmss=s=>{s=Math.max(0,s);return Math.floor(s/60)+':'+(s%60).toFixed(1).padStart(4,'0')};
+let E=null,cuando=0;
+async function pide(){try{E=await(await fetch('/estado',{cache:'no-store'})).json();cuando=performance.now()}catch(e){E=null}setTimeout(pide,200)}
+function pinta(){
+ const e=$('e');if(!E){e.className='no';e.textContent='LA VENTANA NEGRA ESTÁ CERRADA. ABRE OTRA VEZ «2 VER LA PRUEBA»'}
+ else{e.className=E.total?'ok':'no';e.textContent=E.total?'TRAKTOR ESTÁ CONECTADO · '+E.total+' AVISOS RECIBIDOS':'ESPERANDO A TRAKTOR';
+ for(const l in D){const v=E.decks[l],o=D[l];if(!v)continue;
+  const seg=(v.elapsedTime||0)+(v.isPlaying?(E.ahora-v.recibido+performance.now()-cuando)/1000*(v.tempo||1):0);
+  o.c.classList.toggle('on',!!v.isPlaying);o.t.textContent='PLATO '+l+' · '+([v.artist,v.title].filter(Boolean).join(' - ')||'SIN CANCIÓN');
+  o.r.textContent=mmss(seg)+(v.trackLength?' / '+mmss(v.trackLength):'');
+  o.p.textContent=(v.isPlaying?'SONANDO':'PARADO')+(v.bpm?' · '+(v.bpm*(v.tempo||1)).toFixed(2)+' BPM':'');
+  o.a.className='p '+(v.hayArchivo?'ok':'no');o.a.textContent=v.filePath?(v.hayArchivo?'ARCHIVO ENCONTRADO':'NO ENCUENTRO EL ARCHIVO')+': '+v.filePath:'SIN ARCHIVO'}}
+ requestAnimationFrame(pinta)}
+pide();pinta();
+const F={},N=['CANAL 1','CANAL 2','CANAL 3','CANAL 4','CROSSFADER'];
+$('m').onclick=async()=>{try{const a=await navigator.requestMIDIAccess(),ver=()=>{const n=[];for(const i of a.inputs.values()){n.push(i.name);i.onmidimessage=x=>{const[s,c,v]=x.data;if((s&240)!==176)return;const k=i.name+s+'/'+c;
+  if(!F[k]){const f=mk($('fs'),'f'),t=document.createElement('span');t.textContent=/xone|px5/i.test(i.name)&&N[c]||'CONTROL '+c;f.append(t);const b=mk(f,'b'),j=document.createElement('i');b.append(j);const u=document.createElement('span');u.textContent=i.name+' · CANAL MIDI '+((s&15)+1);u.className='p';f.append(u);F[k]=j}
+  F[k].style.width=v/1.27+'%'}}
+  $('me').textContent=n.length?'APARATOS MIDI: '+n.join(', ')+'. MUEVE LOS FADERS DE LA MESA':'NO VEO NINGÚN APARATO MIDI'};a.onstatechange=ver;ver()}catch(e){$('me').textContent='EL NAVEGADOR NO HA DADO PERMISO PARA MIDI'}};
+</script></html>
