@@ -15,8 +15,8 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 51 (30-12-2026)
+## Pulse DMX by DJ Miho · Versión 52 (30-12-2026)
 
-- En la botonera a pantalla completa los faders son más bajos, y los botones, más altos.
-- Líneas solo donde tú quieras: pincha cualquiera y pulsa «Quitar línea». En la página manual ya no salen en las filas sin nombre.
-- Botón «Faders a la cabina»: pone los faders debajo de la cabina 3D y deja más sitio a los botones. Con el mismo botón vuelven debajo de la botonera.
+- Al pinchar una línea sale siempre «Eliminar esta línea». Al poner líneas, las que ya tienes siguen a la vista para poder cambiarlas o eliminarlas.
+- Con los faders debajo de la cabina, la cabina va arriba del todo y los faders llegan hasta abajo.
+- Barra entre la cabina y los faders: arrástrala para dar más altura a una o a otros. Con doble clic vuelve a su sitio.

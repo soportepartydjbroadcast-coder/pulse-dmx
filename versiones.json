@@ -1,5 +1,17 @@
 [
  {
+  "v": 52,
+  "fecha": "30-12-2026",
+  "archivo": "pulse-dmx-v52.html",
+  "sha256": "bf9ce359686c73abd2599380bdc472ab1fca22fe6a8c8306374bb646a6f9c3f5",
+  "bytes": 18087347,
+  "mejoras": [
+   "Al pinchar una línea sale siempre «Eliminar esta línea». Al poner líneas, las que ya tienes siguen a la vista para poder cambiarlas o eliminarlas.",
+   "Con los faders debajo de la cabina, la cabina va arriba del todo y los faders llegan hasta abajo.",
+   "Barra entre la cabina y los faders: arrástrala para dar más altura a una o a otros. Con doble clic vuelve a su sitio."
+  ]
+ },
+ {
   "v": 51,
   "fecha": "30-12-2026",
   "archivo": "pulse-dmx-v51.html",
