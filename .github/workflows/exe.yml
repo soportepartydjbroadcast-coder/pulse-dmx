@@ -1,4 +1,4 @@
-# Hace el instalador de Windows y lo prueba en un Windows de verdad. No publica nada
+# Hace el instalador de Windows y lo prueba en un Windows de verdad, también encima de la versión pública. No publica nada
 name: Hacer el .exe
 on:
   push:
