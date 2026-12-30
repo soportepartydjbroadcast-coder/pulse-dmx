@@ -15,9 +15,8 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 46 (29-12-2026)
+## Pulse DMX by DJ Miho · Versión 47 (30-12-2026)
 
-- La barra LED ya no hace siempre lo mismo: golpes, degradados, olas, subidas, dos colores o ráfaga y pausa de 2 segundos.
-- Cada tipo de show usa una mezcla distinta en la barra, y cambia también entre shows. Vale para los que ya tienes creados.
-- Los shows usan a ratos los programas propios de la barra LED, si no has elegido otros colores.
-- Al crear o editar un show solo de la barra LED, «Qué hace la barra» deja elegir. En un grupo, cada botón sale distinto.
+- «Editar nombres», debajo de la botonera: pincha un botón y escribe su nombre encima. Intro pasa al siguiente, y se guarda solo.
+- La cuenta atrás de los botones de humo fijo vuelve a ser como antes: con el reloj y en blanco.
+- En un show de humo fijo con varias máquinas, el humo sale de todas a la vez.

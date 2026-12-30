@@ -1,5 +1,17 @@
 [
  {
+  "v": 47,
+  "fecha": "30-12-2026",
+  "archivo": "pulse-dmx-v47.html",
+  "sha256": "728bb1de235660df2b8502f745554ca4e3dff9d76fc1e8669b32f890a73c9f65",
+  "bytes": 18046757,
+  "mejoras": [
+   "«Editar nombres», debajo de la botonera: pincha un botón y escribe su nombre encima. Intro pasa al siguiente, y se guarda solo.",
+   "La cuenta atrás de los botones de humo fijo vuelve a ser como antes: con el reloj y en blanco.",
+   "En un show de humo fijo con varias máquinas, el humo sale de todas a la vez."
+  ]
+ },
+ {
   "v": 46,
   "fecha": "29-12-2026",
   "archivo": "pulse-dmx-v46.html",
