@@ -18,26 +18,41 @@ jobs:
       - run: npm ci && node node_modules/electron/install.js
       - run: npm run exe
         env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
-      - name: Instalar
-        run: |
-          $p = Start-Process "dist\Instalar-Pulse-DMX.exe" -ArgumentList '/S' -PassThru; $null = $p.Handle; $p.WaitForExit(90000)
-          "código $($p.ExitCode)"
-          Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Depth 1 | Select-Object FullName, Length
-          Get-ChildItem "$env:USERPROFILE\Desktop\*.lnk","$env:APPDATA\Microsoft\Windows\Start Menu\Programs\*.lnk" -ErrorAction SilentlyContinue | Select-Object FullName
-          Get-Process | Where-Object { $_.Path -like "*Pulse DMX.exe" } | Stop-Process -Force
-      - name: Probar
+      - name: Instalar encima de la versión que tiene la gente
         run: |
           $env:PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD = '1'
           npm install --no-save playwright
+          function Instala($f) { $p = Start-Process $f -ArgumentList '/S' -PassThru; $null = $p.Handle; if (-not $p.WaitForExit(120000)) { throw "no termina $f" }; "código $($p.ExitCode)"; if ($p.ExitCode) { throw 'fallo al instalar' } }
+          function Copias { @(Get-ItemProperty 'HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*','HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*','HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -like 'Pulse DMX*' }) }
+          function Accesos { @(Get-ChildItem "$env:USERPROFILE\Desktop","$env:PUBLIC\Desktop","$env:APPDATA\Microsoft\Windows\Start Menu","$env:ProgramData\Microsoft\Windows\Start Menu" -Recurse -Filter 'Pulse DMX*.lnk' -ErrorAction SilentlyContinue) }
+          $viejo = "$env:LOCALAPPDATA\Programs\pulse-dmx\Pulse DMX.exe"; $nuevo = "$env:ProgramFiles\Pulse DMX\Pulse DMX.exe"
+          Invoke-WebRequest https://github.com/soportepartydjbroadcast-coder/pulse-dmx/releases/download/v33/Instalar-Pulse-DMX.exe -OutFile viejo.exe
+          Instala "$PWD\viejo.exe"
+          if (-not (Test-Path $viejo)) { throw 'la antigua no está donde se esperaba' }
+          node prueba\datos.js guarda $viejo; if ($LASTEXITCODE) { throw 'datos' }
+          foreach ($vez in 1, 2) {
+            Instala "$PWD\dist\Instalar-Pulse-DMX.exe"
+            "vez $vez nuevo=$(Test-Path $nuevo) viejo=$(Test-Path $viejo)"
+            Copias | ForEach-Object { "registro: $($_.DisplayName) $($_.UninstallString)" }; Accesos | ForEach-Object { "acceso: $($_.FullName) -> $((New-Object -ComObject WScript.Shell).CreateShortcut($_.FullName).TargetPath)" }
+            if (-not (Test-Path $nuevo) -or (Test-Path $viejo) -or (Copias).Count -ne 1 -or (Accesos).Count -ne 2) { throw 'MAL: instalación' }
+            node prueba\datos.js mira $nuevo; if ($LASTEXITCODE) { throw 'MAL: datos perdidos' }
+          }
+          'BIEN una sola copia, en Archivos de programa, con los datos'
+      - name: Probar
+        run: |
           $env:HTML = (Get-ChildItem programa\*.html | Select-Object -First 1).FullName
-          $exe = (Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter "Pulse DMX.exe" | Select-Object -First 1).FullName
           $env:FOTOS = "$PWD\dist"
-          node prueba\prueba.js $exe
+          node prueba\prueba.js "$env:ProgramFiles\Pulse DMX\Pulse DMX.exe"
       - name: Ventana tapada o minimizada
         run: |
           $p = Start-Process node_modules\electron\dist\electron.exe -ArgumentList 'prueba/visible.js' -PassThru; $null = $p.WaitForExit(60000)
           Get-Content dist\visible.txt
       - run: node prueba/subida.js
+      - name: Desinstalar conserva los datos
+        run: |
+          $p = Start-Process "$env:ProgramFiles\Pulse DMX\Uninstall Pulse DMX.exe" -ArgumentList '/S' -PassThru; $null = $p.Handle; $null = $p.WaitForExit(60000); Start-Sleep 8
+          "queda el programa=$(Test-Path "$env:ProgramFiles\Pulse DMX\Pulse DMX.exe") quedan los datos=$(Test-Path "$env:APPDATA\Pulse DMX\Local Storage")"
+          if ((Test-Path "$env:ProgramFiles\Pulse DMX\Pulse DMX.exe") -or -not (Test-Path "$env:APPDATA\Pulse DMX\Local Storage")) { throw 'MAL: desinstalar' }
       - uses: actions/upload-artifact@v4
         if: always()
         with:

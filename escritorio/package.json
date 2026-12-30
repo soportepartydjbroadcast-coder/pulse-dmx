@@ -1,7 +1,7 @@
 {
   "name": "pulse-dmx",
   "productName": "Pulse DMX",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Pulse DMX by DJ Miho",
   "author": "DJ Miho",
   "private": true,
@@ -16,7 +16,7 @@
     "win": { "icon": "icono/icono.ico", "target": "nsis" },
     "nsis": {
       "oneClick": true,
-      "perMachine": false,
+      "perMachine": true,
       "createDesktopShortcut": "always",
       "createStartMenuShortcut": true,
       "shortcutName": "Pulse DMX",
