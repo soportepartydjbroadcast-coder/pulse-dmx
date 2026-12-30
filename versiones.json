@@ -1,5 +1,16 @@
 [
  {
+  "v": 54,
+  "fecha": "30-12-2026",
+  "archivo": "pulse-dmx-v54.html",
+  "sha256": "afc3b81e28936887e7d05fb9efce2da92c546666d874ad96b2747e8c7ee83f06",
+  "bytes": 18094627,
+  "mejoras": [
+   "El volumen del sonido se mide por RMS: la barra ya no cae en pleno drop si los graves callan un momento y el volumen sigue igual.",
+   "«Cambiar de show solo» aguanta el drop en esos huecos, y sigue viendo los bajones de verdad."
+  ]
+ },
+ {
   "v": 53,
   "fecha": "30-12-2026",
   "archivo": "pulse-dmx-v53.html",

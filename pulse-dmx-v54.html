@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 53</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 54</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e6007e'/%3E%3Cpath d='M4 17h6l3-9 5 17 4-11 2 3h4' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--f:#111114;--p1:#19191e;--p2:#222228;--p3:#2d2d35;--p4:#3b3b45;--linea:#34343d;--t:#f1f1f5;--t2:#a9a9b5;--m:#e6007e;--m2:#ff4fa8;--ok:#2ecc71;--av:#ffc933;--no:#ff3b47;--r:10px;--barra:72px;--menu:104px;--z:1}
@@ -200,7 +200,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <button data-ir="luminarias"><svg viewBox="0 0 32 32"><path d="M9 4h14M16 4v4M10 8h12v9a6 6 0 0 1-12 0zM16 26v3M8 24l-2 3M24 24l2 3"/></svg>Luminarias</button>
 <button data-ir="twitch"><svg viewBox="0 0 32 32"><path d="M6 4h21v14l-6 6h-5l-4 4v-4H6zM14 10v6M21 10v6"/></svg>Twitch</button>
 <button id="abremanual" title="CÓMO SE USA CADA PARTE DEL PROGRAMA"><svg viewBox="0 0 32 32"><path d="M16 8c-3-3-7-3-12-3v20c5 0 9 0 12 3 3-3 7-3 12-3V5c-5 0-9 0-12 3zM16 8v20"/></svg>Manual</button>
-<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 53<br>30-12-2026</p></nav>
+<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 54<br>30-12-2026</p></nav>
 <main>
 <section id="p-directo"><div id="caja"><div id="paginas"><div id="pagizq"><button id="pagmas" title="CREAR UNA PÁGINA NUEVA DE LA BOTONERA">Crear página</button><button id="ordfijos" title="PONER JUNTOS LOS SHOWS FIJOS QUE USAN LAS MISMAS LUCES">Ordenar fijos</button></div><div id="pagcen"><button id="pagtit" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA"></button><div id="pagnav"><button id="pagant" title="PÁGINA ANTERIOR" aria-label="PÁGINA ANTERIOR">◀</button><div id="pagtabs" class="segmento" role="group" aria-label="PÁGINAS DE LA BOTONERA"></div><button id="pagsig" title="PÁGINA SIGUIENTE" aria-label="PÁGINA SIGUIENTE">▶</button><button id="pagnom" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA" aria-label="CAMBIAR EL NOMBRE DE ESTA PÁGINA">✎</button></div></div><div id="pagder"><button id="pagmenos" title="ELIMINAR LA PÁGINA QUE ESTÁS VIENDO">Eliminar página</button><button id="negrog" aria-pressed="false" title="LO APAGA TODO. OTRA VEZ, Y VUELVE LO QUE SONABA">Blackout</button></div></div><div id="aptit"><div class="apizq"><button id="apnom">Editar nombres</button><button id="aplin" aria-pressed="false">Poner líneas</button></div><button id="appag" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA"><b></b><span></span></button><div id="apsalen"><button id="fadmueve"></button><button id="apsal">Ver los menús</button></div></div><div id="rejilla"></div><div id="apder" role="group" aria-label="PÁGINAS"></div><div id="apfun" role="group" aria-label="FUNCIONES"></div>
 <div id="pie"><div id="acciones" class="fila"><button id="elegir">Seleccionar</button><button id="ponnom">Editar nombres</button><button id="ponlin" aria-pressed="false">Poner líneas</button><button id="sugabre" aria-pressed="false">Sugerir cambio</button><button id="vercab" aria-pressed="true">Ocultar cabina</button><button id="completa">⛶ Solo botonera</button><button id="verfad" aria-pressed="false">Fader</button></div>
@@ -247,7 +247,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <div data-hoja="repro"><div id="dosrepro"><div class="panel"><h2>Al pulsar un show</h2><div class="fila"><label><input id="bucle" type="checkbox" checked> Repetir en bucle</label></div><div class="fila"><label>Empezar <select id="inicio"><option value="1">Desde el paso 1</option><option value="c">Donde lo dejé</option></select></label></div></div>
 <div class="panel" id="ajhumo"><h2>Humo con pulsador</h2><p class="nota">Si echas humo a mano con un show pulsado, ¿qué hace la cuenta atrás del humo fijo?</p><div class="fila"><select id="humomano" aria-label="Humo con pulsador"><option value="s">Se reinicia: vuelve a contar desde el principio</option><option value="n">No se reinicia: sigue contando como iba</option></select></div></div></div>
 <div class="panel"><h2>Qué show manda</h2><p class="nota">Cuando dos shows usan la misma luz, se ve el primero de esta lista.</p><div class="uso"><label>1º <select id="p0"></select></label><label>2º <select id="p1"></select></label><label>3º <select id="p2"></select></label></div></div></div>
-<div data-hoja="sonido"><div class="dos"><div class="panel"><h2>Media del audio</h2><p class="nota">Los BPM y los momentos de la canción salen de la media de los últimos segundos, no de un pico suelto.</p>
+<div data-hoja="sonido"><div class="dos"><div class="panel"><h2>Media del audio</h2><p class="nota">Los BPM y los momentos de la canción salen del volumen medio (RMS) de los últimos segundos, no de un pico suelto.</p>
 <div class="fila" style="flex-wrap:nowrap"><span>Más rápido</span><input id="mediason" type="range" min="1" max="10" value="5" style="flex:1;margin:0" aria-label="Media del audio"><span>Más estable</span></div><p><b id="mediasonn"></b></p>
 <div class="dosnotas"><p><b>◀ Más rápido</b> si tarda en ver los cambios de la canción.</p><p><b>Más estable ▶</b> si cambia con ruidos, voces o golpes sueltos.</p></div>
 <p class="nota">Este aviso se enciende con cada golpe del bombo que oye:</p><div class="fila"><span id="golpeado" role="status"></span></div>
@@ -2019,9 +2019,12 @@ async function abreEntrada(){const turno=++turnoAudio;
     const despierta=()=>{if(c.state=='suspended')c.resume();else if(c.state=='closed')document.removeEventListener('pointerdown',despierta,true)};document.addEventListener('pointerdown',despierta,true);document.addEventListener('keydown',despierta,true);
     a.fftSize=1024;const entra=c.createMediaStreamSource(f);entra.connect(a);const b=new Uint8Array(512),a2=c.createAnalyser(),b2=new Uint8Array(512);let media=0,ult=0;a2.fftSize=1024;a2.smoothingTimeConstant=0;a2.minDecibels=-85;a2.maxDecibels=-10;oirReinicia();
     entra.connect(a2);
-    const r=setInterval(()=>{a.getByteFrequencyData(b);a2.getByteFrequencyData(b2);if($('modo').value=='sonido')oirTrozo(b2,performance.now());const g=(b[1]+b[2]+b[3])/3,t=performance.now();nivelar(g,t,b.slice(100,300).reduce((x,y)=>x+y,0)/200);
+    // Volumen de verdad (RMS) de los graves y del resto de la música, cada uno por su filtro
+    const filtro=(l,x)=>l.reduce((n,[type,frequency])=>{const q=new BiquadFilterNode(c,{type,frequency});n.connect(q);return q},x),oidor=l=>{const n=c.createAnalyser();n.fftSize=2048;filtro(l,entra).connect(n);return{n,x:new Float32Array(2048),cola:[]}},
+      graves=oidor([['highpass',30],['lowpass',105],['lowpass',105],['lowpass',150]]),resto=oidor([['highpass',180],['highpass',180]]);
+    const r=setInterval(()=>{a.getByteFrequencyData(b);a2.getByteFrequencyData(b2);if($('modo').value=='sonido')oirTrozo(b2,performance.now());const g=(b[1]+b[2]+b[3])/3,t=performance.now();nivelar(Math.max(0,Math.min(255,(rmsDb(graves,t)+82)/70*255)),t,b.slice(100,300).reduce((x,y)=>x+y,0)/200,rmsDb(resto,t));
       if(g>media*1.32&&g>85&&t-ult>350){ult=t;ultimoGolpe=t}media=media*.95+g*.05},20);
-    micro=()=>{clearInterval(r);$('vu').style.width=0;zona='';candidata='';suave=0;ventana=[];agudos=[];agudo=[];$('zona').textContent='Sin audio';f.getTracks().forEach(x=>x.stop());c.close()};$('audio').textContent='Dejar de escuchar';
+    micro=()=>{clearInterval(r);$('vu').style.width=0;zona='';candidata='';suave=0;ventana=[];firmeza=null;agudos=[];agudo=[];$('zona').textContent='Sin audio';f.getTracks().forEach(x=>x.stop());c.close()};$('audio').textContent='Dejar de escuchar';
     f.getAudioTracks()[0].onended=()=>estado('Se ha perdido la entrada de audio. Revisa el cable y elígela otra vez.');
     await llenaEntradas(id);if(id)grabar('entradanombre',$('entrada').selectedOptions[0].text);return true
   }catch(e){if(turno==turnoAudio){if(micro)$('entrada').value=idOido;estado(micro?'No se ha podido abrir esa entrada. Sigue la de antes.':'No se ha podido abrir la entrada de audio.')}return false}}
@@ -2040,8 +2043,15 @@ $('mediason').value=leer('mediason',5);$('mediason').oninput=()=>{grabar('medias
 let suave=0,zona='',candidata='',desdeZona=0,agudos=[],ultAgudo=0,manualHasta=0,inicioZona=0;
 const NOMBRE_ZONA={d:'DROP / ENERGÍA',b:'BUILD UP / SUBIDÓN',p:'BAJÓN / PARADA'},ROLES={d:'Drop / Energía',p:'Bajón / Parada',b:'Build up / Subidón','':'Sin modo automático',m:'Manual (página entera)'};
 function ponerZona(z,t){zona=z;inicioZona=t;$('zona').textContent=NOMBRE_ZONA[z];cambiarZona()}
-let ventana=[],agudo=[];
-function nivelar(g,t,a){
+let ventana=[],agudo=[],firmeza=null;
+// RMS de los últimos 400 ms, casi un golpe entero, en decibelios: el bombo no hace subir y bajar la barra
+function rmsDb(o,t){o.n.getFloatTimeDomainData(o.x);let e=0;for(const v of o.x)e+=v*v;o.cola.push([t,e/o.x.length]);while(o.cola[0][0]<t-400)o.cola.shift();return 10*Math.log10(o.cola.reduce((x,y)=>x+y[1],0)/o.cola.length+1e-12)}
+// En pleno drop, si callan los graves pero el resto sigue al mismo volumen, es un hueco de la canción y el nivel aguanta. Si baja todo, o dura más, baja
+function sinHuecos(g,t,v){const F=firmeza;if(!F||v===undefined||F.g<Number($('udrop').value)){firmeza={g,v,t,a:t};return g}
+  const dt=Math.min(.2,(t-F.a)/1000);F.a=t;if(g>=F.g-10){F.g+=(g-F.g)*Math.min(1,dt*(g>F.g?4:1));F.v+=(v-F.v)*Math.min(1,dt*.7);F.t=t;return g}
+  const baja=Math.max(0,F.v-v-2.5)*20,tarda=Math.max(0,(t-F.t)/1000-mediaSon()*.8)*400,n=F.g-baja-tarda;if(n>g)return n;if(tarda)firmeza={g,v,t,a:t};return g}
+function nivelar(g,t,a,v){
+  g=sinHuecos(g,t,v);
   // La media de verdad de los últimos segundos: un pico corto apenas la mueve y un drop, que se mantiene, sí
   ventana.push([t,g]);const des=t-mediaSon()*300;while(ventana.length>1&&ventana[0][0]<des)ventana.shift();suave=ventana.reduce((x,y)=>x+y[1],0)/ventana.length;agudo.push(a);$('vu').style.width=suave/2.55+'%';
   if(t-ultAgudo>500){ultAgudo=t;agudos.push(agudo.reduce((x,y)=>x+y,0)/agudo.length);agudo=[];agudos=agudos.slice(-8)}
@@ -4125,7 +4135,7 @@ $('sugok').onclick=async()=>{const l=listaSug(),t=$('sugtexto').value,b=$('sugok
 $('sugatras').onclick=()=>{const q=cambiosHechos.pop();if(!q)return;q.forEach(([i,s])=>ponShow(i,s));if(!marcadas){irPagina(q[0][0]>>6);$('sugnum').value=q[0][0]+1}verSugerir();$('sugdice').append(crear('b','Deshecho. '),q.length>1?'Los '+q.length+' shows vuelven a estar como antes.':'El show del '+lugarDe(q[0][0])+' vuelve a estar como antes.')};
 // ---------- Actualizaciones ----------
 // SITIO: carpeta pública con versiones.json y los archivos de cada versión. Solo se lee; no se envía ningún dato
-const VERSION=53,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
+const VERSION=54,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
 let novedades=null;
 const textoCorto=(t,n)=>typeof t=='string'?t.slice(0,n):'';
 // versiones.json: [{"v":11,"fecha":"5-1-2027","archivo":"pulse-dmx-v11.html","sha256":"…","bytes":123,"mejoras":["…"]}]
@@ -4163,7 +4173,7 @@ async function buscarVersion(aMano){
   b.disabled=false}
 $('buscaver').onclick=()=>novedades?.length?verNovedades():buscarVersion(true);
 // Lo que trae esta versión
-const MEJORAS=["El Domin8r II se ve en el 3D como el de verdad: 8 luces, cada una roja, verde o azul, sin mezclas.", "Entrada de audio: al elegir otra se cambia al momento. Antes se seguía oyendo la anterior, por ejemplo el micro del portátil.", "La cabeza móvil sin gobos enseña en el 3D sus combinaciones de dos colores, y los shows las usan más.", "Una P sobre la luminaria avisa en la cabina de que hace un programa propio: ahí sus colores pueden no ser los del 3D.", "La barra LED sin secciones usa menos sus programas propios, y solo los de un color que lleve el show.", "Ningún show usa el modo sonido de las luminarias.", "Al apagar «Auto con sonido», el ritmo pasa a BPM fijo con los BPM que llevaba.", "Tus shows se corrigen solos: no hay que volver a crearlos."];
+const MEJORAS=["El volumen del sonido se mide por RMS: la barra ya no cae en pleno drop si los graves callan un momento y el volumen sigue igual.", "«Cambiar de show solo» aguanta el drop en esos huecos, y sigue viendo los bajones de verdad."];
 $('vertit').textContent='Tienes la versión '+VERSION;$('vermej').replaceChildren(...MEJORAS.map(m=>crear('li',m)));$('pubmej').value=MEJORAS.join('\n');
 // ---------- Publicar: solo en el .exe y solo en el PC que tiene la clave de GitHub ----------
 // La clave la guarda Windows cifrada y esta página no puede leerla. Sin clave no se enseña nada: para ponerla la primera vez, 5 clics en el número de versión

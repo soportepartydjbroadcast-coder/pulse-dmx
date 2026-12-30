@@ -15,13 +15,7 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 53 (30-12-2026)
+## Pulse DMX by DJ Miho · Versión 54 (30-12-2026)
 
-- El Domin8r II se ve en el 3D como el de verdad: 8 luces, cada una roja, verde o azul, sin mezclas.
-- Entrada de audio: al elegir otra se cambia al momento. Antes se seguía oyendo la anterior, por ejemplo el micro del portátil.
-- La cabeza móvil sin gobos enseña en el 3D sus combinaciones de dos colores, y los shows las usan más.
-- Una P sobre la luminaria avisa en la cabina de que hace un programa propio: ahí sus colores pueden no ser los del 3D.
-- La barra LED sin secciones usa menos sus programas propios, y solo los de un color que lleve el show.
-- Ningún show usa el modo sonido de las luminarias.
-- Al apagar «Auto con sonido», el ritmo pasa a BPM fijo con los BPM que llevaba.
-- Tus shows se corrigen solos: no hay que volver a crearlos.
+- El volumen del sonido se mide por RMS: la barra ya no cae en pleno drop si los graves callan un momento y el volumen sigue igual.
+- «Cambiar de show solo» aguanta el drop en esos huecos, y sigue viendo los bajones de verdad.
