@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 54</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 55</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e6007e'/%3E%3Cpath d='M4 17h6l3-9 5 17 4-11 2 3h4' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--f:#111114;--p1:#19191e;--p2:#222228;--p3:#2d2d35;--p4:#3b3b45;--linea:#34343d;--t:#f1f1f5;--t2:#a9a9b5;--m:#e6007e;--m2:#ff4fa8;--ok:#2ecc71;--av:#ffc933;--no:#ff3b47;--r:10px;--barra:72px;--menu:104px;--z:1}
@@ -44,7 +44,7 @@ main{overflow:hidden;min-height:0;padding:16px 20px}main>section{height:100%;dis
 #pie{flex:none}#pie .fila{margin:12px 0 0;flex-wrap:nowrap;gap:8px}#pie button,#pie select{padding:10px 11px;white-space:nowrap}#cuenta{white-space:nowrap;font-size:13px}#colorsel{width:112px;margin:0}
 #lado{display:flex;flex-direction:column;gap:12px;min-height:0;min-width:0}#lado .panel{flex:none}.hueco{flex:1;min-height:0;container-type:size;display:grid;place-items:start center}#lado .panel{margin:0;padding:14px 16px}#sonando{display:grid;gap:6px;margin-top:8px}#zonas .fila{margin:8px 0 0}#zonas .fila:first-child{margin:0 0 8px;justify-content:space-between}
 .suena{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:4px 12px;align-items:center;background:var(--p2);border-radius:8px;padding:8px 8px 8px 12px}.suena>i{width:14px;height:32px;border-radius:4px;background:var(--c)}.suena .via{height:4px;background:var(--p4);border-radius:2px;margin-top:5px}.suena .via u{display:block;height:4px;background:var(--m);border-radius:2px}
-#medidor{position:relative;height:34px;background:#0d0d10;border-radius:6px;overflow:hidden}#medidor>*{position:absolute}#vu{top:0;height:25px;background:var(--ok)}#vusube{bottom:0;height:9px;background:#ff8800}#mbajo,#msube,#mdrop{top:0;bottom:0;width:4px}
+.momentos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0}.momentos button{min-width:0;padding:8px 4px;font-weight:700;border-bottom:3px solid #ff5a5a}.momentos button[data-z=b]{border-color:#ff9a2e}.momentos button[data-z=p]{border-color:#7d9dff}.momentos button[aria-pressed=true]{background:#c22;color:#fff}.momentos button[data-z=b][aria-pressed=true]{background:#b85c00}.momentos button[data-z=p][aria-pressed=true]{background:#3355cc}#zonas.corta{grid-template-columns:minmax(210px,1fr) auto!important}#zonas.corta #zona,#zonas.corta #irumbrales{display:none}#zonas.corta .momentos{margin:0;gap:5px}.oye{display:grid;grid-template-columns:110px 1fr;gap:7px 12px;align-items:center;margin:10px 0 14px}.oye i{height:12px;background:#0d0d10;border-radius:6px;overflow:hidden}.oye u{display:block;height:100%;width:0;background:var(--m)}@media(max-height:560px){.oye{gap:4px 12px;margin:6px 0 8px}#p-ajustes .momentos button{padding:6px 4px}}
 .umbral{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;margin:12px 0}#zona{font-size:20px;color:var(--m2)}
 /* Cabina 3D */
 #marco3d{width:min(100cqw,calc(100cqh*900/520));position:relative;border-radius:14px;overflow:hidden;background:#0a0a0c}#lienzo{display:block;width:100%;touch-action:none}
@@ -200,7 +200,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <button data-ir="luminarias"><svg viewBox="0 0 32 32"><path d="M9 4h14M16 4v4M10 8h12v9a6 6 0 0 1-12 0zM16 26v3M8 24l-2 3M24 24l2 3"/></svg>Luminarias</button>
 <button data-ir="twitch"><svg viewBox="0 0 32 32"><path d="M6 4h21v14l-6 6h-5l-4 4v-4H6zM14 10v6M21 10v6"/></svg>Twitch</button>
 <button id="abremanual" title="CÓMO SE USA CADA PARTE DEL PROGRAMA"><svg viewBox="0 0 32 32"><path d="M16 8c-3-3-7-3-12-3v20c5 0 9 0 12 3 3-3 7-3 12-3V5c-5 0-9 0-12 3zM16 8v20"/></svg>Manual</button>
-<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 54<br>30-12-2026</p></nav>
+<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 55<br>30-12-2026</p></nav>
 <main>
 <section id="p-directo"><div id="caja"><div id="paginas"><div id="pagizq"><button id="pagmas" title="CREAR UNA PÁGINA NUEVA DE LA BOTONERA">Crear página</button><button id="ordfijos" title="PONER JUNTOS LOS SHOWS FIJOS QUE USAN LAS MISMAS LUCES">Ordenar fijos</button></div><div id="pagcen"><button id="pagtit" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA"></button><div id="pagnav"><button id="pagant" title="PÁGINA ANTERIOR" aria-label="PÁGINA ANTERIOR">◀</button><div id="pagtabs" class="segmento" role="group" aria-label="PÁGINAS DE LA BOTONERA"></div><button id="pagsig" title="PÁGINA SIGUIENTE" aria-label="PÁGINA SIGUIENTE">▶</button><button id="pagnom" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA" aria-label="CAMBIAR EL NOMBRE DE ESTA PÁGINA">✎</button></div></div><div id="pagder"><button id="pagmenos" title="ELIMINAR LA PÁGINA QUE ESTÁS VIENDO">Eliminar página</button><button id="negrog" aria-pressed="false" title="LO APAGA TODO. OTRA VEZ, Y VUELVE LO QUE SONABA">Blackout</button></div></div><div id="aptit"><div class="apizq"><button id="apnom">Editar nombres</button><button id="aplin" aria-pressed="false">Poner líneas</button></div><button id="appag" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA"><b></b><span></span></button><div id="apsalen"><button id="fadmueve"></button><button id="apsal">Ver los menús</button></div></div><div id="rejilla"></div><div id="apder" role="group" aria-label="PÁGINAS"></div><div id="apfun" role="group" aria-label="FUNCIONES"></div>
 <div id="pie"><div id="acciones" class="fila"><button id="elegir">Seleccionar</button><button id="ponnom">Editar nombres</button><button id="ponlin" aria-pressed="false">Poner líneas</button><button id="sugabre" aria-pressed="false">Sugerir cambio</button><button id="vercab" aria-pressed="true">Ocultar cabina</button><button id="completa">⛶ Solo botonera</button><button id="verfad" aria-pressed="false">Fader</button></div>
@@ -213,8 +213,8 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <div class="panel" id="fadpanel" hidden role="group" aria-label="FADERS"></div>
 <div class="panel" id="psuena"><h2>Sonando ahora</h2><div id="sonando"></div></div>
 <div class="panel" id="zonas" hidden><div class="fila"><h2>Modo automático</h2><b id="zona">Sin audio</b></div>
-<div id="medidor"><div id="vu"></div><div id="vusube"></div><div id="mbajo" style="background:#4477ff"></div><div id="msube" style="background:#ff8800"></div><div id="mdrop" style="background:#ff3333"></div></div>
-<div class="fila"><label><input id="auto" type="checkbox" disabled> <b>Cambiar de show solo</b></label><button id="irumbrales">Ajustar umbrales</button></div></div></div></section>
+<div class="momentos" role="group" aria-label="QUÉ SUENA"><button data-z="d">Drop</button><button data-z="b">Subidón</button><button data-z="p">Bajón</button></div>
+<div class="fila"><label><input id="auto" type="checkbox" disabled> <b>Cambiar de show solo</b></label><button id="irumbrales">Ver qué oye</button></div></div></div></section>
 
 <section id="p-shows" hidden><div class="cab"><div><h1>Crear shows</h1><p class="nota">Crea shows nuevos o cambia los que ya tienes.</p></div><div class="fichas"><button data-ficha="crear">Crear</button><button data-ficha="humo">Máquinas de humo</button><button data-ficha="luces">Cambiar mis shows</button></div></div>
 <div data-hoja="crear"><div class="panel"><h2>¿Qué quieres crear?</h2><p class="nota">Te preguntará para qué momento es, qué luminarias usar, los colores y lo que quieras explicar con tus palabras.</p><div class="opciones"><button data-nuevo="1"><b>Un show individual</b><span>Para un solo botón, con las luminarias que elijas</span></button><button data-nuevo="0"><b>Un grupo de shows</b><span>Varios botones de golpe, todos distintos</span></button><button data-nuevo="l"><b>🎛 Show manual por luminaria</b><span>Marcas una o dos luces y salen shows todos distintos, sin elegir nada más</span></button><button data-nuevo="h"><b>💨 Show de humo</b><span>Fijo, que dispara cada varios minutos, o pulsado con un botón</span></button><button data-nuevo="o"><b>⬛ Botón de blackout</b><span>Lo apaga todo. Fijo, o solo mientras lo pulsas</span></button></div><p id="resumen" class="nota"></p></div></div>
@@ -247,15 +247,15 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <div data-hoja="repro"><div id="dosrepro"><div class="panel"><h2>Al pulsar un show</h2><div class="fila"><label><input id="bucle" type="checkbox" checked> Repetir en bucle</label></div><div class="fila"><label>Empezar <select id="inicio"><option value="1">Desde el paso 1</option><option value="c">Donde lo dejé</option></select></label></div></div>
 <div class="panel" id="ajhumo"><h2>Humo con pulsador</h2><p class="nota">Si echas humo a mano con un show pulsado, ¿qué hace la cuenta atrás del humo fijo?</p><div class="fila"><select id="humomano" aria-label="Humo con pulsador"><option value="s">Se reinicia: vuelve a contar desde el principio</option><option value="n">No se reinicia: sigue contando como iba</option></select></div></div></div>
 <div class="panel"><h2>Qué show manda</h2><p class="nota">Cuando dos shows usan la misma luz, se ve el primero de esta lista.</p><div class="uso"><label>1º <select id="p0"></select></label><label>2º <select id="p1"></select></label><label>3º <select id="p2"></select></label></div></div></div>
-<div data-hoja="sonido"><div class="dos"><div class="panel"><h2>Media del audio</h2><p class="nota">Los BPM y los momentos de la canción salen del volumen medio (RMS) de los últimos segundos, no de un pico suelto.</p>
-<div class="fila" style="flex-wrap:nowrap"><span>Más rápido</span><input id="mediason" type="range" min="1" max="10" value="5" style="flex:1;margin:0" aria-label="Media del audio"><span>Más estable</span></div><p><b id="mediasonn"></b></p>
+<div data-hoja="sonido"><div class="dos"><div class="panel"><h2>Rapidez al cambiar</h2><p class="nota">Cuánto espera el programa antes de decidir que la canción ha cambiado.</p>
+<div class="fila" style="flex-wrap:nowrap"><span>Más rápido</span><input id="mediason" type="range" min="1" max="10" value="5" style="flex:1;margin:0" aria-label="Rapidez al cambiar"><span>Más estable</span></div><p><b id="mediasonn"></b></p>
 <div class="dosnotas"><p><b>◀ Más rápido</b> si tarda en ver los cambios de la canción.</p><p><b>Más estable ▶</b> si cambia con ruidos, voces o golpes sueltos.</p></div>
 <p class="nota">Este aviso se enciende con cada golpe del bombo que oye:</p><div class="fila"><span id="golpeado" role="status"></span></div>
 <label>Entrada de audio <select id="entrada" aria-label="Entrada de audio" style="max-width:260px"><option value="">Entrada por defecto</option></select></label></div>
-<div class="panel"><h2>Umbrales del modo automático</h2><p class="nota">Dicen al programa si suena un bajón, un subidón o un drop.</p><div id="hueco-medidor" style="margin:12px 0"></div>
-<label class="umbral"><span style="color:#7d9dff">Bajón</span><input id="ubajo" type="range" min="0" max="255" value="80" style="accent-color:#4477ff"></label><p class="nota">Si los graves bajan de la línea azul, es un bajón.</p>
-<label class="umbral"><span style="color:#ff9a2e">Subidón</span><input id="usube" type="range" min="3" max="60" value="12" style="accent-color:#ff8800"></label><p class="nota">Si los agudos suben y pasan la línea naranja, es un subidón.</p>
-<label class="umbral"><span style="color:#ff6b6b">Drop</span><input id="udrop" type="range" min="0" max="255" value="160" style="accent-color:#ff3333"></label><p class="nota">Si los graves pasan de la línea roja, es un drop.</p></div></div></div>
+<div class="panel"><h2>Qué oye ahora</h2><p class="nota">Todo se compara con la propia canción: da igual el volumen.</p>
+<div class="oye"><span>Bombo</span><i><u id="ok"></u></i><span>Graves</span><i><u id="og"></u></i><span>Energía</span><i><u id="oe"></u></i></div>
+<h2>Enséñale tu música</h2><p class="nota">Si se equivoca, pulsa Drop o Bajón: manda lo que digas y aprende. El Subidón lo pones tú y dura hasta que vuelve el drop.</p><div class="momentos" role="group" aria-label="QUÉ SUENA"><button data-z="d">Drop</button><button data-z="b">Subidón</button><button data-z="p">Bajón</button></div>
+<div class="fila" style="justify-content:center;flex-wrap:nowrap;margin:0"><p class="nota" id="aprendido" style="margin:0"></p><button id="olvida" style="flex:none">Olvidar lo aprendido</button></div></div></div></div>
 <div data-hoja="filas"><div class="panel"><div class="fila" id="nompagfila"><b>Página</b><div class="segmento" id="nompagn" role="group" aria-label="PÁGINAS"></div><label style="display:contents">Nombre <input id="nompagi" maxlength="24"></label></div><div class="cab" style="margin:0"><div><h2 id="grupostit">Grupos de filas</h2><p class="nota">Los nombres salen junto a la botonera, en cada página los suyos. En automático manda el momento con el que creaste cada show. El tipo «Manual» ocupa la página entera.</p></div><button id="masgrupo">Añadir grupo</button></div><div id="grupos"></div></div></div>
 <div data-hoja="ia"><div class="panel"><h2>IA con Ollama</h2><p class="nota" id="olnota"></p>
 <div id="olpasos" hidden><ol><li>Pulsa Windows + R, pega esto y dale a Aceptar. Da permiso a este programa para usar la IA:<div class="fila"><code id="olorden"></code><button id="olcopia">Copiar</button></div></li><li id="olp2"></li><li id="olp3"></li></ol></div>
@@ -1144,7 +1144,7 @@ function pulsar(i){
   else{if(sh.tipo=='A')paraManual();if(sh.tipo=='A')for(const k in activos)if(activos[k].tipo=='A')parar(k);const nuevo=enMarcha(sh,enCompas(pos,sh.tipo=='A'||sh.mom=='b'));
     // Al entrar un show automático, los fijos que ya suenan se cuadran con él
     if(sh.tipo=='A')for(const k in activos){const a=activos[k],p=a.pos||0;a.pos=Math.floor(p/32)*32+nuevo.pos%32;a.entra=(a.entra||0)+Math.round(a.pos-p)}activos[i]={...nuevo,giro:i,entra:Math.floor(nuevo.pos),...(sh.mom=='b'&&{build:performance.now()})};if(sh.tipo=='F')unSoloFijo(i)}
-}
+  if(activos[i]&&sh.tipo!='P'&&zona!='b'&&$('auto').checked&&micro&&$('modo').value=='sonido'&&esDeMomento(i,'b'))diMomento('b',true)}
 const soltar=i=>{if(shows[i]?.tipo=='P')delete activos[i]};
 // ---------- Páginas de la botonera: 64 botones en cada una ----------
 const TOPEPAG=10;let paginas=1,pag=0,nombresPag=leer('nombrespag',[]);if(!Array.isArray(nombresPag))nombresPag=[];
@@ -1302,15 +1302,16 @@ function ponNombrando(si){
   nombrando=si;firmaNom='';document.body.classList.toggle('nombrando',si);$('apnom').textContent=si?'Terminar':'Editar nombres';$('apnom').setAttribute('aria-pressed',si);$('nombrar').hidden=!si;$('acciones').hidden=si||!!marcadas;if(si)verNoms();else{ednoms.forEach(e=>e.remove());ednoms=[]}}
 $('ponnom').onclick=()=>ponNombrando(true);$('nomfin').onclick=()=>ponNombrando(false);
 // ---------- Los botones redondos y el cuadrado de la botonera entera ----------
-const APD=['Clip stop','Solo','Rec arm','Mute','Select','','','Stop all clips'],APF=[['arr','▲','Marcar BPM'],['aba','▼','Auto con sonido'],['izq','◀','Página anterior'],['der','▶','Página siguiente'],['vol','Volume','Faders'],['pan','Pan','Cabina 3D'],['send','Send','Pantalla completa'],['dev','Device','Parar todo'],['shift','Shift','Blackout']];
-const limpiaBot=o=>Object.fromEntries(APF.map(([k])=>[k,typeof o?.[k]=='string'?o[k].trim().slice(0,22):'']).filter(x=>x[1]));let nombresBot=limpiaBot(leer('nombresbot',{}));
+const APD=['Clip stop','Solo','Rec arm','Mute','Select','','','Stop all clips'],APF=[['arr','▲','Marcar BPM'],['aba','▼','Auto con sonido'],['izq','◀','Página anterior'],['der','▶','Página siguiente'],['vol','Volume','Faders'],['pan','Pan','Cabina 3D'],['send','Send','Pantalla completa'],['dev','Device','Parar todo'],['shift','Shift','Blackout']],APM=[['drop','','Drop'],['bajon','Stop all clips','Bajón']],APTODOS=[...APF,...APM],claveAp=i=>i<6?i:i<8?APM[i-6][0]:APF[i-8][0];
+const limpiaBot=o=>Object.fromEntries(APTODOS.map(([k])=>[k,typeof o?.[k]=='string'?o[k].trim().slice(0,22):'']).filter(x=>x[1]));let nombresBot=limpiaBot(leer('nombresbot',{}));
 function pideNombre(titulo,valor,vacio,max,pon){const d=$('nombredlg'),e=$('nombredlgi');if(d.open)return;$('nombredlgt').textContent=titulo;e.maxLength=max;e.value=valor||'';e.placeholder=String(vacio).toUpperCase();const va=()=>{pon(e.value.trim().slice(0,max));d.close()};$('nombredlgok').onclick=va;e.onkeydown=v=>{if(v.key=='Enter'){v.preventDefault();va()}};$('nombredlgno').onclick=()=>d.close();d.showModal();e.select()}
 function nombraPad(i){const s=shows[i];if(!s)return estado('Ese botón está vacío. Tendrá nombre cuando crees un show en él.');pideNombre('¿Cómo se llama el botón '+(i+1)+'?',s.nombre,'Botón '+(i+1),LARGONOM,t=>{if(!t||!shows[i])return;shows[i].nombre=t;if(activos[i])activos[i].nombre=t;grabar('shows',shows)})}
 function nombraBot(k){if(typeof k=='number')return k<paginas?pideNombre('¿Cómo se llama la página '+(k+1)+'?',nombresPag[k],'Página '+(k+1),24,t=>ponNombrePag(k,t)):estado('Todavía no tienes página '+(k+1)+'.');
-  const f=APF.find(x=>x[0]==k);pideNombre('¿Cómo se llama el botón '+f[1].toUpperCase()+'?',nombresBot[k],f[2]||'Sin función',22,t=>{if(t)nombresBot[k]=t;else delete nombresBot[k];grabar('nombresbot',nombresBot);verAp()})}
+  const f=APTODOS.find(x=>x[0]==k);pideNombre('¿Cómo se llama el botón '+(APM.includes(f)?f[2]:f[1]).toUpperCase()+'?',nombresBot[k],f[2]||'Sin función',22,t=>{if(t)nombresBot[k]=t;else delete nombresBot[k];grabar('nombresbot',nombresBot);verAp()})}
 // Lo mismo desde la pantalla y desde la botonera de verdad
 function haceBot(k){
   if(typeof k=='number')return k<paginas?irPagina(k):estado('Todavía no tienes página '+(k+1)+'.');
+  if(k=='drop'||k=='bajon')return diMomento(k=='drop'?'d':'p');
   if(k=='izq'||k=='der')return irPagina(pag+(k=='der'?1:-1));if(k=='shift')return ponNegro(!negroGen);
   if(k=='dev'){$('off').onclick();return estado('Todos los shows parados.')}
   if(k=='arr'){$('tap').onclick();if(toques.length<2)return estado('Sigue marcando al ritmo de la música.');if($('modo').value!='tap'){$('modo').value='tap';$('modo').onchange()}return estado(tapBpm+' BPM.')}
@@ -1343,14 +1344,14 @@ function encajaNombres(){if(!sinMenus())return;
   const mb=Math.max(9.5,Math.min(18,alto*.0175,celdas[0].clientWidth*.17));red.forEach(([b,w,h,o],i)=>{const e=b.querySelector('b');pon(e,e.textContent||'-',i<8?w-o-7:w,i<8?h-mb*.8:mb*2.3,mb)})}
 setInterval(encajaNombres,150);addEventListener('resize',encajaNombres);
 const cadaAp=(k,pone)=>{const b=crear('button','','ap'),t=crear('span');b.dataset.k=k;t.append(crear('b'),crear('small',pone));b.append(crear('i'),t);b.onclick=()=>nombrando?nombraBot(k):haceBot(k);b.oncontextmenu=e=>{e.preventDefault();nombraBot(k)};return b};
-const apBot=[...APD.map((x,k)=>cadaAp(k,x)),...APF.map(([k,x])=>cadaAp(k,x))];$('apder').append(...apBot.slice(0,8));apBot.slice(0,8).forEach((b,i)=>b.style.gridRow=2*i+2);$('apfun').append(...apBot.slice(8));
+const apBot=[...APD.map((x,k)=>cadaAp(claveAp(k),x)),...APF.map(([k,x])=>cadaAp(k,x))];$('apder').append(...apBot.slice(0,8));apBot.slice(0,8).forEach((b,i)=>b.style.gridRow=2*i+2);$('apfun').append(...apBot.slice(8));
 function verAp(){
   if(typeof apBot=='undefined')return;$('appag').firstChild.textContent=nombrePag(pag);$('appag').lastChild.textContent='Página '+(pag+1)+' de '+paginas;
-  apBot.forEach((b,i)=>{const k=i<8?i:APF[i-8][0],pone=i<8?APD[i]:APF[i-8][1],hace=i<8?i<paginas?'Página '+(i+1):'':APF[i-8][2],n=i<8?i<paginas?nombrePag(i):'':nombresBot[k]||hace;
-    b.querySelector('b').textContent=n;b.classList.toggle('nada',!hace);b.setAttribute('aria-label',(n||pone||'Página '+(i+1)).toUpperCase());b.title=((hace||(i<8?'Todavía no hay página '+(i+1):'Sin función'))+'. CLIC DERECHO: CAMBIAR EL NOMBRE').toUpperCase()})}
+  apBot.forEach((b,i)=>{const k=claveAp(i),P=i<6,pone=i<8?APD[i]:APF[i-8][1],hace=P?i<paginas?'Página '+(i+1):'':i<8?APM[i-6][2]:APF[i-8][2],n=P?i<paginas?nombrePag(i):'':nombresBot[k]||hace;
+    b.querySelector('b').textContent=n;b.classList.toggle('nada',!hace);b.setAttribute('aria-label',(n||pone||'Página '+(i+1)).toUpperCase());b.title=((hace||(P?'Todavía no hay página '+(i+1):'Sin función'))+'. CLIC DERECHO: CAMBIAR EL NOMBRE').toUpperCase()})}
 // Qué botones redondos tienen luz ahora
 const luzAp=k=>k=='vol'?!$('fadpanel').hidden:k=='pan'?!$('p-directo').classList.contains('sola'):k=='send'?sinMenus():k=='dev'?Object.keys(activos).length>0||!!premio||strf.i>1:k=='shift'?negroGen:k=='arr'?!!bpmAhora()&&((fase%1)+1)%1<.4:k=='izq'?pag>0:k=='der'?pag<paginas-1:k=='aba'?$('auto').checked:false;
-setInterval(()=>{if(!sinMenus())return;const v=performance.now()%800<400;apBot.forEach((b,i)=>{b.classList.toggle('luz',i<8?i==pag&&v:luzAp(APF[i-8][0]));if(i<8)b.classList.add('ver')})},100);
+setInterval(()=>{if(!sinMenus())return;const v=performance.now()%800<400;apBot.forEach((b,i)=>{b.classList.toggle('luz',i<6?i==pag&&v:i<8||luzAp(APF[i-8][0]));if(i<7)b.classList.add('ver')})},100);
 $('apnom').onclick=()=>ponNombrando(!nombrando);$('apsal').onclick=()=>$('completa').onclick();$('appag').onclick=pideNombrePag;
 const celdas=[...Array(64)].map((_,c)=>{const b=document.createElement('button');
   b.onpointerdown=e=>{if(e.button!=0||nombrando)return;if(marcadas)return marcar(c+pag*64);b.setPointerCapture(e.pointerId);apretar(c)};b.onpointerup=b.onpointercancel=()=>levantar(c);
@@ -1963,7 +1964,7 @@ setInterval(()=>{verNoms();avanzar();tocaPremio();vigilaAuto();const t=performan
   if(bot)bot.flechas.forEach((n,k)=>{const v=(k?pag<paginas-1:pag>0)?bot.flon:0;if(previo[64+k]!==v){previo[64+k]=v;mandaMidi([bot.fl,n,v])}});
   if(bot?.fun)bot.fun.forEach((n,k)=>{const v=luzAp(['vol','pan','send','dev','arr','aba'][k])?bot.flon:0;if(previo[80+k]!==v){previo[80+k]=v;mandaMidi([bot.fl,n,v])}});
   // Los botones de la derecha: el de la página abierta parpadea en verde y los demás, apagados
-  if(bot){if(pagLuz!=pag){pagLuz=pag;pagDesde=t}bot.pags.forEach((n,k)=>{const v=k==pag&&(t-pagDesde)%800<400?bot.pon:0;if(previo[72+k]!==v){previo[72+k]=v;mandaMidi([bot.pf,n,v])}})}
+  if(bot){if(pagLuz!=pag){pagLuz=pag;pagDesde=t}bot.pags.forEach((n,k)=>{const v=k==7?bot.fun?bot.pon:bot.col.rojo:k==6||k==pag&&(t-pagDesde)%800<400?bot.pon:0;if(previo[72+k]!==v){previo[72+k]=v;mandaMidi([bot.pf,n,v])}})}
   const son=$('modo').value=='sonido',late=son?oido.bpm:$('modo').value=='fijo'||tapBpm;if(son){const x=!micro?'':oido.bpm?Math.round(oido.bpm)+' BPM':'Buscando…';if($('oidobpm').textContent!=x)$('oidobpm').textContent=x}[...$('pulso').children].forEach((e,i)=>e.classList.toggle('si',!!late&&((Math.floor(fase)%4)+4)%4==i));
 },50);
 // Los puertos de una botonera: si tiene varios, el que lleva los botones; si no se distingue, todos
@@ -1978,7 +1979,7 @@ function oyeMidi({data:[e,n,v]}){const tipo=e&0xf0,f=tipo==bot?.fl?bot.flechas.i
   if(f>=0){if(v)irPagina(pag+(f?1:-1));return}
   if(n===bot.negro&&(tipo==0x90||tipo==0x80)){if(tipo==0x90&&v)ponNegro(!negroGen);return}
   const u=bot.fun&&(tipo==0x90||tipo==0x80)?bot.fun.indexOf(n):-1;if(u>=0){if(tipo==0x90&&v)haceBot(['vol','pan','send','dev','arr','aba'][u]);return}
-  const q=tipo==bot.pf?bot.pags.indexOf(n):-1;if(q>=0){if(v){if(q<paginas)irPagina(q);else estado('Todavía no tienes página '+(q+1)+'.')}return}
+  const q=tipo==bot.pf?bot.pags.indexOf(n):-1;if(q>=0){if(v){if(q>5)haceBot(APM[q-6][0]);else if(q<paginas)irPagina(q);else estado('Todavía no tienes página '+(q+1)+'.')}return}
   if(tipo!=0x90&&tipo!=0x80)return;const c=bot.celda(n);if(c<0)return;
   if(tipo==0x90&&v){if(!hundidos.has(c)){hundidos.add(c);if(shows[c+pag*64])apretar(c,'m')}}else if(hundidos.delete(c))levantar(c,'m')}
 let turnoMidi=0;
@@ -2014,17 +2015,16 @@ $('audio').onclick=async()=>{if(micro){turnoAudio++;micro();micro=null;$('audio'
 let idOido='';
 async function abreEntrada(){const turno=++turnoAudio;
   try{const[f,id]=await abreFuente();if(turno!=turnoAudio){f.getTracks().forEach(x=>x.stop());return false}
-    micro?.();micro=null;const c=new AudioContext(),a=c.createAnalyser();entradaGuardada='';idOido=id;
+    micro?.();micro=null;const c=new AudioContext();entradaGuardada='';idOido=id;
     // Al abrir el programa, el navegador no deja oír hasta la primera pulsación
     const despierta=()=>{if(c.state=='suspended')c.resume();else if(c.state=='closed')document.removeEventListener('pointerdown',despierta,true)};document.addEventListener('pointerdown',despierta,true);document.addEventListener('keydown',despierta,true);
-    a.fftSize=1024;const entra=c.createMediaStreamSource(f);entra.connect(a);const b=new Uint8Array(512),a2=c.createAnalyser(),b2=new Uint8Array(512);let media=0,ult=0;a2.fftSize=1024;a2.smoothingTimeConstant=0;a2.minDecibels=-85;a2.maxDecibels=-10;oirReinicia();
+    const entra=c.createMediaStreamSource(f),a2=c.createAnalyser(),b2=new Uint8Array(512);a2.fftSize=1024;a2.smoothingTimeConstant=0;a2.minDecibels=-85;a2.maxDecibels=-10;oirReinicia();
     entra.connect(a2);
-    // Volumen de verdad (RMS) de los graves y del resto de la música, cada uno por su filtro
-    const filtro=(l,x)=>l.reduce((n,[type,frequency])=>{const q=new BiquadFilterNode(c,{type,frequency});n.connect(q);return q},x),oidor=l=>{const n=c.createAnalyser();n.fftSize=2048;filtro(l,entra).connect(n);return{n,x:new Float32Array(2048),cola:[]}},
-      graves=oidor([['highpass',30],['lowpass',105],['lowpass',105],['lowpass',150]]),resto=oidor([['highpass',180],['highpass',180]]);
-    const r=setInterval(()=>{a.getByteFrequencyData(b);a2.getByteFrequencyData(b2);if($('modo').value=='sonido')oirTrozo(b2,performance.now());const g=(b[1]+b[2]+b[3])/3,t=performance.now();nivelar(Math.max(0,Math.min(255,(rmsDb(graves,t)+82)/70*255)),t,b.slice(100,300).reduce((x,y)=>x+y,0)/200,rmsDb(resto,t));
-      if(g>media*1.32&&g>85&&t-ult>350){ult=t;ultimoGolpe=t}media=media*.95+g*.05},20);
-    micro=()=>{clearInterval(r);$('vu').style.width=0;zona='';candidata='';suave=0;ventana=[];firmeza=null;agudos=[];agudo=[];$('zona').textContent='Sin audio';f.getTracks().forEach(x=>x.stop());c.close()};$('audio').textContent='Dejar de escuchar';
+    // Volumen de verdad (RMS) de los graves, los medios y los agudos, cada uno por su filtro
+    const oidor=l=>{const n=c.createAnalyser();n.fftSize=2048;l.reduce((x,[type,frequency])=>{const q=new BiquadFilterNode(c,{type,frequency});x.connect(q);return q},entra).connect(n);return{n,x:new Float32Array(2048)}},
+      oidos=[[['highpass',30],['lowpass',105],['lowpass',105],['lowpass',150]],[['highpass',250],['highpass',250],['lowpass',4000]],[['highpass',5000],['highpass',5000]]].map(oidor);momento=escNueva();
+    const r=setInterval(()=>{a2.getByteFrequencyData(b2);const t=performance.now();if($('modo').value=='sonido')oirTrozo(b2,t);nivelar(t,...oidos.map(rmsDb))},20);
+    micro=()=>{clearInterval(r);zona='';momento=escNueva();leccion=null;manualHasta=0;$('zona').textContent='Sin audio';verMomento();f.getTracks().forEach(x=>x.stop());c.close()};$('audio').textContent='Dejar de escuchar';
     f.getAudioTracks()[0].onended=()=>estado('Se ha perdido la entrada de audio. Revisa el cable y elígela otra vez.');
     await llenaEntradas(id);if(id)grabar('entradanombre',$('entrada').selectedOptions[0].text);return true
   }catch(e){if(turno==turnoAudio){if(micro)$('entrada').value=idOido;estado(micro?'No se ha podido abrir esa entrada. Sigue la de antes.':'No se ha podido abrir la entrada de audio.')}return false}}
@@ -2040,45 +2040,97 @@ const VERDE='#22cc44';
 if(!leer('verdes',false)){Object.values(shows).forEach(x=>{if(/^(Energía|Auto|Fijo|Pulsado) \d+$/.test(x.nombre))x.color=VERDE});grabar('shows',shows);grabar('verdes',true)}
 $('color').onchange=()=>{if(shows[sel]){shows[sel].color=$('color').value;grabar('shows',shows)}};
 $('mediason').value=leer('mediason',5);$('mediason').oninput=()=>{grabar('mediason',Number($('mediason').value));verMedia()};
-let suave=0,zona='',candidata='',desdeZona=0,agudos=[],ultAgudo=0,manualHasta=0,inicioZona=0;
+let zona='',manualHasta=0,inicioZona=0;
 const NOMBRE_ZONA={d:'DROP / ENERGÍA',b:'BUILD UP / SUBIDÓN',p:'BAJÓN / PARADA'},ROLES={d:'Drop / Energía',p:'Bajón / Parada',b:'Build up / Subidón','':'Sin modo automático',m:'Manual (página entera)'};
-function ponerZona(z,t){zona=z;inicioZona=t;$('zona').textContent=NOMBRE_ZONA[z];cambiarZona()}
-let ventana=[],agudo=[],firmeza=null;
-// RMS de los últimos 400 ms, casi un golpe entero, en decibelios: el bombo no hace subir y bajar la barra
-function rmsDb(o,t){o.n.getFloatTimeDomainData(o.x);let e=0;for(const v of o.x)e+=v*v;o.cola.push([t,e/o.x.length]);while(o.cola[0][0]<t-400)o.cola.shift();return 10*Math.log10(o.cola.reduce((x,y)=>x+y[1],0)/o.cola.length+1e-12)}
-// En pleno drop, si callan los graves pero el resto sigue al mismo volumen, es un hueco de la canción y el nivel aguanta. Si baja todo, o dura más, baja
-function sinHuecos(g,t,v){const F=firmeza;if(!F||v===undefined||F.g<Number($('udrop').value)){firmeza={g,v,t,a:t};return g}
-  const dt=Math.min(.2,(t-F.a)/1000);F.a=t;if(g>=F.g-10){F.g+=(g-F.g)*Math.min(1,dt*(g>F.g?4:1));F.v+=(v-F.v)*Math.min(1,dt*.7);F.t=t;return g}
-  const baja=Math.max(0,F.v-v-2.5)*20,tarda=Math.max(0,(t-F.t)/1000-mediaSon()*.8)*400,n=F.g-baja-tarda;if(n>g)return n;if(tarda)firmeza={g,v,t,a:t};return g}
-function nivelar(g,t,a,v){
-  g=sinHuecos(g,t,v);
-  // La media de verdad de los últimos segundos: un pico corto apenas la mueve y un drop, que se mantiene, sí
-  ventana.push([t,g]);const des=t-mediaSon()*300;while(ventana.length>1&&ventana[0][0]<des)ventana.shift();suave=ventana.reduce((x,y)=>x+y[1],0)/ventana.length;agudo.push(a);$('vu').style.width=suave/2.55+'%';
-  if(t-ultAgudo>500){ultAgudo=t;agudos.push(agudo.reduce((x,y)=>x+y,0)/agudo.length);agudo=[];agudos=agudos.slice(-8)}
+function ponerZona(z,t){zona=z;inicioZona=t;$('zona').textContent=NOMBRE_ZONA[z];verMomento();cambiarZona()}
+// ---------- Escucha: qué parte de la canción suena ----------
+// Cada 20 ms llegan el volumen (RMS, en dB) de los graves, los medios y los agudos. Todo se compara con la propia canción, así que da igual el volumen de entrada
+const acota=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),aLin=d=>10**(d/20);
+const escNueva=()=>({f:[],c:[],med:[],pico:0,golpes:[],altos:[],ultK:-1e9,ultA:-1e9,ultC:-1e9,zona:'',cand:'',desde:0,entra:0});
+const escCuantil=(l,q)=>{const s=[...l].sort((a,b)=>a-b);return s[Math.min(s.length-1,Math.floor(s.length*q))]};
+function escPaso(E,t,g,m,a,bt=480){
+  E.f.push([t,aLin(g),aLin(m),aLin(a)]);while(E.f[0][0]<t-2500)E.f.shift();
+  const F=E.f,n=F.length,R=E.ref||{g:1e-9,m:1e-9,a:1e-9,k:1e-9};
+  // Golpe de bombo: el grave sube de golpe, y con la fuerza que tiene el bombo en esta canción
+  let mg=1e9,ma=1e9;for(let i=n-1;i>=0&&F[i][0]>t-140;i--){mg=Math.min(mg,F[i][1]);ma=Math.min(ma,F[i][3])}
+  const sg=F[n-1][1]-mg,sa=F[n-1][3]-ma;E.pk=Math.max((E.pk||0)*.9995,sg);E.pa=Math.max((E.pa||0)*.998,sa);
+  E.pk1=Math.max(E.pk1||0,sg);
+  if(sg>.4*Math.max(R.k,E.pk*.6)&&t-E.ultK>190){E.golpes.push(t);E.ultK=t}
+  if(sa>.3*E.pa&&t-E.ultA>55){E.altos.push(t);E.ultA=t}
+  while(E.golpes[0]<t-2600)E.golpes.shift();while(E.altos[0]<t-9000)E.altos.shift();
+  if(t-E.ultC<100)return null;E.ultC=t;
+  const rms=(k,ms)=>{let s=0,c=0;for(let i=n-1;i>=0&&F[i][0]>t-ms;i--){s+=F[i][k]**2;c++}return Math.sqrt(s/Math.max(1,c))+1e-7},db=x=>20*Math.log10(x);
+  // Lo más fuerte que ha sonado en el último minuto y medio
+  E.vez=(E.vez||0)+1;if(!E.ref||E.vez%5==0){E.c.push([t,rms(1,1800),rms(2,1800),rms(3,1800),E.pk1||0]);E.pk1=0;while(E.c[0][0]<t-90000)E.c.shift();const q=(k,x)=>escCuantil(E.c.map(z=>z[k]),x);E.ref={g:Math.max(q(1,.85),3e-4),m:Math.max(q(2,.85),3e-4),a:Math.max(q(3,.85),1e-4),k:q(4,.7)}}
+  E.med.push([t,db(rms(2,500)),db(rms(3,500))]);while(E.med[0][0]<t-8000)E.med.shift();
+  // Al irse o volver el bombo empieza otra parte: lo que crece se mide solo desde ahí
+  const r=E.ref,hay=rms(1,600)>r.g*.3&&t-E.ultK<3*bt;if(hay!=E.hay){E.hay=hay;E.corte=t}while(E.med.length&&E.med[0][0]<(E.corte||0)+300)E.med.shift();
+  const sube=k=>{const M=E.med;if(M.length<24)return 0;let sx=0,sy=0,xx=0,xy=0;for(const q of M){const x=(q[0]-t)/1000;sx+=x;sy+=q[k];xx+=x*x;xy+=x*q[k]}const N=M.length;return(N*xy-sx*sy)/(N*xx-sx*sx||1)};
+  const v={n:(t-E.ultK)/bt,k:acota(E.golpes.filter(x=>x>t-4*bt).length/4,0,2),k1:E.golpes.filter(x=>x>t-1.6*bt).length,g:db(rms(1,1200)/r.g),g1:db(rms(1,420)/r.g),e:db(rms(2,1200)/r.m),a:db(rms(3,1200)/r.a),sm:acota(sube(1),-3,3),sa:acota(sube(2),-3,3),
+    q:E.altos.filter(x=>x>t-1500).length/1.5,q0:E.altos.filter(x=>x<t-5000).length/4};
+  return v}
+// Cuánto se parece cada momento a lo que suena
+const escVector=v=>[acota(v.k,0,1.5)*2,acota(v.g,-24,3)/6,acota(v.e,-24,6)/6,acota(v.a,-24,12)/8,v.sa,v.sm*.7,acota(v.q,0,14)/5];
+function escPuntos(v,L=[],conB=true){
+  const kp=acota((v.k-.3)/.45),gp=v.n>8?Math.min(.3,acota((v.g+10)/7)):Math.max(acota((v.g+10)/7),v.k>.8?.75*acota((v.g+15)/5):0),en=acota((v.e+8)/6),va=acota((v.sa*.85+acota(v.sm,-1,1)*.35-.3)/.9),red=acota((v.q-7)/4)*.6+acota((v.q-v.q0-1.5)/5)*.4,s=conB?Math.max(va,red*.8):0;
+  const P={d:(.45*gp+.4*kp+.15*en)*(1-.4*s),b:s*(1-.35*gp*kp),p:(.55*(1-gp)+.35*(1-kp)+.1*(1-en))*(1-.55*s)};
+  // Lo que ha enseñado quien lo usa: cuanto más se parece a un momento que marcó, más pesa
+  if(!conB)L=L.filter(x=>x[0]!='b');
+  if(L.length){const x=escVector(v),w={d:0,b:0,p:0};let n=0;for(const[z,y]of L){let q=0;for(let i=0;i<7;i++)q+=(x[i]-y[i])**2;const k=Math.exp(-q/1.2);w[z]+=k;n+=k}if(n>.05){const f=Math.min(1,n/1.5);for(const z in P)P[z]+=(w[z]/n-1/(conB?3:2))*1.1*f}}
+  if(!conB)P.b=-1;
+  return P}
+function escDecide(E,v,t,bt=480,est=1,L=[],conB=true){
+  const P=escPuntos(v,L,conB);E.t0??=t;if(t-E.t0<2500)return'';
+  const z=E.zona;if(z=='b'&&!conB)P.p=-1;let c=P.d>=P.b&&P.d>=P.p?'d':P.b>P.p?'b':'p';
+  // Para salir de donde está hace falta una ventaja clara
+  if(z&&c!=z&&P[c]-P[z]<.1)c=z;
+  // Un subidón puesto a mano dura hasta que el bombo y los graves se van y vuelven, o si no se van, 16 compases
+  let sigue=false;if(z=='b'&&!conB){if(v.n>4.2||v.g<-12||v.n>2.2&&v.g<-4)E.hueco=true;sigue=!(E.hueco||t-E.entra>64*bt);if(sigue||P.d<.6)c='b'}
+  // El drop entra de golpe: vuelve el grave con el bombo
+  if(!sigue&&z!='d'&&v.g1>-3.5&&v.k1>=1&&v.e>-9&&c!='d'&&(z=='b'||v.g>-5))c='d';
+  if(c!=E.cand){E.cand=c;E.desde=t}
+  const dura=t-E.desde,golpes=!z?1:c=='d'?.8:z=='d'?(c=='b'&&v.k>.4?7:v.e<-5&&c=='p'?2:4)*est:c=='b'?2*est:5*est;
+  if(c!=z&&dura>=golpes*bt){E.hueco=false;E.zona=c;E.entra=t;return c}return''}
+let momento=escNueva(),leccion=null,vistoEsc=0;
+const rmsDb=o=>{o.n.getFloatTimeDomainData(o.x);let e=0;for(const v of o.x)e+=v*v;return 10*Math.log10(e/o.x.length+1e-12)};
+// Lo aprendido: solo medidas de cada momento, nunca el sonido
+const leeOido=()=>{const l=leer('oidomio',[]);return Array.isArray(l)?l.filter(x=>Array.isArray(x)&&'dp'.includes(x[0])&&x[0].length==1&&Array.isArray(x[1])&&x[1].length==7&&x[1].every(Number.isFinite)).slice(-120):[]};
+let oidoMio=leeOido();
+function nivelar(t,g,m,a){
+  const E=momento,bt=60000/(bpmAhora()||125),v=escPaso(E,t,g,m,a,bt);if(E.ultK==t)ultimoGolpe=t;if(!v)return;
+  if(t-vistoEsc>150){vistoEsc=t;verOido(v)}
+  // Aprende de los segundos que siguen a la pulsación
+  if(leccion&&t>leccion.t+900&&t-leccion.u>450){leccion.u=t;oidoMio.push([leccion.z,escVector(v).map(x=>Math.round(x*100)/100)]);const l=oidoMio.filter(x=>x[0]==leccion.z);if(l.length>60)oidoMio.splice(oidoMio.indexOf(l[0]),1);if(t>leccion.t+3600||++leccion.n>6){leccion=null;grabar('oidomio',oidoMio);verLecciones()}}
   if(t<manualHasta)return;
-  const med=x=>x.reduce((p,q)=>p+q,0)/x.length,fuerte=suave>=Number($('udrop').value);
-  // Build up: los agudos suben durante unos segundos y aún no han vuelto los graves
-  const subida=agudos.length==8?med(agudos.slice(-3))-med(agudos.slice(0,3)):0,sube=subida>Number($('usube').value);
-  $('vusube').style.width=Math.max(0,Math.min(100,subida/.6))+'%';
-  let z=fuerte?'d':sube?'b':suave<Number($('ubajo').value)?'p':zona;
-  if(zona=='b'&&!fuerte&&t-inicioZona<16000)z='b';
-  if(z!=candidata){candidata=z;desdeZona=t}
-  if(z&&z!=zona&&t-desdeZona>(z=='d'?300:1500))ponerZona(z,t);
-}
+  const z=escDecide(E,v,t,bt,mediaSon()/5,oidoMio,false);if(z)ponerZona(z,t)}
+// Lo que pulsa quien lo usa manda, y el programa lo recuerda
+function diMomento(z,callado){const t=performance.now();let nuevo=false;
+  if(micro&&$('modo').value=='sonido'){
+    if(zona!=z){nuevo=z!='b';leccion=nuevo?{z,t,u:0,n:0}:null}
+    momento.zona=momento.cand=z;momento.desde=momento.entra=t;momento.hueco=false;momento.t0??=t;manualHasta=z=='b'?0:t+16*60000/(bpmAhora()||125);
+    zona=z;inicioZona=t;$('zona').textContent=NOMBRE_ZONA[z];verMomento()}
+  if(callado)return estado('Subidón puesto hasta que vuelva el drop.');
+  const i=cambiarZona(true,z,true);if(i!=null)estado(({d:'Drop',b:'Subidón',p:'Bajón'})[z]+': '+(shows[i].nombre||'botón '+(i+1))+'.'+(nuevo?' Apuntado para la próxima.':''))}
+const verMomento=()=>document.querySelectorAll('.momentos button').forEach(b=>b.setAttribute('aria-pressed',!!micro&&b.dataset.z==zona));
+const verLecciones=()=>{const n=oidoMio.length;$('aprendido').textContent=n?'Ha aprendido de ti: '+['d','p'].map(z=>(z=='d'?'drop ':'bajón ')+Math.ceil(oidoMio.filter(x=>x[0]==z).length/7)).join(' · ')+'.':'Todavía no le has enseñado nada.';$('olvida').disabled=!n};
+function verOido(v){if(pantalla!='ajustes')return;const x=v?[v.k,(v.g+20)/20,(v.e+15)/16]:[0,0,0];['ok','og','oe'].forEach((k,i)=>$(k).style.width=100*acota(x[i])+'%')}
+document.querySelectorAll('.momentos button').forEach(b=>b.onclick=()=>diMomento(b.dataset.z));
+$('olvida').onclick=async()=>{if(!await preguntar('¿Olvidar todo lo que ha aprendido de ti?'))return;oidoMio=[];grabar('oidomio',[]);verLecciones();estado('Olvidado. Vuelve a escuchar como al principio.')};verLecciones();
 const delGrupo=(i,rol)=>grupos.some(g=>g.rol==rol&&(g.pg||0)==i>>6&&(i%64>>3)+1>=g.a&&(i%64>>3)+1<=g.b);
 // El momento de un show es el que se eligió al crearlo; si no lo tiene, el de sus filas
 const esDeMomento=(i,z)=>'dpb'.includes(shows[i].mom||'-')?shows[i].mom==z:delGrupo(i,z);
 let ultimosAuto=[],pagAuto=null,finAuto=false;
 // Pone otro show del momento que suena. Si ya hay uno de ese momento, lo deja terminar, salvo que haya acabado sus pasos
-function cambiarZona(acabado){
-  if(!$('auto').checked||!zona)return;
-  const enMarchaA=Object.keys(activos).map(Number).filter(k=>activos[k].tipo=='A'),vale=enMarchaA.some(k=>shows[k]&&esDeMomento(k,zona));
+// «mano»: lo pide quien lo usa con DROP, SUBIDÓN o BAJÓN; siempre entra otro show al azar de ese momento
+function cambiarZona(acabado,z=zona,mano=false){
+  if(!mano&&!$('auto').checked||!z)return;
+  const enMarchaA=Object.keys(activos).map(Number).filter(k=>activos[k].tipo=='A'),vale=enMarchaA.some(k=>shows[k]&&esDeMomento(k,z));
   if(!acabado&&vale)return;
-  const posibles=Object.keys(shows).map(Number).filter(i=>shows[i].tipo=='A'&&!activos[i]&&!manualDe(i>>6)&&esDeMomento(i,zona));
-  if(!posibles.length){if(!vale)estado('No hay shows automáticos de '+ROLES[zona]+'.');return}
+  const posibles=Object.keys(shows).map(Number).filter(i=>shows[i].tipo=='A'&&!activos[i]&&!manualDe(i>>6)&&esDeMomento(i,z));
+  if(!posibles.length){if(!vale)estado('No hay shows automáticos de '+ROLES[z]+'.');else if(mano)estado('Solo tienes un show automático de '+ROLES[z]+', y ya suena.');return}
   // Al azar, sin volver a los últimos mientras queden otros
   ultimosAuto=ultimosAuto.filter(i=>shows[i]);const libres=posibles.filter(i=>!ultimosAuto.slice(-Math.floor(posibles.length/2)).includes(i)),l=libres.length?libres:posibles,i=l[Math.floor(Math.random()*l.length)];
-  ultimosAuto.push(i);ultimosAuto=ultimosAuto.slice(-40);delete posiciones[i];pulsar(i);if(zona=='b')activos[i].build=performance.now();pagAuto=i>>6}
+  ultimosAuto.push(i);ultimosAuto=ultimosAuto.slice(-40);delete posiciones[i];pulsar(i);if(z=='b')activos[i].build=performance.now();pagAuto=i>>6;return i}
 // Mira si el show automático ha completado sus pasos, y lleva la botonera a su página cuando no se está haciendo otra cosa en ella
 function vigilaAuto(){
   if(!$('auto').checked){finAuto=false;pagAuto=null;return}
@@ -2117,8 +2169,6 @@ function editorGrupos(){
 }
 $('masgrupo').onclick=()=>{if(grupos.filter(g=>(g.pg||0)==pag).length>=8)return estado('Ya tienes 8 grupos, uno por fila.');grupos.push({n:'Nuevo grupo',a:1,b:1,rol:'',...(pag&&{pg:pag})});grabar('grupos',grupos);editorGrupos();pintarGrupos()};
 ajustaPaginas();verListas();
-const marcas=()=>{['bajo','drop'].forEach(x=>$('m'+x).style.left=$('u'+x).value/2.55+'%');$('msube').style.left=$('usube').value/.6+'%'};
-['ubajo','udrop','usube'].forEach(id=>{$(id).value=leer(id,$(id).value);$(id).oninput=()=>{grabar(id,Number($(id).value));marcas()}});marcas();
 $('auto').onchange=()=>cambiarZona();
 // Permite el modo automático solo con sonido y rota de show cada 32 golpes
 setInterval(()=>{const listo=!!micro&&$('modo').value=='sonido';$('auto').disabled=!listo;if(!listo)$('auto').checked=false;
@@ -2127,7 +2177,7 @@ async function enviar(p){let s;try{s=p.writable.getWriter();while(puerto===p){aw
   catch(e){puerto=null;ensayo=null;apagar();estado('Se ha perdido el cable. Vuelve a conectarlo.');try{s.releaseLock();await p.close()}catch(_){}}}
 $('con').onclick=async()=>{if(puerto)return;try{const p=await navigator.serial.requestPort({filters:[{usbVendorId:0x0403}]});await p.open({baudRate:250000,dataBits:8,stopBits:2,parity:'none'});olvidarSimulados();puerto=p;enviar(p);estado('Cable conectado.')}catch(e){estado('No se ha podido conectar. Cierra FreeStyler y las otras páginas.')}};
 // Copia de seguridad: shows, cabina, sala, grupos, ajustes y pruebas de luminarias
-const AJUSTES=['ubajo','udrop','usube','mediason','colorv','colorsel','humomano','fadlado'],esObjeto=v=>!!v&&typeof v=='object'&&!Array.isArray(v);
+const AJUSTES=['oidomio','mediason','colorv','colorsel','humomano','fadlado'],esObjeto=v=>!!v&&typeof v=='object'&&!Array.isArray(v);
 const crearCopia=()=>({formato:'programa-dmx',version:1,fecha:new Date().toISOString(),shows,paginas,nombresPag,nombresFijos,nombresBot,lineas,sinRot,reparto,cabina,sala,grupos,lum,equipo,recompensas:recs.map(({mal,...x})=>x),humoValor:potsDe(L.map(d=>d.id)),humoTiempos:Object.fromEntries(L.filter(d=>d.humo).map(d=>[d.id,tiempoHumo(d.id)])),ajustes:{orden,faders:calco(faders),vermedidas:$('vermedidas').checked,...Object.fromEntries(AJUSTES.map(k=>[k,leer(k,null)]).filter(([,v])=>v!==null))}});
 const sonShows=v=>esObjeto(v)&&Object.entries(v).every(([k,x])=>/^\d+$/.test(k)&&k<64*TOPEPAG&&esObjeto(x)&&'tipo'in x);
 const sonObjetos=v=>Array.isArray(v)&&v.every(o=>esObjeto(o)&&typeof o.n=='string'&&['x','y','z','w','h','d'].every(k=>Number.isFinite(o[k])));
@@ -2146,7 +2196,7 @@ async function cargarCopia(v){
   cabina=v.cabina;cabina.forEach(migrar);elegido=-1;grabar('cabina2',cabina);
   sala={...SALA,...v.sala};grabar('sala',sala);['w','d','h'].forEach(k=>$('s'+k).value=sala[k]);verAcabado();
   grupos=v.grupos;arreglaManual();grabar('grupos',grupos);nombresPag=limpiaNombres(v.nombresPag);grabar('nombrespag',nombresPag);nombresFijos=limpiaFijos(v.nombresFijos);grabar('nombresfijos',nombresFijos);nombresBot=limpiaBot(v.nombresBot);grabar('nombresbot',nombresBot);lineas=limpiaLineas(v.lineas);grabar('lineas',lineas);sinRot=limpiaRot(v.sinRot);grabar('sinrot',sinRot);if(esObjeto(v.reparto)){reparto=limpiaReparto(v.reparto);grabar('reparto',reparto);ponReparto()}setTimeout(colocaFad);firmaRot='';ajustaPaginas(v.paginas);
-  const a=esObjeto(v.ajustes)?v.ajustes:{};AJUSTES.forEach(k=>{if(k in a){if($(k))$(k).value=a[k];grabar(k,k=='fadlado'?a[k]===true:a[k])}});marcas();verMedia();if(esObjeto(a.faders)){FAD0.forEach((d,i)=>{const n=a.faders.n?.[i];faders.v[i]=valeFad(a.faders.v?.[i],i);faders.n[i]=typeof n=='string'?n.slice(0,14):''});grabar('faders',faders);verFaders()}
+  const a=esObjeto(v.ajustes)?v.ajustes:{};AJUSTES.forEach(k=>{if(k in a){if($(k))$(k).value=a[k];grabar(k,k=='fadlado'?a[k]===true:a[k])}});oidoMio=leeOido();verLecciones();verMedia();if(esObjeto(a.faders)){FAD0.forEach((d,i)=>{const n=a.faders.n?.[i];faders.v[i]=valeFad(a.faders.v?.[i],i);faders.n[i]=typeof n=='string'?n.slice(0,14):''});grabar('faders',faders);verFaders()}
   if(/^[PFA]{3}$/.test(a.orden)&&new Set(a.orden).size==3){orden=a.orden;grabar('orden',orden);[...orden].forEach((x,i)=>$('p'+i).value=x)}
   if('vermedidas'in a){$('vermedidas').checked=!!a.vermedidas;grabar('vermedidas',!!a.vermedidas)}
   // Las pruebas de luminarias solo se recuperan si este navegador no tiene ninguna
@@ -3223,7 +3273,7 @@ function ir(p){cerrarPrueba();$('ajhumo').hidden=!L.some(d=>d.humo);ponNombrando
   document.querySelectorAll('#menu [data-ir]').forEach(b=>b.dataset.ir==p?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
   // La misma cabina se ve en Directo y en su sección
   if(p=='directo'||p=='cabina')$('hueco-'+p).append($('marco3d'));if(p=='directo'){elegido=-1;encima=-1;panel()}
-  if(p=='ajustes')$('hueco-medidor').append($('medidor'));else $('zona').parentNode.after($('medidor'));
+  if(p=='ajustes')verOido();
   if(p=='luminarias')verLuminarias();if(p=='twitch')verTw();if(p=='shows')verResumen();$('panelviejo').hidden=!hayViejos()}
 document.querySelectorAll('#menu [data-ir]').forEach(b=>b.onclick=()=>ir(b.dataset.ir));
 function ficha(caja,k,tipo='ficha'){const hoja=tipo=='sub'?'subhoja':'hoja';caja.querySelectorAll(`[data-${tipo}]`).forEach(b=>b.setAttribute('aria-selected',b.dataset[tipo]==k));caja.querySelectorAll(`[data-${hoja}]`).forEach(h=>h.hidden=h.dataset[hoja]!=k)}
@@ -3325,7 +3375,7 @@ function encajar(){document.documentElement.style.setProperty('--z',Math.min(1,i
 addEventListener('resize',encajar);encajar();
 
 // ---------- Lo que está sonando y el estado de las conexiones ----------
-function verMedia(){$('mediasonn').textContent='Media de '+(mediaSon()*.3).toFixed(1).replace('.',',')+' segundos'}verMedia();
+function verMedia(){const m=mediaSon();$('mediasonn').textContent='Cambia de momento '+(m<3?'muy rápido':m<5?'rápido':m==5?'a velocidad normal':m<8?'con calma':'con mucha calma')}verMedia();
 let claveSuena=null,vias={};
 let firmaSuena='';
 function ajustaSuena(){
@@ -3780,7 +3830,7 @@ const MANUAL=[
  {n:'Blackout',ve:['Crear un show',()=>{ir('shows');abrirCrear()}],q:'Apagar luces a propósito. Todo vuelve como estaba al terminar.',p:['El botón «Blackout» de «Directo», o SHIFT en tu botonera, lo apaga todo. Se pone rojo y parpadea. Otra vez, y vuelve.','«Botón de blackout»: lo apaga todo. Puede ser fijo, o durar mientras lo aprietas.','«En un show pulsado»: al crearlo, pulsa «Elegir blackout» y marca qué se apaga mientras lo mantienes.','Puedes marcar todo lo demás, todos los automáticos, todos los fijos o solo los botones que quieras.','Para cambiarlo después: «Directo», «Seleccionar», marca el show y pulsa «Editar».'],c:'Si no marcas nada, el pulsado se suma a lo que esté sonando.'},
  {n:'Humo',humo:1,ve:['Máquinas de humo',()=>{ir('shows');ficha($('p-shows'),'humo')}],q:'El humo solo sale con los shows de humo. Los demás usan esas máquinas solo como luz.',p:['En «Máquinas de humo», pon la potencia, cada cuántos minutos dispara y cuántos segundos dura.','En «Crear shows», elige «Show de humo» y pon su potencia. Si es fijo, también cada cuántos minutos dispara.','«Fijo» dispara solo cada varios minutos, y sus luces se encienden solo mientras sale el humo. Su botón cuenta lo que falta. Con varias máquinas, salen a la vez. «Pulsado», mientras mantienes el botón.'],c:'Empieza con poca potencia y ve subiendo. En «Ajustes», «Reproducción», eliges si echar humo con un pulsado reinicia la cuenta del fijo.'},
  {n:'Cabina 3D',id:'cabina',ir:'cabina',ve:['Ir a la cabina',()=>ir('cabina')],q:'Es un dibujo de tu sala para ver los shows sin encender nada. No es obligatorio.',p:['En «Sala», pon las medidas en centímetros.','En «Objetos», elige en la lista tus luces y tus muebles para añadirlos.','Pincha un objeto y arrástralo a su sitio. En «Girar» lo orientas.','Lanza un show en «Directo» y míralo en la cabina.'],c:'Cuanto más se parezca a tu sala, mejor sabrá el programa adónde apuntan las cabezas móviles.'},
- {n:'Botonera MIDI',id:'midi',ve:['Conectar la botonera',()=>$('midi').onclick()],q:'Los botones de tu botonera hacen lo mismo que los de la pantalla. Es opcional: también puedes usar el ratón.',p:['Enchúfala al ordenador por USB.','Pulsa «Botonera MIDI», arriba, y da permiso si te lo pide.','Cada botón lanza el show que está en su mismo sitio.','«◀», «▶» y los 8 botones de la derecha cambian de página. «VOLUME» enseña u oculta los faders, «PAN» la cabina 3D, «SEND» la botonera a pantalla completa, «DEVICE» para todo, «▲» marca los BPM y «▼» pone el automático con sonido.'],c:'«Solo botonera», en «Directo», la dibuja entera, como la de verdad. Ahí puedes nombrar los botones, poner líneas y mover los faders. Se sale con «Ver los menús» o Esc.'},
+ {n:'Botonera MIDI',id:'midi',ve:['Conectar la botonera',()=>$('midi').onclick()],q:'Los botones de tu botonera hacen lo mismo que los de la pantalla. Es opcional: también puedes usar el ratón.',p:['Enchúfala al ordenador por USB.','Pulsa «Botonera MIDI», arriba, y da permiso si te lo pide.','Cada botón lanza el show que está en su mismo sitio.','«◀», «▶» y los 6 primeros de la derecha cambian de página; DROP y BAJÓN lanzan un show. «VOLUME» enseña u oculta los faders, «PAN» la cabina 3D, «SEND» la botonera a pantalla completa, «DEVICE» para todo, «▲» marca los BPM y «▼» pone el automático con sonido.'],c:'«Solo botonera», en «Directo», la dibuja entera, como la de verdad. Ahí puedes nombrar los botones, poner líneas y mover los faders. Se sale con «Ver los menús» o Esc.'},
  {n:'IA (opcional)',id:'ia',ve:['Ir a la IA',()=>{ir('ajustes');ficha($('p-ajustes'),'ia')}],q:'Entiende mejor lo que escribes al crear shows. Es gratis y sin ella también funciona todo.',p:['Entra en «Ajustes», «IA». El programa busca Ollama, que es la IA que usa.','Si no lo tienes, sigue los pasos que salen en esa pantalla para instalarlo.','Al crear un show, escribe con tus palabras lo que quieres.'],c:'Lo que escribes no sale de tu ordenador.'},
  {n:'Twitch (opcional)',id:'twitch',ir:'twitch',ve:['Ir a Twitch',()=>ir('twitch')],q:'Quien ve tu directo gasta sus puntos del canal y pone un show de luces.',p:['En «Twitch», «Canal», conecta el canal. El código lo acepta la cuenta dueña del canal.','Pulsa «+ Crear recompensas» y pincha los shows que quieras ofrecer.','Al empezar el directo, pulsa «Enseñar mis recompensas». Se ocultan las del otro DJ.','Al terminar, pulsa «Ocultar mis recompensas».'],c:'El show canjeado manda sobre los demás hasta que acaba su tiempo. «Saltar» lo corta y devuelve los puntos. Ninguna recompensa echa humo.'},
  {n:'Si algo falla',ve:['Guardar una copia',()=>{ir('ajustes');ficha($('p-ajustes'),'copias')}],q:'Casi siempre es una de estas cuatro cosas.',p:['No se enciende nada: mira que «Cable conectado» esté en verde que las luces tengan corriente y que el fader 1 no esté bajado.','Se enciende otra luz: revisa que la dirección del aparato sea la misma que en el programa.','Una luz hace cosas raras: entra en «Luminarias» y repite sus pruebas.','No sigue la música: usa «Tap» o cambia la entrada en «Ajustes», «Sonido».'],c:'Guarda de vez en cuando una copia en «Ajustes», «Copias». Con ella lo recuperas todo.'}];
@@ -4135,7 +4185,7 @@ $('sugok').onclick=async()=>{const l=listaSug(),t=$('sugtexto').value,b=$('sugok
 $('sugatras').onclick=()=>{const q=cambiosHechos.pop();if(!q)return;q.forEach(([i,s])=>ponShow(i,s));if(!marcadas){irPagina(q[0][0]>>6);$('sugnum').value=q[0][0]+1}verSugerir();$('sugdice').append(crear('b','Deshecho. '),q.length>1?'Los '+q.length+' shows vuelven a estar como antes.':'El show del '+lugarDe(q[0][0])+' vuelve a estar como antes.')};
 // ---------- Actualizaciones ----------
 // SITIO: carpeta pública con versiones.json y los archivos de cada versión. Solo se lee; no se envía ningún dato
-const VERSION=54,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
+const VERSION=55,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
 let novedades=null;
 const textoCorto=(t,n)=>typeof t=='string'?t.slice(0,n):'';
 // versiones.json: [{"v":11,"fecha":"5-1-2027","archivo":"pulse-dmx-v11.html","sha256":"…","bytes":123,"mejoras":["…"]}]
@@ -4173,7 +4223,7 @@ async function buscarVersion(aMano){
   b.disabled=false}
 $('buscaver').onclick=()=>novedades?.length?verNovedades():buscarVersion(true);
 // Lo que trae esta versión
-const MEJORAS=["El volumen del sonido se mide por RMS: la barra ya no cae en pleno drop si los graves callan un momento y el volumen sigue igual.", "«Cambiar de show solo» aguanta el drop en esos huecos, y sigue viendo los bajones de verdad."];
+const MEJORAS=["«Cambiar de show solo» reconoce drop y bajón por el bombo, los graves y la energía. Ya no hay umbrales que ajustar.", "Botones DROP y BAJÓN: lanzan al momento un show al azar de ese tipo, corrigen al programa si se equivoca y así aprende de ti.", "En la botonera son los 2 últimos redondos de la derecha. A las páginas 7 a 10 se llega con ◀ y ▶.", "El SUBIDÓN lo pones tú, con su botón o lanzando un show de subidón, y dura hasta que vuelve el drop.", "Da igual el volumen de entrada: compara cada parte con la propia canción.", "En Ajustes, Sonido, ves en directo qué oye."];
 $('vertit').textContent='Tienes la versión '+VERSION;$('vermej').replaceChildren(...MEJORAS.map(m=>crear('li',m)));$('pubmej').value=MEJORAS.join('\n');
 // ---------- Publicar: solo en el .exe y solo en el PC que tiene la clave de GitHub ----------
 // La clave la guarda Windows cifrada y esta página no puede leerla. Sin clave no se enseña nada: para ponerla la primera vez, 5 clics en el número de versión

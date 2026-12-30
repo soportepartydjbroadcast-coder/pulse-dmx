@@ -15,7 +15,11 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 54 (30-12-2026)
+## Pulse DMX by DJ Miho · Versión 55 (30-12-2026)
 
-- El volumen del sonido se mide por RMS: la barra ya no cae en pleno drop si los graves callan un momento y el volumen sigue igual.
-- «Cambiar de show solo» aguanta el drop en esos huecos, y sigue viendo los bajones de verdad.
+- «Cambiar de show solo» reconoce drop y bajón por el bombo, los graves y la energía. Ya no hay umbrales que ajustar.
+- Botones DROP y BAJÓN: lanzan al momento un show al azar de ese tipo, corrigen al programa si se equivoca y así aprende de ti.
+- En la botonera son los 2 últimos redondos de la derecha. A las páginas 7 a 10 se llega con ◀ y ▶.
+- El SUBIDÓN lo pones tú, con su botón o lanzando un show de subidón, y dura hasta que vuelve el drop.
+- Da igual el volumen de entrada: compara cada parte con la propia canción.
+- En Ajustes, Sonido, ves en directo qué oye.
