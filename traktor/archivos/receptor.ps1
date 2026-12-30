@@ -25,7 +25,7 @@ while ($h.IsListening) {
       $l = New-Object IO.StreamReader($c.Request.InputStream, [Text.Encoding]::UTF8); $cuerpo = $l.ReadToEnd()
       Contesta $c 204 $null $null
       $total++; $ms = $cr.ElapsedMilliseconds
-      $p = $ruta.Trim('/').Split('/'); $quien = if ($p.Count -gt 1) { $p[1] } else { '' }
+      $p = $ruta.Trim('/').Split('/'); $quien = if ($p.Count -gt 1) { $p[1] } else { 'maestro' }
       $datos = $cuerpo | ConvertFrom-Json
       $caja = switch ($p[0]) { 'deckLoaded' { $decks } 'updateDeck' { $decks } 'updateChannel' { $canales } 'updateMasterClock' { $reloj } default { $null } }
       if ($null -eq $caja) { continue }

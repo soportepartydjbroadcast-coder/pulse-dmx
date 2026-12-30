@@ -26,7 +26,7 @@ try{
   try{Invoke-WebRequest "$u/updateDeck/B" -Method Post -UseBasicParsing -Body '{roto'|Out-Null}catch{}
   $e=[Text.Encoding]::UTF8.GetString((New-Object Net.WebClient).DownloadData("$u/estado"))|ConvertFrom-Json
   $e|ConvertTo-Json -Depth 5
-  if($e.decks.A.title -ne 'CANCIÓN ñ' -or -not $e.decks.A.hayArchivo -or $e.decks.A.elapsedTime -ne 50 -or $e.reloj.''.deck -ne 'A'){Falla 'estado'}
+  if($e.decks.A.title -ne 'CANCIÓN ñ' -or -not $e.decks.A.hayArchivo -or $e.decks.A.elapsedTime -ne 50 -or $e.reloj.maestro.deck -ne 'A'){Falla 'estado'}
   if((Invoke-WebRequest $u -UseBasicParsing).Content -notmatch 'PRUEBA DE TRAKTOR'){Falla 'pagina'}
   'BIEN recibe'
 }finally{Stop-Process -Id $r.Id -Force}
