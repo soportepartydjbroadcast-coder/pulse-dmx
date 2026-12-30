@@ -1,5 +1,22 @@
 [
  {
+  "v": 53,
+  "fecha": "30-12-2026",
+  "archivo": "pulse-dmx-v53.html",
+  "sha256": "95459400177fdde576c8cd71ba9beddd3e140c2fdc85eae1cb061c65d0a1ba24",
+  "bytes": 18093628,
+  "mejoras": [
+   "El Domin8r II se ve en el 3D como el de verdad: 8 luces, cada una roja, verde o azul, sin mezclas.",
+   "Entrada de audio: al elegir otra se cambia al momento. Antes se seguía oyendo la anterior, por ejemplo el micro del portátil.",
+   "La cabeza móvil sin gobos enseña en el 3D sus combinaciones de dos colores, y los shows las usan más.",
+   "Una P sobre la luminaria avisa en la cabina de que hace un programa propio: ahí sus colores pueden no ser los del 3D.",
+   "La barra LED sin secciones usa menos sus programas propios, y solo los de un color que lleve el show.",
+   "Ningún show usa el modo sonido de las luminarias.",
+   "Al apagar «Auto con sonido», el ritmo pasa a BPM fijo con los BPM que llevaba.",
+   "Tus shows se corrigen solos: no hay que volver a crearlos."
+  ]
+ },
+ {
   "v": 52,
   "fecha": "30-12-2026",
   "archivo": "pulse-dmx-v52.html",

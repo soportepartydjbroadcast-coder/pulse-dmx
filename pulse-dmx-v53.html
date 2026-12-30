@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 52</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 53</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e6007e'/%3E%3Cpath d='M4 17h6l3-9 5 17 4-11 2 3h4' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--f:#111114;--p1:#19191e;--p2:#222228;--p3:#2d2d35;--p4:#3b3b45;--linea:#34343d;--t:#f1f1f5;--t2:#a9a9b5;--m:#e6007e;--m2:#ff4fa8;--ok:#2ecc71;--av:#ffc933;--no:#ff3b47;--r:10px;--barra:72px;--menu:104px;--z:1}
@@ -200,7 +200,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <button data-ir="luminarias"><svg viewBox="0 0 32 32"><path d="M9 4h14M16 4v4M10 8h12v9a6 6 0 0 1-12 0zM16 26v3M8 24l-2 3M24 24l2 3"/></svg>Luminarias</button>
 <button data-ir="twitch"><svg viewBox="0 0 32 32"><path d="M6 4h21v14l-6 6h-5l-4 4v-4H6zM14 10v6M21 10v6"/></svg>Twitch</button>
 <button id="abremanual" title="CÓMO SE USA CADA PARTE DEL PROGRAMA"><svg viewBox="0 0 32 32"><path d="M16 8c-3-3-7-3-12-3v20c5 0 9 0 12 3 3-3 7-3 12-3V5c-5 0-9 0-12 3zM16 8v20"/></svg>Manual</button>
-<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 52<br>30-12-2026</p></nav>
+<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 53<br>30-12-2026</p></nav>
 <main>
 <section id="p-directo"><div id="caja"><div id="paginas"><div id="pagizq"><button id="pagmas" title="CREAR UNA PÁGINA NUEVA DE LA BOTONERA">Crear página</button><button id="ordfijos" title="PONER JUNTOS LOS SHOWS FIJOS QUE USAN LAS MISMAS LUCES">Ordenar fijos</button></div><div id="pagcen"><button id="pagtit" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA"></button><div id="pagnav"><button id="pagant" title="PÁGINA ANTERIOR" aria-label="PÁGINA ANTERIOR">◀</button><div id="pagtabs" class="segmento" role="group" aria-label="PÁGINAS DE LA BOTONERA"></div><button id="pagsig" title="PÁGINA SIGUIENTE" aria-label="PÁGINA SIGUIENTE">▶</button><button id="pagnom" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA" aria-label="CAMBIAR EL NOMBRE DE ESTA PÁGINA">✎</button></div></div><div id="pagder"><button id="pagmenos" title="ELIMINAR LA PÁGINA QUE ESTÁS VIENDO">Eliminar página</button><button id="negrog" aria-pressed="false" title="LO APAGA TODO. OTRA VEZ, Y VUELVE LO QUE SONABA">Blackout</button></div></div><div id="aptit"><div class="apizq"><button id="apnom">Editar nombres</button><button id="aplin" aria-pressed="false">Poner líneas</button></div><button id="appag" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA"><b></b><span></span></button><div id="apsalen"><button id="fadmueve"></button><button id="apsal">Ver los menús</button></div></div><div id="rejilla"></div><div id="apder" role="group" aria-label="PÁGINAS"></div><div id="apfun" role="group" aria-label="FUNCIONES"></div>
 <div id="pie"><div id="acciones" class="fila"><button id="elegir">Seleccionar</button><button id="ponnom">Editar nombres</button><button id="ponlin" aria-pressed="false">Poner líneas</button><button id="sugabre" aria-pressed="false">Sugerir cambio</button><button id="vercab" aria-pressed="true">Ocultar cabina</button><button id="completa">⛶ Solo botonera</button><button id="verfad" aria-pressed="false">Fader</button></div>
@@ -466,7 +466,9 @@ const fuerteHumo=s=>s?.pots||s?.potencia?Math.max(0,...susMaquinas(s).filter(d=>
 function fijarPots(){let hay=false;Object.values(shows).forEach(s=>{const m=susMaquinas(s).filter(d=>s.pots?.[d.id]==null);if(m.length){s.pots={...s.pots,...Object.fromEntries(m.map(d=>[d.id,potDe(s,d)]))};hay=true}});if(hay)grabar('shows',shows)}
 // El canal del humo solo lleva lo que ha pedido un show de humo: ninguna luz puede moverlo
 const soloChorro=t=>{L.forEach(d=>{if(d.humo){const c=canalHumo(d);t[c]=t.humo?.[c]||0}});return t};
-const buenas=d=>confirmadas[d.id]??=d.t.filter(x=>{const q=lum[d.id]?.r||{},v=q[x[0]+': '+x[1]];return v===true||v===undefined&&!!x[3]&&q[x[3]]===true});
+const deSonido=x=>x[0]=='Sonido'||/sonido|sound|m[uú]sic|\bmic\b|\bvoz\b|\bvoice\b/i.test(x[1]);
+// Las que oyen por su cuenta no entran nunca en los shows
+const buenas=d=>confirmadas[d.id]??=d.t.filter(x=>{if(deSonido(x))return false;const q=lum[d.id]?.r||{},v=q[x[0]+': '+x[1]];return v===true||v===undefined&&!!x[3]&&q[x[3]]===true});
 const azar=(...n)=>{let h=2166136261;for(const c of n.join())h=Math.imul(h^c.charCodeAt(0),16777619);h^=h>>>15;h=Math.imul(h,2246822507);return((h^h>>>13)>>>0)/4294967296};
 const uno=(a,...n)=>a[Math.floor(azar(...n)*a.length)];
 const CAB={mh:[1,2],gob:[1,2],ml1:[1,3],ml2:[1,3]};
@@ -589,7 +591,7 @@ const FIGDE={d:['golpes','rafaga','dos','dobles','compas','subida'],p:['degradad
 const esBarraFig=id=>{const d=luz(id);return!!d&&(mod(id)=='amz'||d.tipo=='barra'&&!d.secc&&!!CANALES[id])},soloBarra=ids=>!!ids?.length&&ids.every(esBarraFig);
 const progsDe=id=>{const d=luz(id),v=d&&mod(id)=='amz'?buenas(d).filter(x=>x[0]=='Programas').map(x=>x[1]):[];return PROGB.filter(k=>v.includes(k))},figsDe=id=>[...Object.keys(FIGB),...progsDe(id)];
 // Los programas propios llevan sus colores: solo entran si el show los deja libres o si el degradado es de uno de los suyos
-function progsLibres(sh,id){const P=sh.plan||{},l=progsDe(id);if(libreColor(sh)&&!P.tonos&&!P.gama&&!P.base&&!P.veto?.length)return l;const c=(P.tonos?.[0]?.length?P.tonos[0]:libreColor(sh)?[]:sh.colores||[]);return c.length?l.filter(k=>c.includes(k.slice(10))):[]}
+function progsLibres(sh,id){const P=sh.plan||{},l=progsDe(id);const c=P.tonos?.[0]?.length?P.tonos[0]:libreColor(sh)?ruedaDe(sh):sh.colores||[];return c.length?l.filter(k=>c.includes(k.slice(10))):[]}
 function figuraDe(sh,id,strobo,texto){
   const P=sh.plan||{},M=sh.mom||'n',pg=sh.pos||0,frase=Math.floor(pg/((P.cambios==2?8:P.cambios===0?32:16)*(M=='p'?2:1)));
   const mano=(sh.figb||[]).filter(k=>figsDe(id).includes(k));if(mano.length)return M=='b'&&strobo?null:mano[frase%mano.length];
@@ -598,7 +600,7 @@ function figuraDe(sh,id,strobo,texto){
   let l=(FIGDE[M]||FIGDE.n).filter(k=>!(calma&&/^(rafaga|dos)$/.test(k)));if(liso)l=['degradado','olas','bajada','color'];else if(pulso)l=['golpes','compas','dobles'];else if(/\b(fundid|degrad)/.test(texto))l=[...new Set([...l,'degradado','olas'])];
   l=[...l].sort((a,b)=>azar(sh.s,'fig',a)-azar(sh.s,'fig',b)).slice(0,3);
   const pr=M=='b'||M=='k'||pulso?[]:progsLibres(sh,id).filter(k=>!(liso||M=='p')||k[0]=='d');if(pr.length)l.splice(Math.floor(azar(sh.s,'figp')*(l.length+1)),0,'*');
-  const k=l[frase%l.length];return k=='*'?enOrden(pr,sh.s,Math.floor(frase/l.length)):k}
+  const vez=Math.floor(frase/l.length),k=l[(frase+(l[frase%l.length]=='*'&&vez%2?1:0))%l.length];return k=='*'?enOrden(pr,sh.s,vez>>1):k}
 // Devuelve [posición en la paleta, fuerza]. flash: el destello que ya usan los strobos, con su mismo tope de velocidad
 function pasoFigura(k,sh,flash){
   const pg=sh.pos||0,v=pg/sh.paso,n=Math.floor(v),x=v-n,cae=(q,z)=>Math.exp(-q*z);
@@ -772,9 +774,11 @@ function pintarLuz(trama,sh){
       // Ruedas de color y luces sin mezcla: el color confirmado más parecido
       const cols=ok.filter(x=>/^(Colores$|Sección|Luces)/.test(x[0])&&!/strob|programa|autom/i.test(x[1])),m=efecto=='fundido'?color(Math.floor(pos)):color(pos),nombre=nombresQ&&PM.length==nombresQ.length?nombresQ[PM.indexOf(m)]:PM==PMs?paleta[PM.indexOf(m)]:'';
       if(cols.length&&!(nombre=='blanco'&&CAB[id])){const w=receta(m,[1,2,3,0,0,0]),c=cols.map(x=>[x,NOMBRE_RGB(x[1])]).filter(x=>x[1]).map(([x,q])=>[x,(q[0]-w[1])**2+(q[1]-w[2])**2+(q[2]-w[3])**2]).sort((a,b)=>a[1]-b[1])[0];if(c)poner(c[0][2])}
-      if((m0=='gob'||m0=='mh')&&(!sh.colores?.length||sh.auto)&&!P.gama&&!P.base&&(Q?Q.doble:PM==PMs&&!G&&bloque%4==2)){const dobles=ok.filter(x=>x[0]=='Colores'&&x[1].includes('+')&&!(P.veto?.includes('blanco')&&/blanco/.test(x[1])));if(dobles.length)poner(uno(dobles,sh.s,Q?Q.c:paso>>1)[2])}
+      if((m0=='gob'||m0=='mh')&&(!sh.colores?.length||sh.auto)&&!P.gama&&!P.base&&(Q?Q.doble||m0=='mh'&&Q.c%4==3:PM==PMs&&(G?m0=='mh'&&G.frase%4==2:bloque%4==2))){const dobles=ok.filter(x=>x[0]=='Colores'&&x[1].includes('+')&&!(P.veto?.includes('blanco')&&/blanco/.test(x[1])));if(dobles.length)poner(uno(dobles,sh.s,Q?Q.c:paso>>1)[2])}
       if(/^(par|amz|ml)/.test(m0)&&!cols.length){const alt=ok.filter(x=>/^(Colores fijos|Programas)$/.test(x[0])&&paleta.some(w=>pide(x,w)));if(alt.length)poner(uno(alt,sh.s,turno,g)[2])}
     }
+    // Con los colores ya elegidos, las posiciones de dos colores que sean de los suyos
+    if(m0=='mh'&&!calma&&!strobo&&!(!sh.colores?.length||sh.auto)&&(Q?Q.c%4==3:(G?G.frase:bloque)%4==2)){const suyos=new Set((nombresQ||paleta).flatMap(c=>{const k=c=='blanco'?'blanco':masCerca(ok,MEZCLA[c]||MEZCLA.blanco)?.[1].toLowerCase();return k=='azul'?['azul','azul claro']:k=='azul claro'?['azul claro','azul']:[k]})),dos=ok.filter(x=>x[0]=='Colores'&&x[1].includes('+')&&x[1].toLowerCase().split('+').every(k=>suyos.has(k)));if(dos.length)poner(uno(dos,sh.s,Q?Q.c:paso>>3)[2])}
     if(m0=='gob'&&si('Intensidad: Media intensidad'))poner({6:Math.round(255*fuerza)});if(m0=='mh'&&(calma||Q))poner({3:Math.round(255*fuerza)});
     // Luminaria propia sin mezcla de colores: la fuerza se lleva con su canal de intensidad
     if(d.canales&&!mezclaTodo&&si('Intensidad: Media intensidad'))d.canales.forEach(c=>{if(c.r=='dimmer')poner({[c.i]:Math.round(d.base[c.i]*fuerza*(STROBO[id]?1:golpeLuz))})});
@@ -782,7 +786,7 @@ function pintarLuz(trama,sh){
     // Gobos: cada dibujo se queda un rato para que se vea; una escena de cada cuatro va sin gobo y, en los drops, otra vibra
     const conGobo=CAB[id]?ok.filter(x=>x[0]=='Gobos'&&/^Gobo /.test(x[1])):[];
     if(P.sinGobos&&CAB[id]);else if(conGobo.length){const vibra=ok.filter(x=>x[0]=='Gobos'&&/^Vibración/.test(x[1])),l=M=='d'&&numGob%6==5&&vibra.length?vibra:conGobo;poner(soloGobo(d,enOrden(l,sh.s,numGob)[2]))}
-    else if(dibujos.length)poner(uno(dibujos,sh.s,Math.floor(paso/4),g)[2]);
+    else if(dibujos.length)poner(uno(m0=='dom'?muestrasDe(ok,dibujos,color(Math.floor(pos)),PM,libreColor(sh),vivos&&Math.floor(tiempo/8)%4<2,azar(sh.s,'dom',Math.floor(paso/8))):dibujos,sh.s,Math.floor(paso/4),g)[2]);
     if(m0=='dom'&&!sh.quieto&&!vivos)for(let i=0;i<8;i++)if(si('Espejos: Espejo '+(i+1)+': posición'))poner({[7+i]:Math.round(64+58*Math.sin((pg+(sh.av||0))/(M=='p'?16:8)*TAU-(bloque%4?i:Math.abs(i-3.5)*2)*.7))});
     if(m0=='dom'&&!sh.quieto&&vivos)ok.filter(x=>x[0]=='Espejos'&&/autom/.test(x[1])).forEach(x=>poner(x[2]));
     if(strobo&&!figB&&STROBO[id]&&!(rapidez&&d.humo)&&si(STROBO[id][0])){const L=rapidez=='lento'&&SLENTO[id];poner(L&&si(L[0])?L[1]:STROBO[id][1])}
@@ -792,6 +796,13 @@ function pintarLuz(trama,sh){
   });
   if(!seco&&M!='k'&&sh.familias&&!sh.humoFijo&&!SOLOHUMO.test(texto))aguantar(trama,sh,idsDe(sh)||[],ids,conStrobo);
 }
+// Domin8r II: muestras fijas según el color que toca. Las mezcladas, solo con los colores libres; los patrones móviles llevan los suyos y salen menos
+const letraDom=c=>!c||c[3]&&!c[0]&&!c[1]&&!c[2]?'*':c[5]>c[0]&&c[5]>c[2]?'B':'RGB'[[0,1,2].sort((a,b)=>c[b]-c[a])[0]];
+const MUESDOM={R:[2],G:[3,4],B:[5],GB:[8,9,10],'*':[1,6,7,11,12,13,14,15,16]};
+function muestrasDe(ok,dibujos,c,PM,libre,vive,x){
+  const l=[...new Set(PM.map(letraDom))].sort().reverse().join(''),fijas=ok.filter(q=>q[0]=='Patrones fijos'),viva=dibujos.filter(q=>q[0]=='Patrones móviles');
+  if(vive&&viva.length&&(l.length>1||l=='*'))return viva;
+  const k=letraDom(c)=='*'||libre&&l.length>1&&x<.4?(l=='GB'?'GB':'*'):letraDom(c),z=fijas.filter(q=>MUESDOM[k].includes(Number(q[1].match(/\d+$/)?.[0])));return z.length?z:fijas.length?fijas:dibujos}
 const mezclaTodo0=(id,si)=>!!CANALES[id]&&LUCES6.slice(0,3).every(c=>si('Colores: Color '+c));
 const TONOS={rojo:[255,0,0],verde:[0,255,0],azul:[0,0,255],amarillo:[255,220,0],naranja:[255,110,0],'azul claro':[70,180,255],rosa:[255,40,150],blanco:[255,255,255],'ámbar':[255,130,0],UV:[80,0,255]};
 const NOMBRE_RGB=n=>{const k=n.replace(/^Color /,'');return TONOS[k]||TONOS[k.toLowerCase()]};
@@ -1310,7 +1321,7 @@ function haceBot(k){
 // Automático con sonido: abre la entrada de audio si hace falta y empieza a cambiar de show solo; otra vez lo quita y deja sonando el show que haya
 let abreAudio=false;
 async function autoSonido(){
-  if($('auto').checked){$('auto').checked=false;return estado('Automático con sonido, apagado.')}
+  if($('auto').checked){$('auto').checked=false;const b=Math.round(bpmAhora());if(b>=40&&b<=220)$('bpm').value=b;$('modo').value='fijo';await $('modo').onchange();return estado('Automático con sonido, apagado. Ritmo: BPM fijo, '+$('bpm').value+'.')}
   if(abreAudio)return;abreAudio=true;
   try{const antes=$('modo').value;if(antes!='sonido'){$('modo').value='sonido';await $('modo').onchange()}else if(!micro)await $('audio').onclick();
     if(!micro){if(antes!='sonido'){$('modo').value=antes;$('modo').onchange()}return estado('No se puede poner el automático: no se ha podido abrir la entrada de audio.')}
@@ -1986,8 +1997,24 @@ $('pulso').onclick=()=>alinear(true);
 let toques=[];$('tap').onclick=()=>{const t=performance.now();if(t-toques.at(-1)>2000)toques=[];toques.push(t);toques=toques.slice(-9);alinear();
   if(toques.length>1){tapBpm=Math.round(60000*(toques.length-1)/(t-toques[0]));$('tapinfo').textContent=tapBpm+' BPM aprendidos'}};
 let micro;
-$('audio').onclick=async()=>{if(micro){micro();micro=null;$('audio').textContent='Escuchar audio';return}
-  try{const id=$('entrada').value||entradaGuardada,f=await navigator.mediaDevices.getUserMedia({audio:{deviceId:id?entradaGuardada?{ideal:id}:{exact:id}:undefined,echoCancellation:false,noiseSuppression:false,autoGainControl:false}}),c=new AudioContext(),a=c.createAnalyser();entradaGuardada='';
+// Las entradas de audio del ordenador, sin las dos repetidas que añade el navegador
+async function llenaEntradas(id){const ds=(await navigator.mediaDevices.enumerateDevices()).filter(x=>x.kind=='audioinput'&&x.label),pd=ds.find(x=>x.deviceId=='default')?.label.replace(/^[^-]*- /,''),l=ds.filter(x=>x.deviceId&&!/^(default|communications)$/.test(x.deviceId));
+  if(l.length)$('entrada').replaceChildren(new Option('Entrada por defecto'+(pd?' ('+pd+')':''),''),...l.map(x=>new Option(x.label,x.deviceId,false,x.deviceId==id)));return l}
+// Abre justo la elegida. Si Windows le ha cambiado el código, la busca por su nombre; si no está, avisa y usa la de por defecto
+async function abreFuente(){const pide=id=>navigator.mediaDevices.getUserMedia({audio:{deviceId:id?{exact:id}:undefined,echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+  const id=$('entrada').value||entradaGuardada;if(!id)return[await pide(''),''];
+  try{return[await pide(id),id]}catch(e){if(!/NotFound|Overconstrained/.test(e.name))throw e}
+  const n=leer('entradanombre',''),f=await pide(''),q=n&&(await llenaEntradas('')).find(x=>x.label==n);
+  if(q)try{const g=await pide(q.deviceId);f.getTracks().forEach(x=>x.stop());return[g,q.deviceId]}catch(e){}
+  estado('No encuentro la entrada'+(n?' «'+n+'»':' que elegiste')+'. Se oye la de por defecto.');return[f,'']}
+let turnoAudio=0;
+$('entrada').onchange=async()=>{const e=$('entrada'),n=e.value?e.selectedOptions[0].text:'';entradaGuardada='';grabar('entradanombre',n);if(!micro)return estado('Entrada elegida: '+(n||'la de por defecto')+'.');if(await abreEntrada())estado('Se oye: '+e.selectedOptions[0].text+'.')};
+navigator.mediaDevices?.addEventListener?.('devicechange',()=>llenaEntradas($('entrada').value||entradaGuardada).catch(()=>{}));
+$('audio').onclick=async()=>{if(micro){turnoAudio++;micro();micro=null;$('audio').textContent='Escuchar audio';return}return abreEntrada()};
+let idOido='';
+async function abreEntrada(){const turno=++turnoAudio;
+  try{const[f,id]=await abreFuente();if(turno!=turnoAudio){f.getTracks().forEach(x=>x.stop());return false}
+    micro?.();micro=null;const c=new AudioContext(),a=c.createAnalyser();entradaGuardada='';idOido=id;
     // Al abrir el programa, el navegador no deja oír hasta la primera pulsación
     const despierta=()=>{if(c.state=='suspended')c.resume();else if(c.state=='closed')document.removeEventListener('pointerdown',despierta,true)};document.addEventListener('pointerdown',despierta,true);document.addEventListener('keydown',despierta,true);
     a.fftSize=1024;const entra=c.createMediaStreamSource(f);entra.connect(a);const b=new Uint8Array(512),a2=c.createAnalyser(),b2=new Uint8Array(512);let media=0,ult=0;a2.fftSize=1024;a2.smoothingTimeConstant=0;a2.minDecibels=-85;a2.maxDecibels=-10;oirReinicia();
@@ -1995,8 +2022,9 @@ $('audio').onclick=async()=>{if(micro){micro();micro=null;$('audio').textContent
     const r=setInterval(()=>{a.getByteFrequencyData(b);a2.getByteFrequencyData(b2);if($('modo').value=='sonido')oirTrozo(b2,performance.now());const g=(b[1]+b[2]+b[3])/3,t=performance.now();nivelar(g,t,b.slice(100,300).reduce((x,y)=>x+y,0)/200);
       if(g>media*1.32&&g>85&&t-ult>350){ult=t;ultimoGolpe=t}media=media*.95+g*.05},20);
     micro=()=>{clearInterval(r);$('vu').style.width=0;zona='';candidata='';suave=0;ventana=[];agudos=[];agudo=[];$('zona').textContent='Sin audio';f.getTracks().forEach(x=>x.stop());c.close()};$('audio').textContent='Dejar de escuchar';
-    const ds=await navigator.mediaDevices.enumerateDevices();$('entrada').replaceChildren(new Option('Entrada por defecto',''),...ds.filter(x=>x.kind=='audioinput').map(x=>new Option(x.label,x.deviceId,false,x.deviceId==id)))
-  }catch(e){estado('No se ha podido abrir la entrada de audio.')}};
+    f.getAudioTracks()[0].onended=()=>estado('Se ha perdido la entrada de audio. Revisa el cable y elígela otra vez.');
+    await llenaEntradas(id);if(id)grabar('entradanombre',$('entrada').selectedOptions[0].text);return true
+  }catch(e){if(turno==turnoAudio){if(micro)$('entrada').value=idOido;estado(micro?'No se ha podido abrir esa entrada. Sigue la de antes.':'No se ha podido abrir la entrada de audio.')}return false}}
 let entradaGuardada='';
 const NOMBRES={P:'Pulsado',F:'Fijo',A:'Automático'};
 let orden=leer('orden','PFA');
@@ -2412,6 +2440,11 @@ const rgb=(r,g,b)=>[r,g,b],RUEDA=[[255,255,255],[255,30,30],[30,255,60],[40,80,2
 const DOBLES={mh:[[1,0],[1,2],[8,10],[6,4],[4,5],[5,3],[3,7]],gob:[[6,7],[5,6],[4,5],[3,4],[2,3],[1,2]]};
 RUEDA[8]=[110,40,255];RUEDA[10]=[150,255,120];
 function colorRueda(id,x){const i=Math.floor(x/10),q=DOBLES[id][i-8];return q?q.map(k=>RUEDA[k]):[RUEDA[i>7?1+Math.floor(performance.now()/500)%7:i]]}
+// La rueda gira: durante un momento se ven a la vez el color que se va y el que llega
+const ruedas=new WeakMap(),giraRueda=(o,l)=>{const k=l.join('|'),a=performance.now();let g=ruedas.get(o);if(!g)ruedas.set(o,g={k,l,de:null,t:0});if(g.k!=k){g.de=g.l;g.k=k;g.l=l;g.t=a}return g.de&&a-g.t<260&&l.length==1&&g.de.length==1?[g.de[0],l[0]]:l};
+// Funciones que cada luminaria hace por su cuenta: en la cabina salen con una P
+const PROGRAMA={amz:v=>v(6)>5,par1:v=>v(1)>10,mh:v=>v(5)>149,gob:v=>v(3)>139||v(4)>127||v(8)>59,ml1:v=>v(12)>7||v(14)>9,las1:v=>v(1)>49&&v(1)<150||v(1)>199,dm:v=>v(1)>63&&v(1)<192,ns:v=>v(1)>127,lcd:v=>[1,2,3,4,5,6,7,8].some(k=>v(k*6)>0),dom:v=>v(5)>127||v(16)>127,ibz:v=>v(2)>9},vistoP=new WeakMap();
+const conPrograma=(o,a)=>{const t=performance.now();if(a.prog&&a.haces.length)vistoP.set(o,t);return t-(vistoP.get(o)??-1e9)<400};
 const destella=v=>v&&Math.floor(performance.now()/(160-v*.5))%2;
 // ---------- Luminarias: cuerpo según las fotos y manuales, con la salida de luz en su sitio ----------
 // Sin girar, la luz sale hacia delante (z negativa); las cabezas cuelgan de su base y el humo de la Ibiza sale hacia abajo.
@@ -2441,6 +2474,7 @@ const NEGRO='#1d1d21',GRIS='#34343a',LENTE='#6f8296',TAU=Math.PI*2;
 const hex=c=>'#'+c.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('');
 const brillo=c=>c&&Math.max(...c)>8;
 // Color de un LED o lente: apagado se ve gris azulado para reconocer por dónde sale la luz
+const PURODOM={R:[255,20,20],G:[20,255,40],B:[30,60,255],'-':null},DIBDOM=['RGBRGBRG','RRRRRRRR','GGGGGGGG','GGGGGGGG','BBBBBBBB','BGRBGRBG','RRGGBBRG','GBGBGBGB','BGBGBGBG','GGBBGGBB','GRBGRBGR','RGGBBRRG','BRRGGBBR','RBGGBRRB','RRRGGBBB','GBRRBGGR'],muestra=(n,i,gira)=>PURODOM[DIBDOM[n&15][(i+(gira||0))%8]];
 const led=c=>brillo(c)?hex(c.map(v=>v*.75+64)):LENTE;
 // Las cabezas giran a velocidad real, sin saltos
 const giros=new WeakMap();
@@ -2481,14 +2515,14 @@ function aparato(o,t){
     caja(0,-.17,0,1,.66,1,NEGRO);caja(0,.33,.3,1,.34,.4,'#0a0a0c');caja(0,.485,0,1,.03,1,NEGRO);caja(-.49,.33,0,.02,.34,1,NEGRO);caja(.49,.33,0,.02,.34,1,NEGRO);
     textos.push(['DOMIN8R II',0,-.08,-.505,30,'#e8e8e8']);for(let i=0;i<8;i++)cara('c',(i-3.5)*.036,-.33,-.505,.026,.094,.02,'#e8e8e8');
     [-.33,.33].forEach(x=>{for(let i=0;i<8;i++)cara('r',x+(i-3.5)*.016,-.17,-.505,.007,.16,.01,'#050507')});
-    const on=v(1)>127&&!destella(v(2)),n=Math.floor((v(5)>127?v(4):v(3))/16)+(v(5)>127?Math.floor(ahora*(1+v(6)/40)):0);
-    for(let i=0;i<8;i++){const q=v(7+i),g=(q>127?Math.sin(ahora*(1+v(15)/50)+i*.8)*28:(q/127-.5)*56)*Math.PI/180,x=(i-3.5)*.118,c=on?tr?tr.c:RUEDA[1+(n+(n>7?i:0))%7]:[0,0,0];
+    const on=v(1)>127&&!destella(v(2)),movil=v(5)>127,n=Math.floor((movil?v(4):v(3))/16),paso8=movil?Math.floor(ahora*(1+v(6)/40)):0;
+    for(let i=0;i<8;i++){const q=v(7+i),g=(q>127?Math.sin(ahora*(1+v(15)/50)+i*.8)*28:(q/127-.5)*56)*Math.PI/180,x=(i-3.5)*.118,c=(on?tr?tr.c:movil?muestra([0,5,6,10,11,13,14,15][n%8],i,paso8+(n>>3)):muestra(n,i):null)||[0,0,0];
       partes.push({o:{x:0,y:0,z:0,...punto3(c0,m,[x*o.w,.33*o.h,-.12*o.d])},m:por(m,rotar('x',-g*90/Math.PI)),n:Z,p:[['r',0,0,0,.07,.27,.04,GRIS],['r',0,0,-.03,.06,.24,.03,on?led(c):'#b9c4cc']]});
       haz([x,.33,-.16],[(i-3.5)*.07,-Math.sin(g),-Math.cos(g)],c,3,1.6)}
   }else if(k0=='mh'||k0=='gob'||k0[0]=='m'){
     const esLed=k0[0]=='m'&&k0!='mh';let c,g,rueda=[];
     if(esLed){const k=v(6)<8?0:v(6)<135?v(6)/134:1,w=v(10);c=destella(v(6)>134&&v(6)<240?v(6)-60:0)?[0,0,0]:mezcla(Math.min(255,v(7)+w+v(11)),Math.min(255,v(8)+w+v(11)*.6),Math.min(255,v(9)+w),k);g=giroCabeza(o,v(1),v(3))}
-    else if(k0=='mh'){rueda=colorRueda('mh',v(5)).map(q=>destella(v(4))?[0,0,0]:mezcla(...q,v(3)/255));c=rueda[0];g=giroCabeza(o,v(1),v(2))}
+    else if(k0=='mh'){rueda=(v(5)<150?giraRueda(o,colorRueda('mh',v(5))):colorRueda('mh',v(5))).map(q=>destella(v(4))?[0,0,0]:mezcla(...q,v(3)/255));c=rueda[0];g=giroCabeza(o,v(1),v(2))}
     else{const no=v(6)<10||destella(v(5)>9&&v(5)<250?v(5):0);rueda=colorRueda('gob',v(3)).map(q=>no?[0,0,0]:mezcla(...q,v(6)/255));c=rueda[0];g=giroCabeza(o,v(1),v(2))}
     // Sin señal, la cabeza cuelga recta
     if(!v(1)&&!v(esLed?3:2)&&!brillo(c)){g.p=0;g.t=0}
@@ -2499,8 +2533,8 @@ function aparato(o,t){
     if(esLed){const p=[['c',0,-.04,0,.72,.5,.72,NEGRO],['c',0,.23,0,.56,.06,.56,GRIS],['c',0,-.29,0,.78,.05,.78,GRIS],['c',0,-.318,0,.68,.01,.68,'#08080a']];
       [.1,.02,-.06].forEach(y=>p.push(['c',0,y,0,.76,.02,.76,GRIS]));p.push(['c',0,-.33,0,.17,.02,.17,led(c)]);for(let i=0;i<6;i++)p.push(['c',Math.cos(i*TAU/6)*.23,-.33,Math.sin(i*TAU/6)*.23,.18,.02,.18,led(c)]);
       partes.push({o:{...pivote},m:mt,n:Y,p});const gp=tr&&goboPropio(d,t);haz([0,-.34,0],[0,-1,0],c,gp?5:11,gp?11:5,mt,[pivote.x,pivote.y,pivote.z],gp)}
-    else{partes.push({o:{...pivote},m:mt,n:Y,p:[['r',0,.03,0,.68,.36,.62,NEGRO],['r',0,.22,0,.5,.05,.46,GRIS],['c',0,-.19,0,.56,.1,.56,GRIS],['c',0,-.27,0,.4,.1,.4,NEGRO],['c',0,-.33,0,.42,.03,.42,GRIS],['c',0,-.35,0,.34,.02,.34,led(c)]]});
-      rueda.forEach((q,i)=>{const l=rueda.length>1?i?1:-1:0;const gb=k0=='gob'?{...goboDe(v(4)),lado:l}:null;haz(gb?.n?[0,-.36,0]:[l*.07,-.36,0],gb?.n?[0,-1,0]:[l*.035,-1,0],q,l?3:5,gb?11:l?2:3,mt,[pivote.x,pivote.y,pivote.z],gb)})}
+    else{partes.push({o:{...pivote},m:mt,n:Y,p:[['r',0,.03,0,.68,.36,.62,NEGRO],['r',0,.22,0,.5,.05,.46,GRIS],['c',0,-.19,0,.56,.1,.56,GRIS],['c',0,-.27,0,.4,.1,.4,NEGRO],['c',0,-.33,0,.42,.03,.42,GRIS],['c',0,-.35,0,.34,.02,.34,led(c)],...(rueda.length>1?rueda.map((q,i)=>['r',i?.075:-.075,-.363,0,.145,.012,.26,led(q)]):[])]});
+      rueda.forEach((q,i)=>{const l=rueda.length>1?i?1:-1:0;const gb=k0=='gob'?{...goboDe(v(4)),lado:l}:null;haz(gb?.n?[0,-.36,0]:[l*.09,-.36,0],gb?.n?[0,-1,0]:[l*.05,-1,0],q,l?3:5,gb?11:l?2:3,mt,[pivote.x,pivote.y,pivote.z],gb)})}
   }else if(k0=='rage'){
     // Cuerpo alto delante, base retrasada, depósito blanco detrás, asa y estribo
     const c=destella(v(6))?[0,0,0]:mezcla(v(3),v(4),v(5),v(2)/255);
@@ -2555,7 +2589,7 @@ function aparato(o,t){
         if(nodos.length){nodos.forEach(([dir,c])=>haces.push({p:origen,dir,c,g:.7,g2:.12}));return}
         const paso=Math.max(1,Math.floor(n/(las?4:7)));for(let i=0;i<n;i+=paso)haces.push({p:origen,dir:dirs[i],c:cs[i],g:.7,g2:.12})})});
   }
-  return{partes,haces,figuras,textos:tr?[]:textos,humo};
+  return{partes,haces,figuras,textos:tr?[]:textos,humo,prog:d?tr?d.canales.some(c=>c.r=='funcion'&&t[d.dir+c.i-1]>0):!!PROGRAMA[k0]?.(v):false};
 }
 // ---------- Figuras de láser: trazos de puntos entre -1 y 1 ----------
 const giroP=(a,k=1)=>[Math.cos(a)*k,Math.sin(a)*k],arco=(n,f)=>[...Array(n+1)].map((_,i)=>f(i/n)),lados=q=>q.slice(1).flatMap((b,i)=>arco(6,u=>[q[i][0]+(b[0]-q[i][0])*u,q[i][1]+(b[1]-q[i][1])*u]).slice(i?1:0));
@@ -3021,6 +3055,8 @@ function dibujar(){
   cx.globalCompositeOperation='lighter';vivos.forEach((a,o)=>{if(!G)luces(a);echarHumo(o,a,t)});
   dibujarHumo();
   etiquetas=[];
+  // Con una P: la luminaria hace ahora un programa propio y sus colores pueden no ser los del 3D
+  vivos.forEach((a,o)=>{if(!conPrograma(o,a)||fueraDeVista.has(o))return;const p=proy(o.x,o.y,o.z),y=Math.max(13,proy(o.x,o.y+ocupa(o)[1]/2,o.z)[1]-13);cx.globalCompositeOperation='source-over';cx.fillStyle='#e6007e';cx.beginPath();cx.arc(p[0],y,11,0,TAU);cx.fill();cx.fillStyle='#ffffff';cx.font='bold 15px Bahnschrift, sans-serif';cx.textAlign='center';cx.fillText('P',p[0],y+5.5);cx.globalCompositeOperation='lighter'});
   if($('vermedidas').checked){
     cx.globalCompositeOperation='source-over';cx.font='12px Bahnschrift, sans-serif';cx.textAlign='center';const puestas=[];
     cabina.forEach((o,i)=>{if(fueraDeVista.has(o))return;
@@ -4089,7 +4125,7 @@ $('sugok').onclick=async()=>{const l=listaSug(),t=$('sugtexto').value,b=$('sugok
 $('sugatras').onclick=()=>{const q=cambiosHechos.pop();if(!q)return;q.forEach(([i,s])=>ponShow(i,s));if(!marcadas){irPagina(q[0][0]>>6);$('sugnum').value=q[0][0]+1}verSugerir();$('sugdice').append(crear('b','Deshecho. '),q.length>1?'Los '+q.length+' shows vuelven a estar como antes.':'El show del '+lugarDe(q[0][0])+' vuelve a estar como antes.')};
 // ---------- Actualizaciones ----------
 // SITIO: carpeta pública con versiones.json y los archivos de cada versión. Solo se lee; no se envía ningún dato
-const VERSION=52,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
+const VERSION=53,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
 let novedades=null;
 const textoCorto=(t,n)=>typeof t=='string'?t.slice(0,n):'';
 // versiones.json: [{"v":11,"fecha":"5-1-2027","archivo":"pulse-dmx-v11.html","sha256":"…","bytes":123,"mejoras":["…"]}]
@@ -4127,7 +4163,7 @@ async function buscarVersion(aMano){
   b.disabled=false}
 $('buscaver').onclick=()=>novedades?.length?verNovedades():buscarVersion(true);
 // Lo que trae esta versión
-const MEJORAS=["Al pinchar una línea sale siempre «Eliminar esta línea». Al poner líneas, las que ya tienes siguen a la vista para poder cambiarlas o eliminarlas.", "Con los faders debajo de la cabina, la cabina va arriba del todo y los faders llegan hasta abajo.", "Barra entre la cabina y los faders: arrástrala para dar más altura a una o a otros. Con doble clic vuelve a su sitio."];
+const MEJORAS=["El Domin8r II se ve en el 3D como el de verdad: 8 luces, cada una roja, verde o azul, sin mezclas.", "Entrada de audio: al elegir otra se cambia al momento. Antes se seguía oyendo la anterior, por ejemplo el micro del portátil.", "La cabeza móvil sin gobos enseña en el 3D sus combinaciones de dos colores, y los shows las usan más.", "Una P sobre la luminaria avisa en la cabina de que hace un programa propio: ahí sus colores pueden no ser los del 3D.", "La barra LED sin secciones usa menos sus programas propios, y solo los de un color que lleve el show.", "Ningún show usa el modo sonido de las luminarias.", "Al apagar «Auto con sonido», el ritmo pasa a BPM fijo con los BPM que llevaba.", "Tus shows se corrigen solos: no hay que volver a crearlos."];
 $('vertit').textContent='Tienes la versión '+VERSION;$('vermej').replaceChildren(...MEJORAS.map(m=>crear('li',m)));$('pubmej').value=MEJORAS.join('\n');
 // ---------- Publicar: solo en el .exe y solo en el PC que tiene la clave de GitHub ----------
 // La clave la guarda Windows cifrada y esta página no puede leerla. Sin clave no se enseña nada: para ponerla la primera vez, 5 clics en el número de versión
@@ -4339,7 +4375,7 @@ const comoEsta=()=>({modo:$('modo').value,bpm:Number($('bpm').value)||125,golpes
   if(esPlano(g)||esObjeto(g)){const pon=(id,v)=>{if([...$(id).options].some(o=>o.value===v))$(id).value=v};
     if(g.bpm>=40&&g.bpm<=220)$('bpm').value=g.bpm;if(g.golpe1||g.golpes!='2')pon('cada',g.golpes);verCada();pon('inicio',g.inicio);if(typeof g.bucle=='boolean')$('bucle').checked=g.bucle;
     if(g.tap>=20&&g.tap<=400){tapBpm=g.tap;$('tapinfo').textContent=tapBpm+' BPM aprendidos'}
-    if(typeof g.entrada=='string')entradaGuardada=g.entrada;if(g.modo!='fijo'){pon('modo',g.modo);$('modo').onchange()}}
+    if(typeof g.entrada=='string'){entradaGuardada=g.entrada;navigator.mediaDevices&&llenaEntradas(g.entrada).catch(()=>{})}if(g.modo!='fijo'){pon('modo',g.modo);$('modo').onchange()}}
   if(g?.pag>0)irPagina(g.pag);
   ir('directo');
   let antes='',antesCam='';const guardaEstado=()=>{const a=comoEsta();if(!a.entrada&&entradaGuardada)a.entrada=entradaGuardada;const x=JSON.stringify(a);if(x!=antes){antes=x;grabar('comoestaba',a)}const c={giro,incl,zoom,despX,despY},y=JSON.stringify(c);if(y!=antesCam){antesCam=y;grabar('camara',c)}};
