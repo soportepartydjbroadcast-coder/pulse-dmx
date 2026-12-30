@@ -13,7 +13,8 @@ foreach($crlf in $false,$true){
   "BIEN poner y quitar, crlf=$crlf"
 }
 $y.Substring(0,500)
-if((powershell -NoProfile -ExecutionPolicy Bypass -File "$k\archivos\traktor.ps1" -Csi C:\nada -SinPreguntas; $LASTEXITCODE)[-1] -ne 1){Falla 'carpeta inexistente'}
+powershell -NoProfile -ExecutionPolicy Bypass -File "$k\archivos\traktor.ps1" -Csi C:\nada -SinPreguntas
+if($LASTEXITCODE -ne 1){Falla 'carpeta inexistente'}
 $r=Start-Process powershell -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$k\archivos\receptor.ps1`" -SinNavegador" -PassThru
 try{
   $u='http://localhost:17830'; for($i=0;$i -lt 40;$i++){try{Invoke-WebRequest "$u/estado" -UseBasicParsing|Out-Null;break}catch{Start-Sleep -Milliseconds 500}}
