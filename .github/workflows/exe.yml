@@ -67,4 +67,6 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           Get-FileHash dist\Instalar-Pulse-DMX.exe | Format-List
-          gh release create prueba-${{ github.run_number }} dist/Instalar-Pulse-DMX.exe (Get-ChildItem dist\e*.png) --draft --title "Borrador ${{ github.run_number }}" --notes "Sin publicar"
+          $v = [regex]::Match((Get-ChildItem programa\*.html | Select-Object -First 1).Name, '\d+').Value
+          "Pulse DMX by DJ Miho, versión $v. Descarga Instalar-Pulse-DMX.exe y ábrelo. Si Windows lo frena, pulsa «Más información» y «Ejecutar de todas formas». Se instala en Archivos de programa y conserva los datos de la versión que ya tengas." | Out-File notas.txt -Encoding utf8
+          gh release create "v$v" dist/Instalar-Pulse-DMX.exe --draft --latest --target main --title "Pulse DMX para Windows · versión $v" --notes-file notas.txt
