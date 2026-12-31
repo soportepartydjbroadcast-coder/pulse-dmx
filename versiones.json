@@ -1,5 +1,19 @@
 [
  {
+  "v": 66,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v66.html",
+  "sha256": "672db90d3ee6530427968c4cbb1d55228e63e51cce5c15c89e5bf8c4a6a1d273",
+  "bytes": 18217001,
+  "mejoras": [
+   "Arreglado: se quedaba en bajón aunque la energía pasara de la línea verde. Ahora mandan siempre tus dos líneas.",
+   "Si la música se corta, pasa a bajón. Un ruido seguido y sin ritmo sigue sin contar como drop.",
+   "Subidón a mano en automático: suena entero sin hacer caso al sonido. Solo lo cortan Drop, Bajón y «Apagar todo».",
+   "Ese subidón va a los BPM que pongas en «BPM fijo» o marques con «Tap». Mientras suena, arriba salen sus mandos y se sigue escuchando la música.",
+   "Al acabar el subidón entra un drop y, a los 5 segundos, vuelve a mandar el sonido."
+  ]
+ },
+ {
   "v": 64,
   "fecha": "31-12-2026",
   "archivo": "pulse-dmx-v64.html",

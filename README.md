@@ -15,8 +15,10 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 64 (31-12-2026)
+## Pulse DMX by DJ Miho · Versión 66 (31-12-2026)
 
-- Los faders son más cortos y llevan encima la onda de la música, con las líneas de drop y bajón para arrastrarlas sin salir de «Directo».
-- El botón «Fader» se llama ahora «Faders y onda», y enseña u oculta las dos cosas a la vez. También en la botonera entera.
-- Doble clic en la onda: los umbrales vuelven a ser automáticos.
+- Arreglado: se quedaba en bajón aunque la energía pasara de la línea verde. Ahora mandan siempre tus dos líneas.
+- Si la música se corta, pasa a bajón. Un ruido seguido y sin ritmo sigue sin contar como drop.
+- Subidón a mano en automático: suena entero sin hacer caso al sonido. Solo lo cortan Drop, Bajón y «Apagar todo».
+- Ese subidón va a los BPM que pongas en «BPM fijo» o marques con «Tap». Mientras suena, arriba salen sus mandos y se sigue escuchando la música.
+- Al acabar el subidón entra un drop y, a los 5 segundos, vuelve a mandar el sonido.
