@@ -15,8 +15,8 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 63 (31-12-2026)
+## Pulse DMX by DJ Miho · Versión 64 (31-12-2026)
 
-- Seis objetos nuevos para la cabina 3D: contador de decibelios, lamparita de luz rosa, bola RGB, tira de LED, ratón RGB y Kaoss Pad 3.
-- La lamparita, la bola, la tira y el ratón dan luz. En «Color» eliges azul, rosa, rojo, verde, varios colores o que cambie sola.
-- El contador de decibelios de la cabina se mueve con el sonido que entra. El número es orientativo.
+- Los faders son más cortos y llevan encima la onda de la música, con las líneas de drop y bajón para arrastrarlas sin salir de «Directo».
+- El botón «Fader» se llama ahora «Faders y onda», y enseña u oculta las dos cosas a la vez. También en la botonera entera.
+- Doble clic en la onda: los umbrales vuelven a ser automáticos.

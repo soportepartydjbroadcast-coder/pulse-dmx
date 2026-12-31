@@ -1,5 +1,17 @@
 [
  {
+  "v": 64,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v64.html",
+  "sha256": "49ab8c3b010c7e90d7fcfaa5f2d9d216aaadd63fcb0a31a70ed18190cf2ca8f8",
+  "bytes": 18213057,
+  "mejoras": [
+   "Los faders son más cortos y llevan encima la onda de la música, con las líneas de drop y bajón para arrastrarlas sin salir de «Directo».",
+   "El botón «Fader» se llama ahora «Faders y onda», y enseña u oculta las dos cosas a la vez. También en la botonera entera.",
+   "Doble clic en la onda: los umbrales vuelven a ser automáticos."
+  ]
+ },
+ {
   "v": 63,
   "fecha": "31-12-2026",
   "archivo": "pulse-dmx-v63.html",
