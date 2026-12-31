@@ -1,5 +1,17 @@
 [
  {
+  "v": 61,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v61.html",
+  "sha256": "3c4d6575244fc76af57e61b108acbb20c604d9c49b4322a5c3d697c9d6e050ae",
+  "bytes": 18194871,
+  "mejoras": [
+   "El ruido de fondo ya no cuenta como graves ni como drop: sin música con ritmo entra bajón, y la onda se dibuja baja. Sirve para micrófono y cable.",
+   "Al parar la música y volver a sonar, se acuerda de lo fuerte que sonaba.",
+   "«Actualizaciones» ya no repite el botón de novedades: están en su apartado, al lado."
+  ]
+ },
+ {
   "v": 60,
   "fecha": "31-12-2026",
   "archivo": "pulse-dmx-v60.html",

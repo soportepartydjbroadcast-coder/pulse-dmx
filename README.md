@@ -15,9 +15,8 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 60 (31-12-2026)
+## Pulse DMX by DJ Miho · Versión 61 (31-12-2026)
 
-- «Inventa» se enciende y se apaga con el mismo botón. Al salir, vuelve el show que tenías antes. «Otro» crea uno distinto.
-- «Inventar sin parar» está junto a «Inventa». Con un toque escucha la música y crea un show en cada drop y en cada bajón. Otro toque, y se quita.
-- Vúmetro en «Modo automático»: cuánto sonido entra, y si llega flojo o satura.
-- «Poner líneas» está ahora encima de la botonera.
+- El ruido de fondo ya no cuenta como graves ni como drop: sin música con ritmo entra bajón, y la onda se dibuja baja. Sirve para micrófono y cable.
+- Al parar la música y volver a sonar, se acuerda de lo fuerte que sonaba.
+- «Actualizaciones» ya no repite el botón de novedades: están en su apartado, al lado.
