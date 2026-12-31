@@ -1,5 +1,17 @@
 [
  {
+  "v": 59,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v59.html",
+  "sha256": "3f06ee38bfc08bc23017812f96528d19bd3016056eb61cc3ddfa99c62fb689af",
+  "bytes": 18187456,
+  "mejoras": [
+   "Los shows y la cabina 3D ya no se quedan parados con el ritmo en «Sonido» si no llega música: siguen al último BPM, o al que tengas puesto a mano.",
+   "Los láseres siguen moviéndose aunque la luz cambie cada 2, 4 u 8 golpes. Antes se quedaban clavados en un punto varios segundos.",
+   "Arriba se lee «Sin sonido» cuando no llega nada por la entrada de audio."
+  ]
+ },
+ {
   "v": 58,
   "fecha": "31-12-2026",
   "archivo": "pulse-dmx-v58.html",

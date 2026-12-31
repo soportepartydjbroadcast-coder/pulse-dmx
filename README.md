@@ -15,11 +15,8 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 58 (31-12-2026)
+## Pulse DMX by DJ Miho · Versión 59 (31-12-2026)
 
-- Inventa, en Directo: un show nuevo al momento con tus luces. Si te gusta, «★ Guardar» lo deja en un botón libre. Si no, desaparece.
-- Inventar sin parar: con «Cambiar de show solo», cada drop y cada bajón es un show recién creado.
-- Favoritos: marca un show con ★ y el automático lo pondrá más a menudo. Con 👎, casi nunca.
-- Hermanos de un show: eliges uno que te guste y salen ocho parecidos, pero distintos.
-- Temas, en Ajustes: siete juegos de colores para el programa, además de Magenta.
-- BPM por sonido más precisos y con menos saltos. Si el ordenador da tirones, no pierde el ritmo, y en Ajustes, Sonido, te lo dice.
+- Los shows y la cabina 3D ya no se quedan parados con el ritmo en «Sonido» si no llega música: siguen al último BPM, o al que tengas puesto a mano.
+- Los láseres siguen moviéndose aunque la luz cambie cada 2, 4 u 8 golpes. Antes se quedaban clavados en un punto varios segundos.
+- Arriba se lee «Sin sonido» cuando no llega nada por la entrada de audio.
