@@ -1,5 +1,20 @@
 [
  {
+  "v": 58,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v58.html",
+  "sha256": "79e2fc1a57a1890174a9d836b786fcdc6019bb63a0b6c4150a0ba67279cd8e56",
+  "bytes": 18185792,
+  "mejoras": [
+   "Inventa, en Directo: un show nuevo al momento con tus luces. Si te gusta, «★ Guardar» lo deja en un botón libre. Si no, desaparece.",
+   "Inventar sin parar: con «Cambiar de show solo», cada drop y cada bajón es un show recién creado.",
+   "Favoritos: marca un show con ★ y el automático lo pondrá más a menudo. Con 👎, casi nunca.",
+   "Hermanos de un show: eliges uno que te guste y salen ocho parecidos, pero distintos.",
+   "Temas, en Ajustes: siete juegos de colores para el programa, además de Magenta.",
+   "BPM por sonido más precisos y con menos saltos. Si el ordenador da tirones, no pierde el ritmo, y en Ajustes, Sonido, te lo dice."
+  ]
+ },
+ {
   "v": 57,
   "fecha": "31-12-2026",
   "archivo": "pulse-dmx-v57.html",

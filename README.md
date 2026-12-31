@@ -15,11 +15,11 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 57 (31-12-2026)
+## Pulse DMX by DJ Miho · Versión 58 (31-12-2026)
 
-- Al añadir una luz, escribe qué hace cada canal con tus palabras, también con sus valores. Lo que no se entiende queda sin usar y te lo dice.
-- Probador de canales: sube un fader, mira qué hace la luz y di «esto es rojo». Sirve para dar de alta luces sin manual.
-- Pack de inicio, en Crear shows: una página de drops, otra de bajones y otra de subidones con todas tus luces, de una vez.
-- Los láseres y los efectos con canal de modo o encendido ya se encienden al darlos de alta con el archivo .fxt o la foto.
-- Novedades, en Ajustes: lo que trae cada versión, siempre a mano, también sin internet.
-- Manual al día, con dos temas nuevos: «Una luz sin manual» y «Cambiar de show solo».
+- Inventa, en Directo: un show nuevo al momento con tus luces. Si te gusta, «★ Guardar» lo deja en un botón libre. Si no, desaparece.
+- Inventar sin parar: con «Cambiar de show solo», cada drop y cada bajón es un show recién creado.
+- Favoritos: marca un show con ★ y el automático lo pondrá más a menudo. Con 👎, casi nunca.
+- Hermanos de un show: eliges uno que te guste y salen ocho parecidos, pero distintos.
+- Temas, en Ajustes: siete juegos de colores para el programa, además de Magenta.
+- BPM por sonido más precisos y con menos saltos. Si el ordenador da tirones, no pierde el ritmo, y en Ajustes, Sonido, te lo dice.
