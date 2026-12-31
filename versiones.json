@@ -1,5 +1,18 @@
 [
  {
+  "v": 60,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v60.html",
+  "sha256": "b1baaca49bf254f6449975f192d36ad2d69c4e0dc51e280cc37285f6da364ca3",
+  "bytes": 18193566,
+  "mejoras": [
+   "«Inventa» se enciende y se apaga con el mismo botón. Al salir, vuelve el show que tenías antes. «Otro» crea uno distinto.",
+   "«Inventar sin parar» está junto a «Inventa». Con un toque escucha la música y crea un show en cada drop y en cada bajón. Otro toque, y se quita.",
+   "Vúmetro en «Modo automático»: cuánto sonido entra, y si llega flojo o satura.",
+   "«Poner líneas» está ahora encima de la botonera."
+  ]
+ },
+ {
   "v": 59,
   "fecha": "31-12-2026",
   "archivo": "pulse-dmx-v59.html",
