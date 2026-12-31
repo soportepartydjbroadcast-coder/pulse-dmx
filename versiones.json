@@ -1,5 +1,20 @@
 [
  {
+  "v": 57,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v57.html",
+  "sha256": "9979df2f421f37770a5fd320217ab2733e83bc11c2d4d3400f20266306cac3a1",
+  "bytes": 18169351,
+  "mejoras": [
+   "Al añadir una luz, escribe qué hace cada canal con tus palabras, también con sus valores. Lo que no se entiende queda sin usar y te lo dice.",
+   "Probador de canales: sube un fader, mira qué hace la luz y di «esto es rojo». Sirve para dar de alta luces sin manual.",
+   "Pack de inicio, en Crear shows: una página de drops, otra de bajones y otra de subidones con todas tus luces, de una vez.",
+   "Los láseres y los efectos con canal de modo o encendido ya se encienden al darlos de alta con el archivo .fxt o la foto.",
+   "Novedades, en Ajustes: lo que trae cada versión, siempre a mano, también sin internet.",
+   "Manual al día, con dos temas nuevos: «Una luz sin manual» y «Cambiar de show solo»."
+  ]
+ },
+ {
   "v": 56,
   "fecha": "31-12-2026",
   "archivo": "pulse-dmx-v56.html",

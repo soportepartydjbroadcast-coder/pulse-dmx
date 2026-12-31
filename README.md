@@ -15,11 +15,11 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 56 (31-12-2026)
+## Pulse DMX by DJ Miho · Versión 57 (31-12-2026)
 
-- Drop y bajón por la energía de los colores, como la onda de los programas de pinchar: graves, medios y agudos.
-- Oye toda la música aunque el ordenador vaya cargado. Antes, a tirones, perdía los golpes y no veía los drops.
-- Onda de colores en Directo y en Ajustes, Sonido: lo que oye y, abajo, lo que decide. Verde es drop y rojo, bajón.
-- Al pulsar DROP o BAJÓN, la botonera va a la página del show que entra.
-- DROP y BAJÓN ya no le enseñan nada: si los pulsabas antes de tiempo, aprendía al revés.
-- «Guardar lo que ha oído», en Ajustes, Sonido: la energía de la sesión, sin la música, para ajustarlo mejor. Avisa si no llega sonido.
+- Al añadir una luz, escribe qué hace cada canal con tus palabras, también con sus valores. Lo que no se entiende queda sin usar y te lo dice.
+- Probador de canales: sube un fader, mira qué hace la luz y di «esto es rojo». Sirve para dar de alta luces sin manual.
+- Pack de inicio, en Crear shows: una página de drops, otra de bajones y otra de subidones con todas tus luces, de una vez.
+- Los láseres y los efectos con canal de modo o encendido ya se encienden al darlos de alta con el archivo .fxt o la foto.
+- Novedades, en Ajustes: lo que trae cada versión, siempre a mano, también sin internet.
+- Manual al día, con dos temas nuevos: «Una luz sin manual» y «Cambiar de show solo».
