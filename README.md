@@ -15,9 +15,8 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 62 (31-12-2026)
+## Pulse DMX by DJ Miho · Versión 63 (31-12-2026)
 
-- Umbrales de drop y bajón: dos líneas sobre la onda, verde y roja. Arrástralas para decidir cuándo cambia. «Umbrales automáticos» las devuelve a su sitio.
-- Una línea amarilla enseña la energía que se compara con ellas: por encima de la verde, drop; por debajo de la roja, bajón.
-- «Sensibilidad del sonido» en vez de «Rapidez al cambiar»: con poca manda la energía de la canción; con mucha, cada pico.
-- El manual ya no tiene scroll en ninguna pantalla.
+- Seis objetos nuevos para la cabina 3D: contador de decibelios, lamparita de luz rosa, bola RGB, tira de LED, ratón RGB y Kaoss Pad 3.
+- La lamparita, la bola, la tira y el ratón dan luz. En «Color» eliges azul, rosa, rojo, verde, varios colores o que cambie sola.
+- El contador de decibelios de la cabina se mueve con el sonido que entra. El número es orientativo.

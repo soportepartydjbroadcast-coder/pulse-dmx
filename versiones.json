@@ -1,5 +1,17 @@
 [
  {
+  "v": 63,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v63.html",
+  "sha256": "567dcfc331ddcca7e143f9a291ad194965022b65adee687f8c93d912efc9d3c8",
+  "bytes": 18211232,
+  "mejoras": [
+   "Seis objetos nuevos para la cabina 3D: contador de decibelios, lamparita de luz rosa, bola RGB, tira de LED, ratón RGB y Kaoss Pad 3.",
+   "La lamparita, la bola, la tira y el ratón dan luz. En «Color» eliges azul, rosa, rojo, verde, varios colores o que cambie sola.",
+   "El contador de decibelios de la cabina se mueve con el sonido que entra. El número es orientativo."
+  ]
+ },
+ {
   "v": 62,
   "fecha": "31-12-2026",
   "archivo": "pulse-dmx-v62.html",
