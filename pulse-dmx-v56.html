@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 55</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PULSE DMX BY DJ MIHO · VERSIÓN 56</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e6007e'/%3E%3Cpath d='M4 17h6l3-9 5 17 4-11 2 3h4' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--f:#111114;--p1:#19191e;--p2:#222228;--p3:#2d2d35;--p4:#3b3b45;--linea:#34343d;--t:#f1f1f5;--t2:#a9a9b5;--m:#e6007e;--m2:#ff4fa8;--ok:#2ecc71;--av:#ffc933;--no:#ff3b47;--r:10px;--barra:72px;--menu:104px;--z:1}
@@ -44,7 +44,7 @@ main{overflow:hidden;min-height:0;padding:16px 20px}main>section{height:100%;dis
 #pie{flex:none}#pie .fila{margin:12px 0 0;flex-wrap:nowrap;gap:8px}#pie button,#pie select{padding:10px 11px;white-space:nowrap}#cuenta{white-space:nowrap;font-size:13px}#colorsel{width:112px;margin:0}
 #lado{display:flex;flex-direction:column;gap:12px;min-height:0;min-width:0}#lado .panel{flex:none}.hueco{flex:1;min-height:0;container-type:size;display:grid;place-items:start center}#lado .panel{margin:0;padding:14px 16px}#sonando{display:grid;gap:6px;margin-top:8px}#zonas .fila{margin:8px 0 0}#zonas .fila:first-child{margin:0 0 8px;justify-content:space-between}
 .suena{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:4px 12px;align-items:center;background:var(--p2);border-radius:8px;padding:8px 8px 8px 12px}.suena>i{width:14px;height:32px;border-radius:4px;background:var(--c)}.suena .via{height:4px;background:var(--p4);border-radius:2px;margin-top:5px}.suena .via u{display:block;height:4px;background:var(--m);border-radius:2px}
-.momentos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0}.momentos button{min-width:0;padding:8px 4px;font-weight:700;border-bottom:3px solid #ff5a5a}.momentos button[data-z=b]{border-color:#ff9a2e}.momentos button[data-z=p]{border-color:#7d9dff}.momentos button[aria-pressed=true]{background:#c22;color:#fff}.momentos button[data-z=b][aria-pressed=true]{background:#b85c00}.momentos button[data-z=p][aria-pressed=true]{background:#3355cc}#zonas.corta{grid-template-columns:minmax(210px,1fr) auto!important}#zonas.corta #zona,#zonas.corta #irumbrales{display:none}#zonas.corta .momentos{margin:0;gap:5px}.oye{display:grid;grid-template-columns:110px 1fr;gap:7px 12px;align-items:center;margin:10px 0 14px}.oye i{height:12px;background:#0d0d10;border-radius:6px;overflow:hidden}.oye u{display:block;height:100%;width:0;background:var(--m)}@media(max-height:560px){.oye{gap:4px 12px;margin:6px 0 8px}#p-ajustes .momentos button{padding:6px 4px}}
+.momentos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0}.momentos button{min-width:0;padding:8px 4px;font-weight:700;border-bottom:3px solid #2ecc71}.momentos button[data-z=b]{border-color:#ff9a2e}.momentos button[data-z=p]{border-color:#ff5a5a}.momentos button[aria-pressed=true]{background:#1b8a4b;color:#fff}.momentos button[data-z=b][aria-pressed=true]{background:#b85c00}.momentos button[data-z=p][aria-pressed=true]{background:#c22}#zonas.corta{grid-template-columns:minmax(210px,1fr) auto!important}#zonas.corta #zona,#zonas.corta #irumbrales{display:none}#zonas.corta .momentos{margin:0;gap:5px}.onda{display:block;width:100%;height:44px;border-radius:8px;margin:6px 0}#ondaaj{height:104px}#zonas.corta .onda{grid-column:1/-1;height:34px;margin:0}#p-directo.confad #zonas.corta .onda{display:none}.leyenda{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin:4px 0 12px}.leyenda i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px}@media(max-height:560px){#ondaaj{height:64px}#zonas.corta .onda{display:none}.leyenda{margin:2px 0 6px}#p-ajustes .momentos button{padding:6px 4px}}
 .umbral{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;margin:12px 0}#zona{font-size:20px;color:var(--m2)}
 /* Cabina 3D */
 #marco3d{width:min(100cqw,calc(100cqh*900/520));position:relative;border-radius:14px;overflow:hidden;background:#0a0a0c}#lienzo{display:block;width:100%;touch-action:none}
@@ -200,7 +200,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <button data-ir="luminarias"><svg viewBox="0 0 32 32"><path d="M9 4h14M16 4v4M10 8h12v9a6 6 0 0 1-12 0zM16 26v3M8 24l-2 3M24 24l2 3"/></svg>Luminarias</button>
 <button data-ir="twitch"><svg viewBox="0 0 32 32"><path d="M6 4h21v14l-6 6h-5l-4 4v-4H6zM14 10v6M21 10v6"/></svg>Twitch</button>
 <button id="abremanual" title="CÓMO SE USA CADA PARTE DEL PROGRAMA"><svg viewBox="0 0 32 32"><path d="M16 8c-3-3-7-3-12-3v20c5 0 9 0 12 3 3-3 7-3 12-3V5c-5 0-9 0-12 3zM16 8v20"/></svg>Manual</button>
-<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 55<br>30-12-2026</p></nav>
+<button data-ir="ajustes"><svg viewBox="0 0 32 32"><path d="M4 9h12M22 9h6M4 23h6M16 23h12"/><circle cx="19" cy="9" r="3"/><circle cx="13" cy="23" r="3"/></svg>Ajustes</button><p id="version">Versión 56<br>31-12-2026</p></nav>
 <main>
 <section id="p-directo"><div id="caja"><div id="paginas"><div id="pagizq"><button id="pagmas" title="CREAR UNA PÁGINA NUEVA DE LA BOTONERA">Crear página</button><button id="ordfijos" title="PONER JUNTOS LOS SHOWS FIJOS QUE USAN LAS MISMAS LUCES">Ordenar fijos</button></div><div id="pagcen"><button id="pagtit" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA"></button><div id="pagnav"><button id="pagant" title="PÁGINA ANTERIOR" aria-label="PÁGINA ANTERIOR">◀</button><div id="pagtabs" class="segmento" role="group" aria-label="PÁGINAS DE LA BOTONERA"></div><button id="pagsig" title="PÁGINA SIGUIENTE" aria-label="PÁGINA SIGUIENTE">▶</button><button id="pagnom" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA" aria-label="CAMBIAR EL NOMBRE DE ESTA PÁGINA">✎</button></div></div><div id="pagder"><button id="pagmenos" title="ELIMINAR LA PÁGINA QUE ESTÁS VIENDO">Eliminar página</button><button id="negrog" aria-pressed="false" title="LO APAGA TODO. OTRA VEZ, Y VUELVE LO QUE SONABA">Blackout</button></div></div><div id="aptit"><div class="apizq"><button id="apnom">Editar nombres</button><button id="aplin" aria-pressed="false">Poner líneas</button></div><button id="appag" title="CAMBIAR EL NOMBRE DE ESTA PÁGINA"><b></b><span></span></button><div id="apsalen"><button id="fadmueve"></button><button id="apsal">Ver los menús</button></div></div><div id="rejilla"></div><div id="apder" role="group" aria-label="PÁGINAS"></div><div id="apfun" role="group" aria-label="FUNCIONES"></div>
 <div id="pie"><div id="acciones" class="fila"><button id="elegir">Seleccionar</button><button id="ponnom">Editar nombres</button><button id="ponlin" aria-pressed="false">Poner líneas</button><button id="sugabre" aria-pressed="false">Sugerir cambio</button><button id="vercab" aria-pressed="true">Ocultar cabina</button><button id="completa">⛶ Solo botonera</button><button id="verfad" aria-pressed="false">Fader</button></div>
@@ -213,6 +213,7 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <div class="panel" id="fadpanel" hidden role="group" aria-label="FADERS"></div>
 <div class="panel" id="psuena"><h2>Sonando ahora</h2><div id="sonando"></div></div>
 <div class="panel" id="zonas" hidden><div class="fila"><h2>Modo automático</h2><b id="zona">Sin audio</b></div>
+<canvas class="onda" id="onda" role="img" aria-label="ONDA DE COLORES DE LO QUE OYE"></canvas>
 <div class="momentos" role="group" aria-label="QUÉ SUENA"><button data-z="d">Drop</button><button data-z="b">Subidón</button><button data-z="p">Bajón</button></div>
 <div class="fila"><label><input id="auto" type="checkbox" disabled> <b>Cambiar de show solo</b></label><button id="irumbrales">Ver qué oye</button></div></div></div></section>
 
@@ -252,10 +253,10 @@ input:not([type=range],[type=checkbox],[type=radio],[type=color]),textarea{text-
 <div class="dosnotas"><p><b>◀ Más rápido</b> si tarda en ver los cambios de la canción.</p><p><b>Más estable ▶</b> si cambia con ruidos, voces o golpes sueltos.</p></div>
 <p class="nota">Este aviso se enciende con cada golpe del bombo que oye:</p><div class="fila"><span id="golpeado" role="status"></span></div>
 <label>Entrada de audio <select id="entrada" aria-label="Entrada de audio" style="max-width:260px"><option value="">Entrada por defecto</option></select></label></div>
-<div class="panel"><h2>Qué oye ahora</h2><p class="nota">Todo se compara con la propia canción: da igual el volumen.</p>
-<div class="oye"><span>Bombo</span><i><u id="ok"></u></i><span>Graves</span><i><u id="og"></u></i><span>Energía</span><i><u id="oe"></u></i></div>
-<h2>Enséñale tu música</h2><p class="nota">Si se equivoca, pulsa Drop o Bajón: manda lo que digas y aprende. El Subidón lo pones tú y dura hasta que vuelve el drop.</p><div class="momentos" role="group" aria-label="QUÉ SUENA"><button data-z="d">Drop</button><button data-z="b">Subidón</button><button data-z="p">Bajón</button></div>
-<div class="fila" style="justify-content:center;flex-wrap:nowrap;margin:0"><p class="nota" id="aprendido" style="margin:0"></p><button id="olvida" style="flex:none">Olvidar lo aprendido</button></div></div></div></div>
+<div class="panel"><h2>Qué oye ahora</h2><canvas class="onda" id="ondaaj" role="img" aria-label="ONDA DE COLORES DE LO QUE OYE"></canvas>
+<p class="nota leyenda"><span><i style="background:#e6007e"></i>Graves</span><span><i style="background:#3f7dff"></i>Medios</span><span><i style="background:#f2f2f7"></i>Agudos</span><span>Abajo, lo que decide:</span><span><i style="background:#2ecc71"></i>Drop</span><span><i style="background:#e02b2b"></i>Bajón</span></p>
+<h2>Si se equivoca</h2><p class="nota">Pulsa lo que suena y entra un show de ese momento. El Subidón dura hasta que vuelve el drop.</p><div class="momentos" role="group" aria-label="QUÉ SUENA"><button data-z="d">Drop</button><button data-z="b">Subidón</button><button data-z="p">Bajón</button></div>
+<div class="fila" style="justify-content:center;margin:0"><button id="guardaoido">Guardar lo que ha oído</button></div></div></div></div>
 <div data-hoja="filas"><div class="panel"><div class="fila" id="nompagfila"><b>Página</b><div class="segmento" id="nompagn" role="group" aria-label="PÁGINAS"></div><label style="display:contents">Nombre <input id="nompagi" maxlength="24"></label></div><div class="cab" style="margin:0"><div><h2 id="grupostit">Grupos de filas</h2><p class="nota">Los nombres salen junto a la botonera, en cada página los suyos. En automático manda el momento con el que creaste cada show. El tipo «Manual» ocupa la página entera.</p></div><button id="masgrupo">Añadir grupo</button></div><div id="grupos"></div></div></div>
 <div data-hoja="ia"><div class="panel"><h2>IA con Ollama</h2><p class="nota" id="olnota"></p>
 <div id="olpasos" hidden><ol><li>Pulsa Windows + R, pega esto y dale a Aceptar. Da permiso a este programa para usar la IA:<div class="fila"><code id="olorden"></code><button id="olcopia">Copiar</button></div></li><li id="olp2"></li><li id="olp3"></li></ol></div>
@@ -2021,10 +2022,13 @@ async function abreEntrada(){const turno=++turnoAudio;
     const entra=c.createMediaStreamSource(f),a2=c.createAnalyser(),b2=new Uint8Array(512);a2.fftSize=1024;a2.smoothingTimeConstant=0;a2.minDecibels=-85;a2.maxDecibels=-10;oirReinicia();
     entra.connect(a2);
     // Volumen de verdad (RMS) de los graves, los medios y los agudos, cada uno por su filtro
-    const oidor=l=>{const n=c.createAnalyser();n.fftSize=2048;l.reduce((x,[type,frequency])=>{const q=new BiquadFilterNode(c,{type,frequency});x.connect(q);return q},entra).connect(n);return{n,x:new Float32Array(2048)}},
+    const oidor=l=>{const n=c.createAnalyser();n.fftSize=32768;l.reduce((x,[type,frequency])=>{const q=new BiquadFilterNode(c,{type,frequency});x.connect(q);return q},entra).connect(n);return{n,x:new Float32Array(32768)}},
       oidos=[[['highpass',30],['lowpass',105],['lowpass',105],['lowpass',150]],[['highpass',250],['highpass',250],['lowpass',4000]],[['highpass',5000],['highpass',5000]]].map(oidor);momento=escNueva();
-    const r=setInterval(()=>{a2.getByteFrequencyData(b2);const t=performance.now();if($('modo').value=='sonido')oirTrozo(b2,t);nivelar(t,...oidos.map(rmsDb))},20);
-    micro=()=>{clearInterval(r);zona='';momento=escNueva();leccion=null;manualHasta=0;$('zona').textContent='Sin audio';verMomento();f.getTracks().forEach(x=>x.stop());c.close()};$('audio').textContent='Dejar de escuchar';
+    const S=Math.round(c.sampleRate/50);let oido0=c.currentTime;
+    const escucha=t=>{const pasa=Math.round((c.currentTime-oido0)*c.sampleRate);if(pasa<S)return;const n=Math.min(Math.floor(pasa/S),Math.floor(32768/S)-1),resto=pasa%S;oido0=c.currentTime-resto/c.sampleRate;oidos.forEach(o=>o.n.getFloatTimeDomainData(o.x));
+      for(let i=n-1;i>=0;i--){const b=32768-resto-i*S;nivelar(t-i*20-resto/S*20,...oidos.map(o=>rmsDb(o.x,b-S,b)))}};
+    const r=setInterval(()=>{a2.getByteFrequencyData(b2);const t=performance.now();if($('modo').value=='sonido')oirTrozo(b2,t);escucha(t)},20);
+    micro=()=>{clearInterval(r);zona='';momento=escNueva();callada=0;manualHasta=0;$('zona').textContent='Sin audio';verMomento();setTimeout(verOnda);f.getTracks().forEach(x=>x.stop());c.close()};$('audio').textContent='Dejar de escuchar';
     f.getAudioTracks()[0].onended=()=>estado('Se ha perdido la entrada de audio. Revisa el cable y elígela otra vez.');
     await llenaEntradas(id);if(id)grabar('entradanombre',$('entrada').selectedOptions[0].text);return true
   }catch(e){if(turno==turnoAudio){if(micro)$('entrada').value=idOido;estado(micro?'No se ha podido abrir esa entrada. Sigue la de antes.':'No se ha podido abrir la entrada de audio.')}return false}}
@@ -2044,78 +2048,55 @@ let zona='',manualHasta=0,inicioZona=0;
 const NOMBRE_ZONA={d:'DROP / ENERGÍA',b:'BUILD UP / SUBIDÓN',p:'BAJÓN / PARADA'},ROLES={d:'Drop / Energía',p:'Bajón / Parada',b:'Build up / Subidón','':'Sin modo automático',m:'Manual (página entera)'};
 function ponerZona(z,t){zona=z;inicioZona=t;$('zona').textContent=NOMBRE_ZONA[z];verMomento();cambiarZona()}
 // ---------- Escucha: qué parte de la canción suena ----------
-// Cada 20 ms llegan el volumen (RMS, en dB) de los graves, los medios y los agudos. Todo se compara con la propia canción, así que da igual el volumen de entrada
-const acota=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),aLin=d=>10**(d/20);
-const escNueva=()=>({f:[],c:[],med:[],pico:0,golpes:[],altos:[],ultK:-1e9,ultA:-1e9,ultC:-1e9,zona:'',cand:'',desde:0,entra:0});
-const escCuantil=(l,q)=>{const s=[...l].sort((a,b)=>a-b);return s[Math.min(s.length-1,Math.floor(s.length*q))]};
-function escPaso(E,t,g,m,a,bt=480){
-  E.f.push([t,aLin(g),aLin(m),aLin(a)]);while(E.f[0][0]<t-2500)E.f.shift();
-  const F=E.f,n=F.length,R=E.ref||{g:1e-9,m:1e-9,a:1e-9,k:1e-9};
-  // Golpe de bombo: el grave sube de golpe, y con la fuerza que tiene el bombo en esta canción
-  let mg=1e9,ma=1e9;for(let i=n-1;i>=0&&F[i][0]>t-140;i--){mg=Math.min(mg,F[i][1]);ma=Math.min(ma,F[i][3])}
-  const sg=F[n-1][1]-mg,sa=F[n-1][3]-ma;E.pk=Math.max((E.pk||0)*.9995,sg);E.pa=Math.max((E.pa||0)*.998,sa);
-  E.pk1=Math.max(E.pk1||0,sg);
-  if(sg>.4*Math.max(R.k,E.pk*.6)&&t-E.ultK>190){E.golpes.push(t);E.ultK=t}
-  if(sa>.3*E.pa&&t-E.ultA>55){E.altos.push(t);E.ultA=t}
-  while(E.golpes[0]<t-2600)E.golpes.shift();while(E.altos[0]<t-9000)E.altos.shift();
-  if(t-E.ultC<100)return null;E.ultC=t;
-  const rms=(k,ms)=>{let s=0,c=0;for(let i=n-1;i>=0&&F[i][0]>t-ms;i--){s+=F[i][k]**2;c++}return Math.sqrt(s/Math.max(1,c))+1e-7},db=x=>20*Math.log10(x);
-  // Lo más fuerte que ha sonado en el último minuto y medio
-  E.vez=(E.vez||0)+1;if(!E.ref||E.vez%5==0){E.c.push([t,rms(1,1800),rms(2,1800),rms(3,1800),E.pk1||0]);E.pk1=0;while(E.c[0][0]<t-90000)E.c.shift();const q=(k,x)=>escCuantil(E.c.map(z=>z[k]),x);E.ref={g:Math.max(q(1,.85),3e-4),m:Math.max(q(2,.85),3e-4),a:Math.max(q(3,.85),1e-4),k:q(4,.7)}}
-  E.med.push([t,db(rms(2,500)),db(rms(3,500))]);while(E.med[0][0]<t-8000)E.med.shift();
-  // Al irse o volver el bombo empieza otra parte: lo que crece se mide solo desde ahí
-  const r=E.ref,hay=rms(1,600)>r.g*.3&&t-E.ultK<3*bt;if(hay!=E.hay){E.hay=hay;E.corte=t}while(E.med.length&&E.med[0][0]<(E.corte||0)+300)E.med.shift();
-  const sube=k=>{const M=E.med;if(M.length<24)return 0;let sx=0,sy=0,xx=0,xy=0;for(const q of M){const x=(q[0]-t)/1000;sx+=x;sy+=q[k];xx+=x*x;xy+=x*q[k]}const N=M.length;return(N*xy-sx*sy)/(N*xx-sx*sx||1)};
-  const v={n:(t-E.ultK)/bt,k:acota(E.golpes.filter(x=>x>t-4*bt).length/4,0,2),k1:E.golpes.filter(x=>x>t-1.6*bt).length,g:db(rms(1,1200)/r.g),g1:db(rms(1,420)/r.g),e:db(rms(2,1200)/r.m),a:db(rms(3,1200)/r.a),sm:acota(sube(1),-3,3),sa:acota(sube(2),-3,3),
-    q:E.altos.filter(x=>x>t-1500).length/1.5,q0:E.altos.filter(x=>x<t-5000).length/4};
-  return v}
-// Cuánto se parece cada momento a lo que suena
-const escVector=v=>[acota(v.k,0,1.5)*2,acota(v.g,-24,3)/6,acota(v.e,-24,6)/6,acota(v.a,-24,12)/8,v.sa,v.sm*.7,acota(v.q,0,14)/5];
-function escPuntos(v,L=[],conB=true){
-  const kp=acota((v.k-.3)/.45),gp=v.n>8?Math.min(.3,acota((v.g+10)/7)):Math.max(acota((v.g+10)/7),v.k>.8?.75*acota((v.g+15)/5):0),en=acota((v.e+8)/6),va=acota((v.sa*.85+acota(v.sm,-1,1)*.35-.3)/.9),red=acota((v.q-7)/4)*.6+acota((v.q-v.q0-1.5)/5)*.4,s=conB?Math.max(va,red*.8):0;
-  const P={d:(.45*gp+.4*kp+.15*en)*(1-.4*s),b:s*(1-.35*gp*kp),p:(.55*(1-gp)+.35*(1-kp)+.1*(1-en))*(1-.55*s)};
-  // Lo que ha enseñado quien lo usa: cuanto más se parece a un momento que marcó, más pesa
-  if(!conB)L=L.filter(x=>x[0]!='b');
-  if(L.length){const x=escVector(v),w={d:0,b:0,p:0};let n=0;for(const[z,y]of L){let q=0;for(let i=0;i<7;i++)q+=(x[i]-y[i])**2;const k=Math.exp(-q/1.2);w[z]+=k;n+=k}if(n>.05){const f=Math.min(1,n/1.5);for(const z in P)P[z]+=(w[z]/n-1/(conB?3:2))*1.1*f}}
-  if(!conB)P.b=-1;
-  return P}
-function escDecide(E,v,t,bt=480,est=1,L=[],conB=true){
-  const P=escPuntos(v,L,conB);E.t0??=t;if(t-E.t0<2500)return'';
-  const z=E.zona;if(z=='b'&&!conB)P.p=-1;let c=P.d>=P.b&&P.d>=P.p?'d':P.b>P.p?'b':'p';
-  // Para salir de donde está hace falta una ventaja clara
-  if(z&&c!=z&&P[c]-P[z]<.1)c=z;
-  // Un subidón puesto a mano dura hasta que el bombo y los graves se van y vuelven, o si no se van, 16 compases
-  let sigue=false;if(z=='b'&&!conB){if(v.n>4.2||v.g<-12||v.n>2.2&&v.g<-4)E.hueco=true;sigue=!(E.hueco||t-E.entra>64*bt);if(sigue||P.d<.6)c='b'}
-  // El drop entra de golpe: vuelve el grave con el bombo
-  if(!sigue&&z!='d'&&v.g1>-3.5&&v.k1>=1&&v.e>-9&&c!='d'&&(z=='b'||v.g>-5))c='d';
-  if(c!=E.cand){E.cand=c;E.desde=t}
-  const dura=t-E.desde,golpes=!z?1:c=='d'?.8:z=='d'?(c=='b'&&v.k>.4?7:v.e<-5&&c=='p'?2:4)*est:c=='b'?2*est:5*est;
-  if(c!=z&&dura>=golpes*bt){E.hueco=false;E.zona=c;E.entra=t;return c}return''}
-let momento=escNueva(),leccion=null,vistoEsc=0;
-const rmsDb=o=>{o.n.getFloatTimeDomainData(o.x);let e=0;for(const v of o.x)e+=v*v;return 10*Math.log10(e/o.x.length+1e-12)};
-// Lo aprendido: solo medidas de cada momento, nunca el sonido
-const leeOido=()=>{const l=leer('oidomio',[]);return Array.isArray(l)?l.filter(x=>Array.isArray(x)&&'dp'.includes(x[0])&&x[0].length==1&&Array.isArray(x[1])&&x[1].length==7&&x[1].every(Number.isFinite)).slice(-120):[]};
-let oidoMio=leeOido();
+// Como la onda de colores de los programas de pinchar: cada 20 ms llega la energía (RMS, en dB) de graves, medios y agudos.
+// Hay drop cuando los graves están cerca de lo más fuerte que han sonado en los dos últimos minutos, y bajón cuando se van.
+const acota=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const escNueva=()=>({f:[],n:0,suma:[0,0,0],r:[],ref:[-50,-50,-50],zona:'',mas:0,menos:0,entra:0,hueco:false,ultK:-1e9,ultC:-1e9,pk:0,h:-40});
+const escCuantil=(l,q)=>{const s=[...l].sort((a,b)=>a-b);return s[Math.min(s.length-1,Math.floor(q*s.length))]};
+// Devuelve algo solo cada 100 ms: nivel de cada color, y h = graves comparados con lo más fuerte
+function escPaso(E,t,g,m,a){
+  const F=E.f,d=[g,m,a].map(x=>10**(x/10));F.push([t,...d,10**(g/20)]);while(F[0][0]<t-1200)F.shift();
+  const n=F.length;let mg=1e9;for(let i=n-1;i>=0&&F[i][0]>t-140;i--)mg=Math.min(mg,F[i][4]);
+  const s=F[n-1][4]-mg;E.pk=Math.max(E.pk*.9995,s);if(s>.35*E.pk&&s>1e-3&&t-E.ultK>190)E.ultK=t;
+  if(t-E.ultC<98)return null;E.ultC=t;
+  const media=(k,ms)=>{let x=0,c=0;for(let i=n-1;i>=0&&F[i][0]>t-ms;i--){x+=F[i][k];c++}return 10*Math.log10(x/Math.max(1,c)+1e-9)},L=[1,2,3].map(k=>media(k,1200)),C=[1,2,3].map(k=>media(k,120));
+  if(E.n++%5==0){E.r.push([t,...L]);while(E.r[0][0]<t-120000)E.r.shift();E.ref=[1,2,3].map(k=>Math.max(-58,escCuantil(E.r.map(x=>x[k]),.9)))}
+  E.h=L[0]-E.ref[0];return{L,C,h:E.h,oye:Math.max(...L)>-62}}
+// Dos líneas: entra el drop por encima de -7 dB y se va por debajo de -10. «est» = rapidez elegida
+function escDecide(E,v,t,bt=480,est=1){
+  if(!v.oye)return'';E.t0??=t;if(t-E.t0<1500)return'';
+  E.mas=v.h>-7?E.mas+1:0;E.menos=v.h<-10?E.menos+1:0;
+  // Un subidón puesto a mano dura hasta que los graves se van y vuelven o, si no se van, 16 compases
+  if(E.zona=='b'){if(E.menos>4)E.hueco=true;if(!E.hueco&&t-E.entra<64*bt)return''}
+  const z=E.mas>=Math.round(3*Math.max(1,est))?'d':E.zona!='b'&&E.menos>=Math.round(8*est)?'p':E.zona?'':v.h>-8.5?'d':'p';
+  if(!z||z==E.zona)return'';E.zona=z;E.entra=t;E.hueco=false;return z}
+let momento=escNueva(),callada=0;
+const rmsDb=(x,a,b)=>{let e=0;for(let i=a;i<b;i++)e+=x[i]*x[i];return 10*Math.log10(e/(b-a)+1e-12)};
+// Lo que ha oído: solo la energía de cada color y lo decidido o pulsado, nunca el sonido. Hasta 4 horas, y se pierde al cerrar
+const TOPEOIDO=144000;let oidoHist=[];
 function nivelar(t,g,m,a){
-  const E=momento,bt=60000/(bpmAhora()||125),v=escPaso(E,t,g,m,a,bt);if(E.ultK==t)ultimoGolpe=t;if(!v)return;
-  if(t-vistoEsc>150){vistoEsc=t;verOido(v)}
-  // Aprende de los segundos que siguen a la pulsación
-  if(leccion&&t>leccion.t+900&&t-leccion.u>450){leccion.u=t;oidoMio.push([leccion.z,escVector(v).map(x=>Math.round(x*100)/100)]);const l=oidoMio.filter(x=>x[0]==leccion.z);if(l.length>60)oidoMio.splice(oidoMio.indexOf(l[0]),1);if(t>leccion.t+3600||++leccion.n>6){leccion=null;grabar('oidomio',oidoMio);verLecciones()}}
-  if(t<manualHasta)return;
-  const z=escDecide(E,v,t,bt,mediaSon()/5,oidoMio,false);if(z)ponerZona(z,t)}
-// Lo que pulsa quien lo usa manda, y el programa lo recuerda
-function diMomento(z,callado){const t=performance.now();let nuevo=false;
+  const E=momento,bt=60000/(bpmAhora()||125),v=escPaso(E,t,g,m,a);if(E.ultK==t)ultimoGolpe=t;if(!v)return;
+  if(t>=manualHasta){const z=escDecide(E,v,t,bt,mediaSon()/5);if(z)ponerZona(z,t)}
+  callada=v.oye?0:callada+1;if(callada==30)$('zona').textContent='No llega sonido';else if(!callada&&$('zona').textContent=='No llega sonido')$('zona').textContent=NOMBRE_ZONA[zona]||'Escuchando';
+  oidoHist.push([Math.round(t/100),...v.C.map(x=>Math.round(x*2)/2),...E.ref.map(x=>Math.round(x)),zona,'']);if(oidoHist.length>TOPEOIDO)oidoHist.splice(0,6000);verOnda()}
+// La onda de colores de los últimos 30 segundos: graves en magenta, medios en azul y agudos en blanco. Abajo, lo que ha decidido
+const COLORZ={d:'#2ecc71',p:'#e02b2b',b:'#ff9a2e'};
+function verOnda(){const c=pantalla=='ajustes'?$('ondaaj'):pantalla=='directo'?$('onda'):null;if(!c||!c.clientWidth)return;
+  const W=c.clientWidth,H=c.clientHeight;if(c.width!=W||c.height!=H){c.width=W;c.height=H}const x=c.getContext('2d'),N=300,p=W/N,l=micro?oidoHist.slice(-N):[],B=6,h=H-B-3;x.fillStyle='#0d0d10';x.fillRect(0,0,W,H);
+  [['#e6007e',1,1],['#3f7dff',2,.68],['#f2f2f7',3,.4]].forEach(([col,k,q])=>{x.fillStyle=col;l.forEach((o,i)=>{const y=acota(1+(o[k]-o[k+3])/22)*h*q;if(y>.5)x.fillRect(W-(l.length-i)*p,(h-y)/2,p+.6,y)})});
+  l.forEach((o,i)=>{if(COLORZ[o[7]]){x.fillStyle=COLORZ[o[7]];x.fillRect(W-(l.length-i)*p,H-B,p+.6,B)}if(o[8]){x.fillStyle='#fff';x.fillRect(W-(l.length-i)*p,0,2,H)}});
+  if(!micro||callada>=30){x.fillStyle='#ffcc00';x.font='700 13px '+familia;x.textAlign='center';x.textBaseline='middle';x.fillText(micro?'NO LLEGA SONIDO':'PON EL RITMO EN «SONIDO» PARA VERLA',W/2,h/2)}}
+// Lo que pulsa quien lo usa manda: entra otro show de ese momento y se respeta durante 2 compases
+function diMomento(z,callado){const t=performance.now();
   if(micro&&$('modo').value=='sonido'){
-    if(zona!=z){nuevo=z!='b';leccion=nuevo?{z,t,u:0,n:0}:null}
-    momento.zona=momento.cand=z;momento.desde=momento.entra=t;momento.hueco=false;momento.t0??=t;manualHasta=z=='b'?0:t+16*60000/(bpmAhora()||125);
-    zona=z;inicioZona=t;$('zona').textContent=NOMBRE_ZONA[z];verMomento()}
+    momento.zona=z;momento.mas=momento.menos=0;momento.entra=t;momento.hueco=false;momento.t0??=t;manualHasta=z=='b'?0:t+8*60000/(bpmAhora()||125);
+    zona=z;inicioZona=t;$('zona').textContent=NOMBRE_ZONA[z];verMomento();if(oidoHist.length)oidoHist[oidoHist.length-1][8]=z}
   if(callado)return estado('Subidón puesto hasta que vuelva el drop.');
-  const i=cambiarZona(true,z,true);if(i!=null)estado(({d:'Drop',b:'Subidón',p:'Bajón'})[z]+': '+(shows[i].nombre||'botón '+(i+1))+'.'+(nuevo?' Apuntado para la próxima.':''))}
+  const i=cambiarZona(true,z,true);if(i!=null&&pantalla=='directo'){pagAuto=null;irPagina(i>>6)}if(i!=null)estado(({d:'Drop',b:'Subidón',p:'Bajón'})[z]+': '+(shows[i].nombre||'botón '+(i+1))+'.')}
 const verMomento=()=>document.querySelectorAll('.momentos button').forEach(b=>b.setAttribute('aria-pressed',!!micro&&b.dataset.z==zona));
-const verLecciones=()=>{const n=oidoMio.length;$('aprendido').textContent=n?'Ha aprendido de ti: '+['d','p'].map(z=>(z=='d'?'drop ':'bajón ')+Math.ceil(oidoMio.filter(x=>x[0]==z).length/7)).join(' · ')+'.':'Todavía no le has enseñado nada.';$('olvida').disabled=!n};
-function verOido(v){if(pantalla!='ajustes')return;const x=v?[v.k,(v.g+20)/20,(v.e+15)/16]:[0,0,0];['ok','og','oe'].forEach((k,i)=>$(k).style.width=100*acota(x[i])+'%')}
 document.querySelectorAll('.momentos button').forEach(b=>b.onclick=()=>diMomento(b.dataset.z));
-$('olvida').onclick=async()=>{if(!await preguntar('¿Olvidar todo lo que ha aprendido de ti?'))return;oidoMio=[];grabar('oidomio',[]);verLecciones();estado('Olvidado. Vuelve a escuchar como al principio.')};verLecciones();
+$('guardaoido').onclick=()=>{if(oidoHist.length<50)return estado('Todavía no ha oído nada. Pon el ritmo en «Sonido» y vuelve cuando suene la música.');
+  const a=crear('a'),u=URL.createObjectURL(new Blob([JSON.stringify({formato:'pulse-dmx-oido',version:VERSION,rapidez:mediaSon(),automaticos:['d','b','p'].map(z=>Object.keys(shows).filter(i=>shows[i].tipo=='A'&&!manualDe(i>>6)&&esDeMomento(i,z)).length),datos:oidoHist})],{type:'application/json'}));a.href=u;a.download='pulse-dmx-oido.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),9000);estado('Guardado en Descargas. Solo lleva la energía, no la música.')};verOnda();
 const delGrupo=(i,rol)=>grupos.some(g=>g.rol==rol&&(g.pg||0)==i>>6&&(i%64>>3)+1>=g.a&&(i%64>>3)+1<=g.b);
 // El momento de un show es el que se eligió al crearlo; si no lo tiene, el de sus filas
 const esDeMomento=(i,z)=>'dpb'.includes(shows[i].mom||'-')?shows[i].mom==z:delGrupo(i,z);
@@ -2177,7 +2158,7 @@ async function enviar(p){let s;try{s=p.writable.getWriter();while(puerto===p){aw
   catch(e){puerto=null;ensayo=null;apagar();estado('Se ha perdido el cable. Vuelve a conectarlo.');try{s.releaseLock();await p.close()}catch(_){}}}
 $('con').onclick=async()=>{if(puerto)return;try{const p=await navigator.serial.requestPort({filters:[{usbVendorId:0x0403}]});await p.open({baudRate:250000,dataBits:8,stopBits:2,parity:'none'});olvidarSimulados();puerto=p;enviar(p);estado('Cable conectado.')}catch(e){estado('No se ha podido conectar. Cierra FreeStyler y las otras páginas.')}};
 // Copia de seguridad: shows, cabina, sala, grupos, ajustes y pruebas de luminarias
-const AJUSTES=['oidomio','mediason','colorv','colorsel','humomano','fadlado'],esObjeto=v=>!!v&&typeof v=='object'&&!Array.isArray(v);
+const AJUSTES=['mediason','colorv','colorsel','humomano','fadlado'],esObjeto=v=>!!v&&typeof v=='object'&&!Array.isArray(v);
 const crearCopia=()=>({formato:'programa-dmx',version:1,fecha:new Date().toISOString(),shows,paginas,nombresPag,nombresFijos,nombresBot,lineas,sinRot,reparto,cabina,sala,grupos,lum,equipo,recompensas:recs.map(({mal,...x})=>x),humoValor:potsDe(L.map(d=>d.id)),humoTiempos:Object.fromEntries(L.filter(d=>d.humo).map(d=>[d.id,tiempoHumo(d.id)])),ajustes:{orden,faders:calco(faders),vermedidas:$('vermedidas').checked,...Object.fromEntries(AJUSTES.map(k=>[k,leer(k,null)]).filter(([,v])=>v!==null))}});
 const sonShows=v=>esObjeto(v)&&Object.entries(v).every(([k,x])=>/^\d+$/.test(k)&&k<64*TOPEPAG&&esObjeto(x)&&'tipo'in x);
 const sonObjetos=v=>Array.isArray(v)&&v.every(o=>esObjeto(o)&&typeof o.n=='string'&&['x','y','z','w','h','d'].every(k=>Number.isFinite(o[k])));
@@ -2196,7 +2177,7 @@ async function cargarCopia(v){
   cabina=v.cabina;cabina.forEach(migrar);elegido=-1;grabar('cabina2',cabina);
   sala={...SALA,...v.sala};grabar('sala',sala);['w','d','h'].forEach(k=>$('s'+k).value=sala[k]);verAcabado();
   grupos=v.grupos;arreglaManual();grabar('grupos',grupos);nombresPag=limpiaNombres(v.nombresPag);grabar('nombrespag',nombresPag);nombresFijos=limpiaFijos(v.nombresFijos);grabar('nombresfijos',nombresFijos);nombresBot=limpiaBot(v.nombresBot);grabar('nombresbot',nombresBot);lineas=limpiaLineas(v.lineas);grabar('lineas',lineas);sinRot=limpiaRot(v.sinRot);grabar('sinrot',sinRot);if(esObjeto(v.reparto)){reparto=limpiaReparto(v.reparto);grabar('reparto',reparto);ponReparto()}setTimeout(colocaFad);firmaRot='';ajustaPaginas(v.paginas);
-  const a=esObjeto(v.ajustes)?v.ajustes:{};AJUSTES.forEach(k=>{if(k in a){if($(k))$(k).value=a[k];grabar(k,k=='fadlado'?a[k]===true:a[k])}});oidoMio=leeOido();verLecciones();verMedia();if(esObjeto(a.faders)){FAD0.forEach((d,i)=>{const n=a.faders.n?.[i];faders.v[i]=valeFad(a.faders.v?.[i],i);faders.n[i]=typeof n=='string'?n.slice(0,14):''});grabar('faders',faders);verFaders()}
+  const a=esObjeto(v.ajustes)?v.ajustes:{};AJUSTES.forEach(k=>{if(k in a){if($(k))$(k).value=a[k];grabar(k,k=='fadlado'?a[k]===true:a[k])}});verMedia();if(esObjeto(a.faders)){FAD0.forEach((d,i)=>{const n=a.faders.n?.[i];faders.v[i]=valeFad(a.faders.v?.[i],i);faders.n[i]=typeof n=='string'?n.slice(0,14):''});grabar('faders',faders);verFaders()}
   if(/^[PFA]{3}$/.test(a.orden)&&new Set(a.orden).size==3){orden=a.orden;grabar('orden',orden);[...orden].forEach((x,i)=>$('p'+i).value=x)}
   if('vermedidas'in a){$('vermedidas').checked=!!a.vermedidas;grabar('vermedidas',!!a.vermedidas)}
   // Las pruebas de luminarias solo se recuperan si este navegador no tiene ninguna
@@ -3273,7 +3254,7 @@ function ir(p){cerrarPrueba();$('ajhumo').hidden=!L.some(d=>d.humo);ponNombrando
   document.querySelectorAll('#menu [data-ir]').forEach(b=>b.dataset.ir==p?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
   // La misma cabina se ve en Directo y en su sección
   if(p=='directo'||p=='cabina')$('hueco-'+p).append($('marco3d'));if(p=='directo'){elegido=-1;encima=-1;panel()}
-  if(p=='ajustes')verOido();
+  verOnda();
   if(p=='luminarias')verLuminarias();if(p=='twitch')verTw();if(p=='shows')verResumen();$('panelviejo').hidden=!hayViejos()}
 document.querySelectorAll('#menu [data-ir]').forEach(b=>b.onclick=()=>ir(b.dataset.ir));
 function ficha(caja,k,tipo='ficha'){const hoja=tipo=='sub'?'subhoja':'hoja';caja.querySelectorAll(`[data-${tipo}]`).forEach(b=>b.setAttribute('aria-selected',b.dataset[tipo]==k));caja.querySelectorAll(`[data-${hoja}]`).forEach(h=>h.hidden=h.dataset[hoja]!=k)}
@@ -4185,7 +4166,7 @@ $('sugok').onclick=async()=>{const l=listaSug(),t=$('sugtexto').value,b=$('sugok
 $('sugatras').onclick=()=>{const q=cambiosHechos.pop();if(!q)return;q.forEach(([i,s])=>ponShow(i,s));if(!marcadas){irPagina(q[0][0]>>6);$('sugnum').value=q[0][0]+1}verSugerir();$('sugdice').append(crear('b','Deshecho. '),q.length>1?'Los '+q.length+' shows vuelven a estar como antes.':'El show del '+lugarDe(q[0][0])+' vuelve a estar como antes.')};
 // ---------- Actualizaciones ----------
 // SITIO: carpeta pública con versiones.json y los archivos de cada versión. Solo se lee; no se envía ningún dato
-const VERSION=55,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
+const VERSION=56,SITIO='https://raw.githubusercontent.com/soportepartydjbroadcast-coder/pulse-dmx/main/';
 let novedades=null;
 const textoCorto=(t,n)=>typeof t=='string'?t.slice(0,n):'';
 // versiones.json: [{"v":11,"fecha":"5-1-2027","archivo":"pulse-dmx-v11.html","sha256":"…","bytes":123,"mejoras":["…"]}]
@@ -4223,7 +4204,7 @@ async function buscarVersion(aMano){
   b.disabled=false}
 $('buscaver').onclick=()=>novedades?.length?verNovedades():buscarVersion(true);
 // Lo que trae esta versión
-const MEJORAS=["«Cambiar de show solo» reconoce drop y bajón por el bombo, los graves y la energía. Ya no hay umbrales que ajustar.", "Botones DROP y BAJÓN: lanzan al momento un show al azar de ese tipo, corrigen al programa si se equivoca y así aprende de ti.", "En la botonera son los 2 últimos redondos de la derecha. A las páginas 7 a 10 se llega con ◀ y ▶.", "El SUBIDÓN lo pones tú, con su botón o lanzando un show de subidón, y dura hasta que vuelve el drop.", "Da igual el volumen de entrada: compara cada parte con la propia canción.", "En Ajustes, Sonido, ves en directo qué oye."];
+const MEJORAS=["Drop y bajón por la energía de los colores, como la onda de los programas de pinchar: graves, medios y agudos.", "Oye toda la música aunque el ordenador vaya cargado. Antes, a tirones, perdía los golpes y no veía los drops.", "Onda de colores en Directo y en Ajustes, Sonido: lo que oye y, abajo, lo que decide. Verde es drop y rojo, bajón.", "Al pulsar DROP o BAJÓN, la botonera va a la página del show que entra.", "DROP y BAJÓN ya no le enseñan nada: si los pulsabas antes de tiempo, aprendía al revés.", "«Guardar lo que ha oído», en Ajustes, Sonido: la energía de la sesión, sin la música, para ajustarlo mejor. Avisa si no llega sonido."];
 $('vertit').textContent='Tienes la versión '+VERSION;$('vermej').replaceChildren(...MEJORAS.map(m=>crear('li',m)));$('pubmej').value=MEJORAS.join('\n');
 // ---------- Publicar: solo en el .exe y solo en el PC que tiene la clave de GitHub ----------
 // La clave la guarda Windows cifrada y esta página no puede leerla. Sin clave no se enseña nada: para ponerla la primera vez, 5 clics en el número de versión

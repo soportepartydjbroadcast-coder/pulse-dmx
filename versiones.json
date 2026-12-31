@@ -1,5 +1,20 @@
 [
  {
+  "v": 56,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v56.html",
+  "sha256": "6802e53c3857dcc9189bbb0004cba901b380b7b29821e95c2154236953cd8511",
+  "bytes": 18100062,
+  "mejoras": [
+   "Drop y bajón por la energía de los colores, como la onda de los programas de pinchar: graves, medios y agudos.",
+   "Oye toda la música aunque el ordenador vaya cargado. Antes, a tirones, perdía los golpes y no veía los drops.",
+   "Onda de colores en Directo y en Ajustes, Sonido: lo que oye y, abajo, lo que decide. Verde es drop y rojo, bajón.",
+   "Al pulsar DROP o BAJÓN, la botonera va a la página del show que entra.",
+   "DROP y BAJÓN ya no le enseñan nada: si los pulsabas antes de tiempo, aprendía al revés.",
+   "«Guardar lo que ha oído», en Ajustes, Sonido: la energía de la sesión, sin la música, para ajustarlo mejor. Avisa si no llega sonido."
+  ]
+ },
+ {
   "v": 55,
   "fecha": "30-12-2026",
   "archivo": "pulse-dmx-v55.html",

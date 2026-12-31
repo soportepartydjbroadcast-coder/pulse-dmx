@@ -15,11 +15,11 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 55 (30-12-2026)
+## Pulse DMX by DJ Miho · Versión 56 (31-12-2026)
 
-- «Cambiar de show solo» reconoce drop y bajón por el bombo, los graves y la energía. Ya no hay umbrales que ajustar.
-- Botones DROP y BAJÓN: lanzan al momento un show al azar de ese tipo, corrigen al programa si se equivoca y así aprende de ti.
-- En la botonera son los 2 últimos redondos de la derecha. A las páginas 7 a 10 se llega con ◀ y ▶.
-- El SUBIDÓN lo pones tú, con su botón o lanzando un show de subidón, y dura hasta que vuelve el drop.
-- Da igual el volumen de entrada: compara cada parte con la propia canción.
-- En Ajustes, Sonido, ves en directo qué oye.
+- Drop y bajón por la energía de los colores, como la onda de los programas de pinchar: graves, medios y agudos.
+- Oye toda la música aunque el ordenador vaya cargado. Antes, a tirones, perdía los golpes y no veía los drops.
+- Onda de colores en Directo y en Ajustes, Sonido: lo que oye y, abajo, lo que decide. Verde es drop y rojo, bajón.
+- Al pulsar DROP o BAJÓN, la botonera va a la página del show que entra.
+- DROP y BAJÓN ya no le enseñan nada: si los pulsabas antes de tiempo, aprendía al revés.
+- «Guardar lo que ha oído», en Ajustes, Sonido: la energía de la sesión, sin la música, para ajustarlo mejor. Avisa si no llega sonido.
