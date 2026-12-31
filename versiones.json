@@ -1,5 +1,18 @@
 [
  {
+  "v": 62,
+  "fecha": "31-12-2026",
+  "archivo": "pulse-dmx-v62.html",
+  "sha256": "fd7f857d3a64cda74be1470b582115ed86e25ce98625a212c046fdb99bedb7de",
+  "bytes": 18199748,
+  "mejoras": [
+   "Umbrales de drop y bajón: dos líneas sobre la onda, verde y roja. Arrástralas para decidir cuándo cambia. «Umbrales automáticos» las devuelve a su sitio.",
+   "Una línea amarilla enseña la energía que se compara con ellas: por encima de la verde, drop; por debajo de la roja, bajón.",
+   "«Sensibilidad del sonido» en vez de «Rapidez al cambiar»: con poca manda la energía de la canción; con mucha, cada pico.",
+   "El manual ya no tiene scroll en ninguna pantalla."
+  ]
+ },
+ {
   "v": 61,
   "fecha": "31-12-2026",
   "archivo": "pulse-dmx-v61.html",

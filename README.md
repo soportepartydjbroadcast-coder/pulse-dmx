@@ -15,8 +15,9 @@ Cuando hay una versión nueva, el programa te avisa al abrirlo, te enseña las n
 
 Tus shows, tu cabina y tus luminarias se guardan en tu PC y nunca se publican aquí.
 
-## Pulse DMX by DJ Miho · Versión 61 (31-12-2026)
+## Pulse DMX by DJ Miho · Versión 62 (31-12-2026)
 
-- El ruido de fondo ya no cuenta como graves ni como drop: sin música con ritmo entra bajón, y la onda se dibuja baja. Sirve para micrófono y cable.
-- Al parar la música y volver a sonar, se acuerda de lo fuerte que sonaba.
-- «Actualizaciones» ya no repite el botón de novedades: están en su apartado, al lado.
+- Umbrales de drop y bajón: dos líneas sobre la onda, verde y roja. Arrástralas para decidir cuándo cambia. «Umbrales automáticos» las devuelve a su sitio.
+- Una línea amarilla enseña la energía que se compara con ellas: por encima de la verde, drop; por debajo de la roja, bajón.
+- «Sensibilidad del sonido» en vez de «Rapidez al cambiar»: con poca manda la energía de la canción; con mucha, cada pico.
+- El manual ya no tiene scroll en ninguna pantalla.
